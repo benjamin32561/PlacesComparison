@@ -1,0 +1,2443 @@
+{
+ "as_of": "2026-12-17",
+ "places": {
+  "il-tel-aviv": {
+   "lat": 32.08,
+   "lon": 34.78,
+   "label_town": "Tel Aviv",
+   "source": "https://en.wikipedia.org/wiki/Tel_Aviv"
+  },
+  "il-ramat-gan": {
+   "lat": 32.07,
+   "lon": 34.82361,
+   "label_town": "Ramat Gan",
+   "source": "https://en.wikipedia.org/wiki/Ramat_Gan"
+  },
+  "il-herzliya": {
+   "lat": 32.16528,
+   "lon": 34.84583,
+   "label_town": "Herzliya",
+   "source": "https://en.wikipedia.org/wiki/Herzliya"
+  },
+  "il-savyon": {
+   "lat": 32.04667,
+   "lon": 34.87722,
+   "label_town": "Savyon",
+   "source": "https://en.wikipedia.org/wiki/Savyon"
+  },
+  "il-rishpon": {
+   "lat": 32.20194,
+   "lon": 34.82333,
+   "label_town": "Rishpon",
+   "source": "https://en.wikipedia.org/wiki/Rishpon"
+  },
+  "il-neve-monosson": {
+   "lat": 32.01667,
+   "lon": 34.86667,
+   "label_town": "Neve Monosson",
+   "source": "https://en.wikipedia.org/wiki/Neve_Monosson"
+  },
+  "il-kfar-shmaryahu": {
+   "lat": 32.185,
+   "lon": 34.82,
+   "label_town": "Kfar Shmaryahu",
+   "source": "https://en.wikipedia.org/wiki/Kfar_Shmaryahu"
+  },
+  "il-gaash": {
+   "lat": 32.22917,
+   "lon": 34.82583,
+   "label_town": "Ga'ash",
+   "source": "https://en.wikipedia.org/wiki/Ga%27ash"
+  },
+  "il-shefayim": {
+   "lat": 32.21722,
+   "lon": 34.82444,
+   "label_town": "Shefayim",
+   "source": "https://en.wikipedia.org/wiki/Shefayim"
+  },
+  "us-palo-alto": {
+   "lat": 37.44444,
+   "lon": -122.16,
+   "label_town": "Palo Alto",
+   "source": "https://en.wikipedia.org/wiki/Palo_Alto%2C_California"
+  },
+  "us-mountain-view": {
+   "lat": 37.38611,
+   "lon": -122.08389,
+   "label_town": "Mountain View",
+   "source": "https://en.wikipedia.org/wiki/Mountain_View%2C_California"
+  },
+  "us-san-jose": {
+   "lat": 37.33611,
+   "lon": -121.89056,
+   "label_town": "San Jose",
+   "source": "https://en.wikipedia.org/wiki/San_Jose%2C_California"
+  },
+  "us-seattle": {
+   "lat": 47.60389,
+   "lon": -122.33,
+   "label_town": "Seattle",
+   "source": "https://en.wikipedia.org/wiki/Seattle"
+  },
+  "us-nyc-manhattan": {
+   "lat": 40.7127,
+   "lon": -74.0059,
+   "label_town": "Manhattan",
+   "source": "https://en.wikipedia.org/wiki/Manhattan"
+  },
+  "us-brooklyn": {
+   "lat": 40.65,
+   "lon": -73.95,
+   "label_town": "Brooklyn",
+   "source": "https://en.wikipedia.org/wiki/Brooklyn"
+  },
+  "us-boston": {
+   "lat": 42.36028,
+   "lon": -71.05778,
+   "label_town": "Boston",
+   "source": "https://en.wikipedia.org/wiki/Boston"
+  },
+  "us-austin": {
+   "lat": 30.26722,
+   "lon": -97.74306,
+   "label_town": "Austin",
+   "source": "https://en.wikipedia.org/wiki/Austin%2C_Texas"
+  },
+  "us-san-diego": {
+   "lat": 32.715,
+   "lon": -117.1625,
+   "label_town": "San Diego",
+   "source": "https://en.wikipedia.org/wiki/San_Diego"
+  },
+  "us-denver": {
+   "lat": 39.74,
+   "lon": -104.99,
+   "label_town": "Denver",
+   "source": "https://en.wikipedia.org/wiki/Denver"
+  },
+  "us-washington-dc": {
+   "lat": 38.90472,
+   "lon": -77.01639,
+   "label_town": "Washington",
+   "source": "https://en.wikipedia.org/wiki/Washington%2C_D.C."
+  },
+  "us-pittsburgh": {
+   "lat": 40.43972,
+   "lon": -79.97639,
+   "label_town": "Pittsburgh",
+   "source": "https://en.wikipedia.org/wiki/Pittsburgh"
+  },
+  "us-portland": {
+   "lat": 45.52,
+   "lon": -122.68194,
+   "label_town": "Portland",
+   "source": "https://en.wikipedia.org/wiki/Portland%2C_Oregon"
+  },
+  "us-miami": {
+   "lat": 25.77417,
+   "lon": -80.19361,
+   "label_town": "Miami",
+   "source": "https://en.wikipedia.org/wiki/Miami"
+  },
+  "us-philadelphia": {
+   "lat": 39.9528,
+   "lon": -75.1636,
+   "label_town": "Philadelphia",
+   "source": "https://en.wikipedia.org/wiki/Philadelphia"
+  },
+  "us-dallas": {
+   "lat": 32.77917,
+   "lon": -96.80889,
+   "label_town": "Dallas",
+   "source": "https://en.wikipedia.org/wiki/Dallas"
+  },
+  "us-atherton": {
+   "lat": 37.45861,
+   "lon": -122.2,
+   "label_town": "Atherton",
+   "source": "https://en.wikipedia.org/wiki/Atherton%2C_California"
+  },
+  "us-portola-valley": {
+   "lat": 37.375,
+   "lon": -122.21861,
+   "label_town": "Portola Valley",
+   "source": "https://en.wikipedia.org/wiki/Portola_Valley%2C_California"
+  },
+  "us-los-altos-hills": {
+   "lat": 37.37139,
+   "lon": -122.1375,
+   "label_town": "Los Altos Hills",
+   "source": "https://en.wikipedia.org/wiki/Los_Altos_Hills%2C_California"
+  },
+  "us-saratoga": {
+   "lat": 37.2725,
+   "lon": -122.01944,
+   "label_town": "Saratoga",
+   "source": "https://en.wikipedia.org/wiki/Saratoga%2C_California"
+  },
+  "us-monte-sereno": {
+   "lat": 37.23806,
+   "lon": -121.98944,
+   "label_town": "Monte Sereno",
+   "source": "https://en.wikipedia.org/wiki/Monte_Sereno%2C_California"
+  },
+  "us-mercer-island": {
+   "lat": 47.57333,
+   "lon": -122.23861,
+   "label_town": "Mercer Island",
+   "source": "https://en.wikipedia.org/wiki/Mercer_Island%2C_Washington"
+  },
+  "us-sammamish": {
+   "lat": 47.60833,
+   "lon": -122.03667,
+   "label_town": "Sammamish",
+   "source": "https://en.wikipedia.org/wiki/Sammamish%2C_Washington"
+  },
+  "us-scarsdale": {
+   "lat": 40.99222,
+   "lon": -73.78694,
+   "label_town": "Scarsdale",
+   "source": "https://en.wikipedia.org/wiki/Scarsdale%2C_New_York"
+  },
+  "us-short-hills": {
+   "lat": 40.73916,
+   "lon": -74.32744,
+   "label_town": "Short Hills",
+   "source": "https://en.wikipedia.org/wiki/Short_Hills%2C_New_Jersey"
+  },
+  "us-tenafly": {
+   "lat": 40.91831,
+   "lon": -73.95052,
+   "label_town": "Tenafly",
+   "source": "https://en.wikipedia.org/wiki/Tenafly%2C_New_Jersey"
+  },
+  "us-great-neck": {
+   "lat": 40.78722,
+   "lon": -73.72722,
+   "label_town": "Great Neck",
+   "source": "https://en.wikipedia.org/wiki/Great_Neck%2C_New_York"
+  },
+  "us-roslyn": {
+   "lat": 40.8,
+   "lon": -73.65056,
+   "label_town": "Roslyn",
+   "source": "https://en.wikipedia.org/wiki/Roslyn%2C_New_York"
+  },
+  "us-wellesley": {
+   "lat": 42.29639,
+   "lon": -71.29306,
+   "label_town": "Wellesley",
+   "source": "https://en.wikipedia.org/wiki/Wellesley%2C_Massachusetts"
+  },
+  "us-lexington-ma": {
+   "lat": 42.4475,
+   "lon": -71.2275,
+   "label_town": "Lexington",
+   "source": "https://en.wikipedia.org/wiki/Lexington%2C_Massachusetts"
+  },
+  "us-westlake-hills": {
+   "lat": 30.29194,
+   "lon": -97.80833,
+   "label_town": "West Lake Hills",
+   "source": "https://en.wikipedia.org/wiki/West_Lake_Hills%2C_Texas"
+  },
+  "us-lakeway": {
+   "lat": 30.36528,
+   "lon": -97.97611,
+   "label_town": "Lakeway",
+   "source": "https://en.wikipedia.org/wiki/Lakeway%2C_Texas"
+  },
+  "us-rancho-santa-fe": {
+   "lat": 33.02389,
+   "lon": -117.2,
+   "label_town": "Rancho Santa Fe",
+   "source": "https://en.wikipedia.org/wiki/Rancho_Santa_Fe%2C_California"
+  },
+  "us-fairbanks-ranch": {
+   "lat": 32.99583,
+   "lon": -117.18306,
+   "label_town": "Fairbanks Ranch",
+   "source": "https://en.wikipedia.org/wiki/Fairbanks_Ranch%2C_California"
+  },
+  "us-cherry-hills": {
+   "lat": 39.63111,
+   "lon": -104.94639,
+   "label_town": "Cherry Hills Village",
+   "source": "https://en.wikipedia.org/wiki/Cherry_Hills_Village%2C_Colorado"
+  },
+  "us-highlands-ranch": {
+   "lat": 39.54389,
+   "lon": -104.98778,
+   "label_town": "Highlands Ranch",
+   "source": "https://en.wikipedia.org/wiki/Highlands_Ranch%2C_Colorado"
+  },
+  "us-mclean": {
+   "lat": 38.93417,
+   "lon": -77.1775,
+   "label_town": "McLean",
+   "source": "https://en.wikipedia.org/wiki/McLean%2C_Virginia"
+  },
+  "us-potomac": {
+   "lat": 39.00333,
+   "lon": -77.20556,
+   "label_town": "Potomac",
+   "source": "https://en.wikipedia.org/wiki/Potomac%2C_Maryland"
+  },
+  "us-great-falls": {
+   "lat": 38.99806,
+   "lon": -77.28833,
+   "label_town": "Great Falls",
+   "source": "https://en.wikipedia.org/wiki/Great_Falls%2C_Virginia"
+  },
+  "us-fox-chapel": {
+   "lat": 40.51278,
+   "lon": -79.89306,
+   "label_town": "Fox Chapel",
+   "source": "https://en.wikipedia.org/wiki/Fox_Chapel%2C_Pennsylvania"
+  },
+  "us-upper-st-clair": {
+   "lat": 40.33556,
+   "lon": -80.07972,
+   "label_town": "Upper St. Clair Township",
+   "source": "https://en.wikipedia.org/wiki/Upper_St._Clair_Township%2C_Pennsylvania"
+  },
+  "us-lake-oswego": {
+   "lat": 45.41278,
+   "lon": -122.70028,
+   "label_town": "Lake Oswego",
+   "source": "https://en.wikipedia.org/wiki/Lake_Oswego%2C_Oregon"
+  },
+  "us-west-linn": {
+   "lat": 45.36528,
+   "lon": -122.64111,
+   "label_town": "West Linn",
+   "source": "https://en.wikipedia.org/wiki/West_Linn%2C_Oregon"
+  },
+  "us-pinecrest": {
+   "lat": 25.665,
+   "lon": -80.30417,
+   "label_town": "Pinecrest",
+   "source": "https://en.wikipedia.org/wiki/Pinecrest%2C_Florida"
+  },
+  "us-palmetto-bay": {
+   "lat": 25.62719,
+   "lon": -80.3207,
+   "label_town": "Palmetto Bay",
+   "source": "https://en.wikipedia.org/wiki/Palmetto_Bay%2C_Florida"
+  },
+  "us-cherry-hill": {
+   "lat": 39.90461,
+   "lon": -74.997,
+   "label_town": "Cherry Hill",
+   "source": "https://en.wikipedia.org/wiki/Cherry_Hill%2C_New_Jersey"
+  },
+  "us-highland-park-tx": {
+   "lat": 32.83028,
+   "lon": -96.80111,
+   "label_town": "Highland Park",
+   "source": "https://en.wikipedia.org/wiki/Highland_Park%2C_Texas"
+  },
+  "us-university-park-tx": {
+   "lat": 32.84944,
+   "lon": -96.79194,
+   "label_town": "University Park",
+   "source": "https://en.wikipedia.org/wiki/University_Park%2C_Texas"
+  },
+  "us-queens": {
+   "lat": 40.71361,
+   "lon": -73.82806,
+   "label_town": "Queens",
+   "source": "https://en.wikipedia.org/wiki/Queens"
+  },
+  "us-bronx": {
+   "lat": 40.83722,
+   "lon": -73.88611,
+   "label_town": "The Bronx",
+   "source": "https://en.wikipedia.org/wiki/The_Bronx"
+  },
+  "us-staten-island": {
+   "lat": 40.5719,
+   "lon": -74.1469,
+   "label_town": "Staten Island",
+   "source": "https://en.wikipedia.org/wiki/Staten_Island"
+  },
+  "us-nassau": {
+   "lat": 40.74722,
+   "lon": -73.63806,
+   "label_town": "Mineola (county seat of Nassau County)",
+   "source": "https://en.wikipedia.org/wiki/Mineola%2C_New_York"
+  },
+  "us-suffolk": {
+   "lat": 40.86,
+   "lon": -73.35222,
+   "label_town": "Huntington (Suffolk County)",
+   "source": "https://en.wikipedia.org/wiki/Huntington%2C_New_York"
+  },
+  "us-westchester": {
+   "lat": 41.0325,
+   "lon": -73.7667,
+   "label_town": "White Plains (county seat of Westchester County)",
+   "source": "https://en.wikipedia.org/wiki/White_Plains%2C_New_York"
+  },
+  "us-rockland": {
+   "lat": 41.11944,
+   "lon": -74.06583,
+   "label_town": "Monsey (Rockland County)",
+   "source": "https://en.wikipedia.org/wiki/Monsey%2C_New_York"
+  },
+  "us-orange-ny": {
+   "lat": 41.324,
+   "lon": -74.187,
+   "label_town": "Monroe (Orange County, NY; incl. Kiryas Joel area)",
+   "source": "https://en.wikipedia.org/wiki/Monroe%2C_New_York"
+  },
+  "us-northern-nj": {
+   "lat": 40.89032,
+   "lon": -74.01148,
+   "label_town": "Teaneck (Bergen County, Northern NJ)",
+   "source": "https://en.wikipedia.org/wiki/Teaneck%2C_New_Jersey"
+  },
+  "us-metrowest-nj": {
+   "lat": 40.78576,
+   "lon": -74.26506,
+   "label_town": "West Orange (MetroWest NJ)",
+   "source": "https://en.wikipedia.org/wiki/West_Orange%2C_New_Jersey"
+  },
+  "us-middlesex-monmouth": {
+   "lat": 40.5274,
+   "lon": -74.3933,
+   "label_town": "Edison (Middlesex County)",
+   "source": "https://en.wikipedia.org/wiki/Edison%2C_New_Jersey"
+  },
+  "us-lakewood": {
+   "lat": 40.07707,
+   "lon": -74.19851,
+   "label_town": "Lakewood Township (Ocean County)",
+   "source": "https://en.wikipedia.org/wiki/Lakewood_Township%2C_New_Jersey"
+  },
+  "us-los-angeles": {
+   "lat": 34.05,
+   "lon": -118.25,
+   "label_town": "Los Angeles",
+   "source": "https://en.wikipedia.org/wiki/Los_Angeles"
+  },
+  "us-chicago": {
+   "lat": 41.88194,
+   "lon": -87.62778,
+   "label_town": "Chicago",
+   "source": "https://en.wikipedia.org/wiki/Chicago"
+  },
+  "us-san-francisco": {
+   "lat": 37.7775,
+   "lon": -122.41639,
+   "label_town": "San Francisco",
+   "source": "https://en.wikipedia.org/wiki/San_Francisco"
+  },
+  "us-oakland": {
+   "lat": 37.80444,
+   "lon": -122.27083,
+   "label_town": "Oakland",
+   "source": "https://en.wikipedia.org/wiki/Oakland%2C_California"
+  },
+  "us-atlanta": {
+   "lat": 33.74889,
+   "lon": -84.39,
+   "label_town": "Atlanta",
+   "source": "https://en.wikipedia.org/wiki/Atlanta"
+  },
+  "us-phoenix": {
+   "lat": 33.44833,
+   "lon": -112.07389,
+   "label_town": "Phoenix",
+   "source": "https://en.wikipedia.org/wiki/Phoenix%2C_Arizona"
+  },
+  "us-baltimore": {
+   "lat": 39.28944,
+   "lon": -76.61528,
+   "label_town": "Baltimore",
+   "source": "https://en.wikipedia.org/wiki/Baltimore"
+  },
+  "us-cleveland": {
+   "lat": 41.4992,
+   "lon": -81.6947,
+   "label_town": "Cleveland",
+   "source": "https://en.wikipedia.org/wiki/Cleveland"
+  },
+  "us-detroit": {
+   "lat": 42.33167,
+   "lon": -83.04583,
+   "label_town": "Detroit",
+   "source": "https://en.wikipedia.org/wiki/Detroit"
+  },
+  "us-las-vegas": {
+   "lat": 36.16917,
+   "lon": -115.14056,
+   "label_town": "Las Vegas",
+   "source": "https://en.wikipedia.org/wiki/Las_Vegas"
+  },
+  "us-houston": {
+   "lat": 29.75667,
+   "lon": -95.36528,
+   "label_town": "Houston",
+   "source": "https://en.wikipedia.org/wiki/Houston"
+  },
+  "us-orlando": {
+   "lat": 28.54222,
+   "lon": -81.37917,
+   "label_town": "Orlando",
+   "source": "https://en.wikipedia.org/wiki/Orlando%2C_Florida"
+  },
+  "us-minneapolis": {
+   "lat": 44.98194,
+   "lon": -93.26917,
+   "label_town": "Minneapolis",
+   "source": "https://en.wikipedia.org/wiki/Minneapolis"
+  },
+  "us-albany": {
+   "lat": 42.6525,
+   "lon": -73.75722,
+   "label_town": "Albany",
+   "source": "https://en.wikipedia.org/wiki/Albany%2C_New_York"
+  },
+  "us-hartford": {
+   "lat": 41.7625,
+   "lon": -72.67417,
+   "label_town": "Hartford",
+   "source": "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut"
+  },
+  "us-charlotte": {
+   "lat": 35.22722,
+   "lon": -80.84306,
+   "label_town": "Charlotte",
+   "source": "https://en.wikipedia.org/wiki/Charlotte%2C_North_Carolina"
+  },
+  "us-cincinnati": {
+   "lat": 39.1,
+   "lon": -84.5125,
+   "label_town": "Cincinnati",
+   "source": "https://en.wikipedia.org/wiki/Cincinnati"
+  },
+  "us-tampa": {
+   "lat": 27.945,
+   "lon": -82.45833,
+   "label_town": "Tampa",
+   "source": "https://en.wikipedia.org/wiki/Tampa%2C_Florida"
+  },
+  "us-sarasota": {
+   "lat": 27.33639,
+   "lon": -82.54278,
+   "label_town": "Sarasota (Sarasota-Manatee)",
+   "source": "https://en.wikipedia.org/wiki/Sarasota%2C_Florida"
+  },
+  "us-sacramento": {
+   "lat": 38.58111,
+   "lon": -121.49389,
+   "label_town": "Sacramento",
+   "source": "https://en.wikipedia.org/wiki/Sacramento%2C_California"
+  },
+  "us-jacksonville": {
+   "lat": 30.32611,
+   "lon": -81.65806,
+   "label_town": "Jacksonville",
+   "source": "https://en.wikipedia.org/wiki/Jacksonville%2C_Florida"
+  },
+  "us-tucson": {
+   "lat": 32.22194,
+   "lon": -110.97139,
+   "label_town": "Tucson",
+   "source": "https://en.wikipedia.org/wiki/Tucson%2C_Arizona"
+  },
+  "us-milwaukee": {
+   "lat": 43.05,
+   "lon": -87.95,
+   "label_town": "Milwaukee",
+   "source": "https://en.wikipedia.org/wiki/Milwaukee"
+  },
+  "us-columbus": {
+   "lat": 39.96222,
+   "lon": -83.00056,
+   "label_town": "Columbus",
+   "source": "https://en.wikipedia.org/wiki/Columbus%2C_Ohio"
+  },
+  "us-new-haven": {
+   "lat": 41.3083,
+   "lon": -72.925,
+   "label_town": "New Haven",
+   "source": "https://en.wikipedia.org/wiki/New_Haven%2C_Connecticut"
+  },
+  "us-springfield-ma": {
+   "lat": 42.10139,
+   "lon": -72.59028,
+   "label_town": "Springfield",
+   "source": "https://en.wikipedia.org/wiki/Springfield%2C_Massachusetts"
+  },
+  "us-worcester": {
+   "lat": 42.2714,
+   "lon": -71.7989,
+   "label_town": "Worcester",
+   "source": "https://en.wikipedia.org/wiki/Worcester%2C_Massachusetts"
+  },
+  "us-providence": {
+   "lat": 41.82361,
+   "lon": -71.42222,
+   "label_town": "Providence",
+   "source": "https://en.wikipedia.org/wiki/Providence%2C_Rhode_Island"
+  },
+  "us-san-antonio": {
+   "lat": 29.425,
+   "lon": -98.4939,
+   "label_town": "San Antonio",
+   "source": "https://en.wikipedia.org/wiki/San_Antonio"
+  },
+  "us-salt-lake-city": {
+   "lat": 40.76083,
+   "lon": -111.89111,
+   "label_town": "Salt Lake City",
+   "source": "https://en.wikipedia.org/wiki/Salt_Lake_City"
+  },
+  "us-portland-me": {
+   "lat": 43.64722,
+   "lon": -70.17167,
+   "label_town": "Portland",
+   "source": "https://en.wikipedia.org/wiki/Portland%2C_Maine"
+  },
+  "us-broward": {
+   "lat": 26.14111,
+   "lon": -80.14444,
+   "label_town": "Fort Lauderdale (county seat of Broward County)",
+   "source": "https://en.wikipedia.org/wiki/Fort_Lauderdale%2C_Florida"
+  },
+  "us-south-palm-beach": {
+   "lat": 26.37778,
+   "lon": -80.11389,
+   "label_town": "Boca Raton (Sheskin South Palm Beach region)",
+   "source": "https://en.wikipedia.org/wiki/Boca_Raton%2C_Florida"
+  },
+  "us-west-palm-beach": {
+   "lat": 26.74694,
+   "lon": -80.13111,
+   "label_town": "West Palm Beach",
+   "source": "https://en.wikipedia.org/wiki/West_Palm_Beach%2C_Florida"
+  },
+  "us-fairfield-county": {
+   "lat": 41.09389,
+   "lon": -73.41972,
+   "label_town": "Norwalk (Southern Fairfield County)",
+   "source": "https://en.wikipedia.org/wiki/Norwalk%2C_Connecticut"
+  },
+  "us-stamford": {
+   "lat": 41.05278,
+   "lon": -73.53889,
+   "label_town": "Stamford",
+   "source": "https://en.wikipedia.org/wiki/Stamford%2C_Connecticut"
+  },
+  "ca-toronto": {
+   "lat": 43.6525,
+   "lon": -79.38167,
+   "label_town": "Toronto",
+   "source": "https://en.wikipedia.org/wiki/Toronto"
+  },
+  "ca-montreal": {
+   "lat": 45.50889,
+   "lon": -73.55417,
+   "label_town": "Montreal",
+   "source": "https://en.wikipedia.org/wiki/Montreal"
+  },
+  "ca-vancouver": {
+   "lat": 49.26083,
+   "lon": -123.11389,
+   "label_town": "Vancouver",
+   "source": "https://en.wikipedia.org/wiki/Vancouver"
+  },
+  "ca-ottawa": {
+   "lat": 45.42472,
+   "lon": -75.695,
+   "label_town": "Ottawa (Ottawa-Gatineau)",
+   "source": "https://en.wikipedia.org/wiki/Ottawa"
+  },
+  "ca-winnipeg": {
+   "lat": 49.89556,
+   "lon": -97.13861,
+   "label_town": "Winnipeg",
+   "source": "https://en.wikipedia.org/wiki/Winnipeg"
+  },
+  "ca-calgary": {
+   "lat": 51.0475,
+   "lon": -114.0625,
+   "label_town": "Calgary",
+   "source": "https://en.wikipedia.org/wiki/Calgary"
+  },
+  "ca-edmonton": {
+   "lat": 53.53444,
+   "lon": -113.49028,
+   "label_town": "Edmonton",
+   "source": "https://en.wikipedia.org/wiki/Edmonton"
+  },
+  "ca-hamilton": {
+   "lat": 43.24278,
+   "lon": -79.98944,
+   "label_town": "Hamilton",
+   "source": "https://en.wikipedia.org/wiki/Hamilton%2C_Ontario"
+  },
+  "ca-victoria": {
+   "lat": 48.42833,
+   "lon": -123.36472,
+   "label_town": "Victoria",
+   "source": "https://en.wikipedia.org/wiki/Victoria%2C_British_Columbia"
+  },
+  "ca-london": {
+   "lat": 42.985,
+   "lon": -81.24528,
+   "label_town": "London",
+   "source": "https://en.wikipedia.org/wiki/London%2C_Ontario"
+  },
+  "ca-halifax": {
+   "lat": 44.6475,
+   "lon": -63.59056,
+   "label_town": "Halifax",
+   "source": "https://en.wikipedia.org/wiki/Halifax%2C_Nova_Scotia"
+  },
+  "ca-barrie": {
+   "lat": 44.37111,
+   "lon": -79.67694,
+   "label_town": "Barrie",
+   "source": "https://en.wikipedia.org/wiki/Barrie"
+  },
+  "ca-kitchener": {
+   "lat": 43.41861,
+   "lon": -80.47278,
+   "label_town": "Kitchener (Kitchener-Waterloo-Cambridge)",
+   "source": "https://en.wikipedia.org/wiki/Kitchener%2C_Ontario"
+  },
+  "ca-st-catharines": {
+   "lat": 43.15833,
+   "lon": -79.24583,
+   "label_town": "St. Catharines (Niagara)",
+   "source": "https://en.wikipedia.org/wiki/St._Catharines"
+  },
+  "ca-oshawa": {
+   "lat": 43.90056,
+   "lon": -78.85722,
+   "label_town": "Oshawa",
+   "source": "https://en.wikipedia.org/wiki/Oshawa"
+  },
+  "ca-kingston": {
+   "lat": 44.23056,
+   "lon": -76.48111,
+   "label_town": "Kingston",
+   "source": "https://en.wikipedia.org/wiki/Kingston%2C_Ontario"
+  },
+  "uk-london": {
+   "lat": 51.50722,
+   "lon": -0.1275,
+   "label_town": "London",
+   "source": "https://en.wikipedia.org/wiki/London"
+  },
+  "uk-cambridge": {
+   "lat": 52.205,
+   "lon": 0.1225,
+   "label_town": "Cambridge",
+   "source": "https://en.wikipedia.org/wiki/Cambridge"
+  },
+  "ie-dublin": {
+   "lat": 53.35,
+   "lon": -6.26028,
+   "label_town": "Dublin",
+   "source": "https://en.wikipedia.org/wiki/Dublin"
+  },
+  "ie-cork": {
+   "lat": 51.89722,
+   "lon": -8.47,
+   "label_town": "Cork",
+   "source": "https://en.wikipedia.org/wiki/Cork_%28city%29"
+  },
+  "nl-amsterdam": {
+   "lat": 52.37278,
+   "lon": 4.89361,
+   "label_town": "Amsterdam",
+   "source": "https://en.wikipedia.org/wiki/Amsterdam"
+  },
+  "nl-eindhoven": {
+   "lat": 51.43333,
+   "lon": 5.48333,
+   "label_town": "Eindhoven",
+   "source": "https://en.wikipedia.org/wiki/Eindhoven"
+  },
+  "fr-paris": {
+   "lat": 48.8567,
+   "lon": 2.3522,
+   "label_town": "Paris",
+   "source": "https://en.wikipedia.org/wiki/Paris"
+  },
+  "fr-nice": {
+   "lat": 43.7034,
+   "lon": 7.2663,
+   "label_town": "Nice",
+   "source": "https://en.wikipedia.org/wiki/Nice"
+  },
+  "de-berlin": {
+   "lat": 52.52,
+   "lon": 13.405,
+   "label_town": "Berlin",
+   "source": "https://en.wikipedia.org/wiki/Berlin"
+  },
+  "de-munich": {
+   "lat": 48.1375,
+   "lon": 11.575,
+   "label_town": "Munich",
+   "source": "https://en.wikipedia.org/wiki/Munich"
+  },
+  "de-stuttgart": {
+   "lat": 48.7775,
+   "lon": 9.18,
+   "label_town": "Stuttgart",
+   "source": "https://en.wikipedia.org/wiki/Stuttgart"
+  },
+  "ch-zurich": {
+   "lat": 47.37444,
+   "lon": 8.54111,
+   "label_town": "Zurich",
+   "source": "https://en.wikipedia.org/wiki/Zurich"
+  },
+  "ch-geneva": {
+   "lat": 46.20167,
+   "lon": 6.14694,
+   "label_town": "Geneva",
+   "source": "https://en.wikipedia.org/wiki/Geneva"
+  },
+  "ch-lausanne": {
+   "lat": 46.52,
+   "lon": 6.63333,
+   "label_town": "Lausanne",
+   "source": "https://en.wikipedia.org/wiki/Lausanne"
+  },
+  "se-stockholm": {
+   "lat": 59.32944,
+   "lon": 18.06861,
+   "label_town": "Stockholm",
+   "source": "https://en.wikipedia.org/wiki/Stockholm"
+  },
+  "se-gothenburg": {
+   "lat": 57.7075,
+   "lon": 11.9675,
+   "label_town": "Gothenburg",
+   "source": "https://en.wikipedia.org/wiki/Gothenburg"
+  },
+  "dk-copenhagen": {
+   "lat": 55.67611,
+   "lon": 12.56833,
+   "label_town": "Copenhagen",
+   "source": "https://en.wikipedia.org/wiki/Copenhagen"
+  },
+  "no-oslo": {
+   "lat": 59.91333,
+   "lon": 10.73889,
+   "label_town": "Oslo",
+   "source": "https://en.wikipedia.org/wiki/Oslo"
+  },
+  "fi-helsinki": {
+   "lat": 60.17083,
+   "lon": 24.9375,
+   "label_town": "Helsinki",
+   "source": "https://en.wikipedia.org/wiki/Helsinki"
+  },
+  "es-barcelona": {
+   "lat": 41.38278,
+   "lon": 2.17694,
+   "label_town": "Barcelona",
+   "source": "https://en.wikipedia.org/wiki/Barcelona"
+  },
+  "es-madrid": {
+   "lat": 40.4169,
+   "lon": -3.7033,
+   "label_town": "Madrid",
+   "source": "https://en.wikipedia.org/wiki/Madrid"
+  },
+  "pt-lisbon": {
+   "lat": 38.72528,
+   "lon": -9.15,
+   "label_town": "Lisbon",
+   "source": "https://en.wikipedia.org/wiki/Lisbon"
+  },
+  "pt-porto": {
+   "lat": 41.15,
+   "lon": -8.6108,
+   "label_town": "Porto",
+   "source": "https://en.wikipedia.org/wiki/Porto"
+  },
+  "pl-warsaw": {
+   "lat": 52.23,
+   "lon": 21.01111,
+   "label_town": "Warsaw",
+   "source": "https://en.wikipedia.org/wiki/Warsaw"
+  },
+  "pl-krakow": {
+   "lat": 50.06139,
+   "lon": 19.93722,
+   "label_town": "Kraków",
+   "source": "https://en.wikipedia.org/wiki/Krak%C3%B3w"
+  },
+  "cz-prague": {
+   "lat": 50.0875,
+   "lon": 14.42139,
+   "label_town": "Prague",
+   "source": "https://en.wikipedia.org/wiki/Prague"
+  },
+  "at-vienna": {
+   "lat": 48.2083,
+   "lon": 16.3725,
+   "label_town": "Vienna",
+   "source": "https://en.wikipedia.org/wiki/Vienna"
+  },
+  "it-milan": {
+   "lat": 45.46694,
+   "lon": 9.19,
+   "label_town": "Milan",
+   "source": "https://en.wikipedia.org/wiki/Milan"
+  },
+  "lu-luxembourg": {
+   "lat": 49.61139,
+   "lon": 6.13,
+   "label_town": "Luxembourg City",
+   "source": "https://en.wikipedia.org/wiki/Luxembourg_City"
+  },
+  "ee-tallinn": {
+   "lat": 59.43722,
+   "lon": 24.74528,
+   "label_town": "Tallinn",
+   "source": "https://en.wikipedia.org/wiki/Tallinn"
+  },
+  "be-brussels": {
+   "lat": 50.84667,
+   "lon": 4.3525,
+   "label_town": "Brussels",
+   "source": "https://en.wikipedia.org/wiki/Brussels"
+  },
+  "uk-virginia-water": {
+   "lat": 51.402,
+   "lon": -0.589,
+   "label_town": "Virginia Water",
+   "source": "https://en.wikipedia.org/wiki/Virginia_Water"
+  },
+  "uk-esher": {
+   "lat": 51.3691,
+   "lon": -0.365,
+   "label_town": "Esher",
+   "source": "https://en.wikipedia.org/wiki/Esher"
+  },
+  "uk-gerrards-cross": {
+   "lat": 51.5875,
+   "lon": -0.55417,
+   "label_town": "Gerrards Cross",
+   "source": "https://en.wikipedia.org/wiki/Gerrards_Cross"
+  },
+  "uk-histon": {
+   "lat": 52.2535,
+   "lon": 0.1042,
+   "label_town": "Histon",
+   "source": "https://en.wikipedia.org/wiki/Histon"
+  },
+  "uk-great-shelford": {
+   "lat": 52.1503,
+   "lon": 0.1357,
+   "label_town": "Great Shelford",
+   "source": "https://en.wikipedia.org/wiki/Great_Shelford"
+  },
+  "ie-malahide": {
+   "lat": 53.4508,
+   "lon": -6.1544,
+   "label_town": "Malahide",
+   "source": "https://en.wikipedia.org/wiki/Malahide"
+  },
+  "ie-foxrock": {
+   "lat": 53.2667,
+   "lon": -6.1742,
+   "label_town": "Foxrock",
+   "source": "https://en.wikipedia.org/wiki/Foxrock"
+  },
+  "ie-killiney": {
+   "lat": 53.2651,
+   "lon": -6.1137,
+   "label_town": "Killiney",
+   "source": "https://en.wikipedia.org/wiki/Killiney"
+  },
+  "ie-douglas": {
+   "lat": 51.87755,
+   "lon": -8.43589,
+   "label_town": "Douglas, Cork",
+   "source": "https://nominatim.openstreetmap.org/search?q=Douglas%2C%20Cork"
+  },
+  "ie-carrigaline": {
+   "lat": 51.81639,
+   "lon": -8.39139,
+   "label_town": "Carrigaline",
+   "source": "https://en.wikipedia.org/wiki/Carrigaline"
+  },
+  "nl-wassenaar": {
+   "lat": 52.15,
+   "lon": 4.4,
+   "label_town": "Wassenaar",
+   "source": "https://en.wikipedia.org/wiki/Wassenaar"
+  },
+  "nl-blaricum": {
+   "lat": 52.26667,
+   "lon": 5.25,
+   "label_town": "Blaricum",
+   "source": "https://en.wikipedia.org/wiki/Blaricum"
+  },
+  "nl-laren": {
+   "lat": 52.25,
+   "lon": 5.23333,
+   "label_town": "Laren",
+   "source": "https://en.wikipedia.org/wiki/Laren%2C_North_Holland"
+  },
+  "nl-waalre": {
+   "lat": 51.4,
+   "lon": 5.46667,
+   "label_town": "Waalre",
+   "source": "https://en.wikipedia.org/wiki/Waalre"
+  },
+  "nl-nuenen": {
+   "lat": 51.47333,
+   "lon": 5.54667,
+   "label_town": "Nuenen",
+   "source": "https://en.wikipedia.org/wiki/Nuenen"
+  },
+  "fr-le-vesinet": {
+   "lat": 48.8923,
+   "lon": 2.1331,
+   "label_town": "Le Vésinet",
+   "source": "https://en.wikipedia.org/wiki/Le_V%C3%A9sinet"
+  },
+  "fr-louveciennes": {
+   "lat": 48.8608,
+   "lon": 2.1172,
+   "label_town": "Louveciennes",
+   "source": "https://en.wikipedia.org/wiki/Louveciennes"
+  },
+  "fr-ville-davray": {
+   "lat": 48.8261,
+   "lon": 2.1933,
+   "label_town": "Ville-d'Avray",
+   "source": "https://en.wikipedia.org/wiki/Ville-d%27Avray"
+  },
+  "fr-sarcelles": {
+   "lat": 48.9956,
+   "lon": 2.3808,
+   "label_town": "Sarcelles",
+   "source": "https://en.wikipedia.org/wiki/Sarcelles"
+  },
+  "fr-valbonne": {
+   "lat": 43.6424,
+   "lon": 7.0095,
+   "label_town": "Valbonne",
+   "source": "https://en.wikipedia.org/wiki/Valbonne"
+  },
+  "fr-mougins": {
+   "lat": 43.6008,
+   "lon": 6.9956,
+   "label_town": "Mougins",
+   "source": "https://en.wikipedia.org/wiki/Mougins"
+  },
+  "fr-opio": {
+   "lat": 43.66848,
+   "lon": 6.98203,
+   "label_town": "Opio",
+   "source": "https://nominatim.openstreetmap.org/search?q=Opio"
+  },
+  "de-kleinmachnow": {
+   "lat": 52.40361,
+   "lon": 13.22028,
+   "label_town": "Kleinmachnow",
+   "source": "https://en.wikipedia.org/wiki/Kleinmachnow"
+  },
+  "de-stahnsdorf": {
+   "lat": 52.39222,
+   "lon": 13.21667,
+   "label_town": "Stahnsdorf",
+   "source": "https://en.wikipedia.org/wiki/Stahnsdorf"
+  },
+  "de-grunwald": {
+   "lat": 48.03333,
+   "lon": 11.51667,
+   "label_town": "Grünwald",
+   "source": "https://en.wikipedia.org/wiki/Gr%C3%BCnwald%2C_Bavaria"
+  },
+  "de-pullach": {
+   "lat": 48.05,
+   "lon": 11.51667,
+   "label_town": "Pullach",
+   "source": "https://en.wikipedia.org/wiki/Pullach"
+  },
+  "de-gerlingen": {
+   "lat": 48.8,
+   "lon": 9.06528,
+   "label_town": "Gerlingen",
+   "source": "https://en.wikipedia.org/wiki/Gerlingen"
+  },
+  "ch-zollikon": {
+   "lat": 47.33333,
+   "lon": 8.58333,
+   "label_town": "Zollikon",
+   "source": "https://en.wikipedia.org/wiki/Zollikon"
+  },
+  "ch-kusnacht": {
+   "lat": 47.31667,
+   "lon": 8.58333,
+   "label_town": "Küsnacht",
+   "source": "https://en.wikipedia.org/wiki/K%C3%BCsnacht"
+  },
+  "ch-zumikon": {
+   "lat": 47.33333,
+   "lon": 8.61667,
+   "label_town": "Zumikon",
+   "source": "https://en.wikipedia.org/wiki/Zumikon"
+  },
+  "ch-cologny": {
+   "lat": 46.21556,
+   "lon": 6.18083,
+   "label_town": "Cologny",
+   "source": "https://en.wikipedia.org/wiki/Cologny"
+  },
+  "ch-vandoeuvres": {
+   "lat": 46.21667,
+   "lon": 6.2,
+   "label_town": "Vandœuvres",
+   "source": "https://en.wikipedia.org/wiki/Vand%C5%93uvres"
+  },
+  "ch-genthod": {
+   "lat": 46.26667,
+   "lon": 6.15,
+   "label_town": "Genthod",
+   "source": "https://en.wikipedia.org/wiki/Genthod"
+  },
+  "ch-lutry": {
+   "lat": 46.5,
+   "lon": 6.68333,
+   "label_town": "Lutry",
+   "source": "https://en.wikipedia.org/wiki/Lutry"
+  },
+  "ch-saint-sulpice": {
+   "lat": 46.51667,
+   "lon": 6.56667,
+   "label_town": "Saint-Sulpice",
+   "source": "https://en.wikipedia.org/wiki/Saint-Sulpice%2C_Vaud"
+  },
+  "se-djursholm": {
+   "lat": 59.39722,
+   "lon": 18.0875,
+   "label_town": "Djursholm",
+   "source": "https://en.wikipedia.org/wiki/Djursholm"
+  },
+  "se-danderyd": {
+   "lat": 59.4,
+   "lon": 18.08333,
+   "label_town": "Danderyd",
+   "source": "https://en.wikipedia.org/wiki/Danderyd_Municipality"
+  },
+  "se-hovas": {
+   "lat": 57.61537,
+   "lon": 11.93332,
+   "label_town": "Hovås",
+   "source": "https://nominatim.openstreetmap.org/search?q=Hov%C3%A5s%2C%20G%C3%B6teborg"
+  },
+  "se-saro": {
+   "lat": 57.5,
+   "lon": 11.93333,
+   "label_town": "Särö",
+   "source": "https://en.wikipedia.org/wiki/S%C3%A4r%C3%B6"
+  },
+  "dk-charlottenlund": {
+   "lat": 55.75047,
+   "lon": 12.55207,
+   "label_town": "Charlottenlund",
+   "source": "https://en.wikipedia.org/wiki/Charlottenlund"
+  },
+  "dk-vedbaek": {
+   "lat": 55.853,
+   "lon": 12.565,
+   "label_town": "Vedbæk",
+   "source": "https://en.wikipedia.org/wiki/Vedb%C3%A6k"
+  },
+  "dk-holte": {
+   "lat": 55.81251,
+   "lon": 12.46875,
+   "label_town": "Holte",
+   "source": "https://nominatim.openstreetmap.org/search?q=Holte"
+  },
+  "no-asker": {
+   "lat": 59.83528,
+   "lon": 10.435,
+   "label_town": "Asker (town)",
+   "source": "https://en.wikipedia.org/wiki/Asker_Municipality_%281838%E2%80%932020%29"
+  },
+  "no-stabekk": {
+   "lat": 59.9086,
+   "lon": 10.6036,
+   "label_town": "Stabekk",
+   "source": "https://en.wikipedia.org/wiki/Stabekk"
+  },
+  "fi-kauniainen": {
+   "lat": 60.20889,
+   "lon": 24.72889,
+   "label_town": "Kauniainen",
+   "source": "https://en.wikipedia.org/wiki/Kauniainen"
+  },
+  "fi-westend": {
+   "lat": 60.16667,
+   "lon": 24.8,
+   "label_town": "Westend",
+   "source": "https://en.wikipedia.org/wiki/Westend%2C_Espoo"
+  },
+  "es-valldoreix": {
+   "lat": 41.46667,
+   "lon": 2.05,
+   "label_town": "Valldoreix",
+   "source": "https://en.wikipedia.org/wiki/Valldoreix"
+  },
+  "es-alella": {
+   "lat": 41.495,
+   "lon": 2.296,
+   "label_town": "Alella",
+   "source": "https://en.wikipedia.org/wiki/Alella"
+  },
+  "es-la-moraleja": {
+   "lat": 40.515,
+   "lon": -3.64194,
+   "label_town": "La Moraleja",
+   "source": "https://en.wikipedia.org/wiki/La_Moraleja"
+  },
+  "pt-birre": {
+   "lat": 38.71551,
+   "lon": -9.44685,
+   "label_town": "Birre",
+   "source": "https://nominatim.openstreetmap.org/search?q=Birre"
+  },
+  "pt-quinta-da-marinha": {
+   "lat": 38.70189,
+   "lon": -9.4562,
+   "label_town": "Quinta da Marinha (Cascais)",
+   "source": "https://nominatim.openstreetmap.org/search?q=Quinta%20da%20Marinha%2C%20Cascais"
+  },
+  "pt-gulpilhares": {
+   "lat": 41.079,
+   "lon": -8.652,
+   "label_town": "Gulpilhares",
+   "source": "https://en.wikipedia.org/wiki/Gulpilhares"
+  },
+  "pt-valadares": {
+   "lat": 41.1,
+   "lon": -8.64,
+   "label_town": "Valadares (Vila Nova de Gaia)",
+   "source": "https://en.wikipedia.org/wiki/Valadares_%28Vila_Nova_de_Gaia%29"
+  },
+  "pl-konstancin": {
+   "lat": 52.08333,
+   "lon": 21.11667,
+   "label_town": "Konstancin-Jeziorna",
+   "source": "https://en.wikipedia.org/wiki/Konstancin-Jeziorna"
+  },
+  "pl-zabierzow": {
+   "lat": 50.11806,
+   "lon": 19.77972,
+   "label_town": "Zabierzów",
+   "source": "https://en.wikipedia.org/wiki/Zabierz%C3%B3w%2C_Lesser_Poland_Voivodeship"
+  },
+  "pl-modlnica": {
+   "lat": 50.12917,
+   "lon": 19.86694,
+   "label_town": "Modlnica",
+   "source": "https://en.wikipedia.org/wiki/Modlnica"
+  },
+  "cz-nebusice": {
+   "lat": 50.11122,
+   "lon": 14.32531,
+   "label_town": "Nebušice",
+   "source": "https://en.wikipedia.org/wiki/Nebu%C5%A1ice"
+  },
+  "cz-horomerice": {
+   "lat": 50.13167,
+   "lon": 14.33889,
+   "label_town": "Horoměřice",
+   "source": "https://en.wikipedia.org/wiki/Horom%C4%9B%C5%99ice"
+  },
+  "at-perchtoldsdorf": {
+   "lat": 48.11667,
+   "lon": 16.26667,
+   "label_town": "Perchtoldsdorf",
+   "source": "https://en.wikipedia.org/wiki/Perchtoldsdorf"
+  },
+  "at-hinterbruhl": {
+   "lat": 48.08333,
+   "lon": 16.23333,
+   "label_town": "Hinterbrühl",
+   "source": "https://en.wikipedia.org/wiki/Hinterbr%C3%BChl"
+  },
+  "it-basiglio": {
+   "lat": 45.35,
+   "lon": 9.16667,
+   "label_town": "Basiglio",
+   "source": "https://en.wikipedia.org/wiki/Basiglio"
+  },
+  "it-arcore": {
+   "lat": 45.62654,
+   "lon": 9.32148,
+   "label_town": "Arcore",
+   "source": "https://nominatim.openstreetmap.org/search?q=Arcore"
+  },
+  "lu-niederanven": {
+   "lat": 49.6514,
+   "lon": 6.2556,
+   "label_town": "Niederanven",
+   "source": "https://en.wikipedia.org/wiki/Niederanven"
+  },
+  "lu-sandweiler": {
+   "lat": 49.6167,
+   "lon": 6.2167,
+   "label_town": "Sandweiler",
+   "source": "https://en.wikipedia.org/wiki/Sandweiler"
+  },
+  "ee-viimsi": {
+   "lat": 59.49972,
+   "lon": 24.83361,
+   "label_town": "Viimsi",
+   "source": "https://en.wikipedia.org/wiki/Viimsi"
+  },
+  "ee-pringi": {
+   "lat": 59.53135,
+   "lon": 24.80058,
+   "label_town": "Pringi",
+   "source": "https://nominatim.openstreetmap.org/search?q=Pringi%2C%20Viimsi%20vald"
+  },
+  "be-lasne": {
+   "lat": 50.68333,
+   "lon": 4.48333,
+   "label_town": "Lasne",
+   "source": "https://en.wikipedia.org/wiki/Lasne"
+  },
+  "be-rhode-saint-genese": {
+   "lat": 50.75,
+   "lon": 4.35,
+   "label_town": "Rhode-Saint-Genèse (Sint-Genesius-Rode)",
+   "source": "https://en.wikipedia.org/wiki/Sint-Genesius-Rode"
+  },
+  "uk-manchester": {
+   "lat": 53.47944,
+   "lon": -2.24528,
+   "label_town": "Manchester",
+   "source": "https://en.wikipedia.org/wiki/Manchester"
+  },
+  "uk-leeds": {
+   "lat": 53.7975,
+   "lon": -1.54361,
+   "label_town": "Leeds",
+   "source": "https://en.wikipedia.org/wiki/Leeds"
+  },
+  "uk-glasgow": {
+   "lat": 55.86111,
+   "lon": -4.25,
+   "label_town": "Glasgow",
+   "source": "https://en.wikipedia.org/wiki/Glasgow"
+  },
+  "uk-gateshead": {
+   "lat": 54.95556,
+   "lon": -1.6,
+   "label_town": "Gateshead",
+   "source": "https://en.wikipedia.org/wiki/Gateshead"
+  },
+  "uk-liverpool": {
+   "lat": 53.4072,
+   "lon": -2.9917,
+   "label_town": "Liverpool",
+   "source": "https://en.wikipedia.org/wiki/Liverpool"
+  },
+  "uk-birmingham": {
+   "lat": 52.48,
+   "lon": -1.9025,
+   "label_town": "Birmingham",
+   "source": "https://en.wikipedia.org/wiki/Birmingham"
+  },
+  "uk-brighton": {
+   "lat": 50.82083,
+   "lon": -0.1375,
+   "label_town": "Brighton",
+   "source": "https://en.wikipedia.org/wiki/Brighton"
+  },
+  "uk-bournemouth": {
+   "lat": 50.72,
+   "lon": -1.88,
+   "label_town": "Bournemouth",
+   "source": "https://en.wikipedia.org/wiki/Bournemouth"
+  },
+  "uk-oxford": {
+   "lat": 51.75194,
+   "lon": -1.25778,
+   "label_town": "Oxford",
+   "source": "https://en.wikipedia.org/wiki/Oxford"
+  },
+  "uk-bristol": {
+   "lat": 51.45361,
+   "lon": -2.5975,
+   "label_town": "Bristol",
+   "source": "https://en.wikipedia.org/wiki/Bristol"
+  },
+  "uk-cardiff": {
+   "lat": 51.48167,
+   "lon": -3.17917,
+   "label_town": "Cardiff",
+   "source": "https://en.wikipedia.org/wiki/Cardiff"
+  },
+  "uk-edinburgh": {
+   "lat": 55.95333,
+   "lon": -3.18917,
+   "label_town": "Edinburgh",
+   "source": "https://en.wikipedia.org/wiki/Edinburgh"
+  },
+  "uk-newcastle": {
+   "lat": 54.97385,
+   "lon": -1.61316,
+   "label_town": "Newcastle",
+   "source": "https://nominatim.openstreetmap.org/search?q=Newcastle"
+  },
+  "uk-nottingham": {
+   "lat": 52.96,
+   "lon": -1.15,
+   "label_town": "Nottingham",
+   "source": "https://en.wikipedia.org/wiki/Nottingham"
+  },
+  "fr-marseille": {
+   "lat": 43.2964,
+   "lon": 5.37,
+   "label_town": "Marseille",
+   "source": "https://en.wikipedia.org/wiki/Marseille"
+  },
+  "fr-lyon": {
+   "lat": 45.7675,
+   "lon": 4.835,
+   "label_town": "Lyon",
+   "source": "https://en.wikipedia.org/wiki/Lyon"
+  },
+  "fr-strasbourg": {
+   "lat": 48.58333,
+   "lon": 7.74583,
+   "label_town": "Strasbourg",
+   "source": "https://en.wikipedia.org/wiki/Strasbourg"
+  },
+  "fr-toulouse": {
+   "lat": 43.6045,
+   "lon": 1.444,
+   "label_town": "Toulouse",
+   "source": "https://en.wikipedia.org/wiki/Toulouse"
+  },
+  "fr-bordeaux": {
+   "lat": 44.84,
+   "lon": -0.58,
+   "label_town": "Bordeaux",
+   "source": "https://en.wikipedia.org/wiki/Bordeaux"
+  },
+  "fr-grenoble": {
+   "lat": 45.17155,
+   "lon": 5.72239,
+   "label_town": "Grenoble",
+   "source": "https://en.wikipedia.org/wiki/Grenoble"
+  },
+  "fr-montpellier": {
+   "lat": 43.6119,
+   "lon": 3.8772,
+   "label_town": "Montpellier",
+   "source": "https://en.wikipedia.org/wiki/Montpellier"
+  },
+  "fr-lille": {
+   "lat": 50.6278,
+   "lon": 3.0583,
+   "label_town": "Lille",
+   "source": "https://en.wikipedia.org/wiki/Lille"
+  },
+  "fr-nancy": {
+   "lat": 48.69372,
+   "lon": 6.18341,
+   "label_town": "Nancy",
+   "source": "https://nominatim.openstreetmap.org/search?q=Nancy"
+  },
+  "fr-metz": {
+   "lat": 49.12028,
+   "lon": 6.17778,
+   "label_town": "Metz",
+   "source": "https://en.wikipedia.org/wiki/Metz"
+  },
+  "fr-aix": {
+   "lat": 43.5263,
+   "lon": 5.44543,
+   "label_town": "Aix-en-Provence",
+   "source": "https://en.wikipedia.org/wiki/Aix-en-Provence"
+  },
+  "fr-cannes": {
+   "lat": 43.5513,
+   "lon": 7.0128,
+   "label_town": "Cannes",
+   "source": "https://en.wikipedia.org/wiki/Cannes"
+  },
+  "de-frankfurt": {
+   "lat": 50.11056,
+   "lon": 8.68222,
+   "label_town": "Frankfurt",
+   "source": "https://en.wikipedia.org/wiki/Frankfurt"
+  },
+  "de-dusseldorf": {
+   "lat": 51.2256,
+   "lon": 6.7767,
+   "label_town": "Düsseldorf",
+   "source": "https://en.wikipedia.org/wiki/D%C3%BCsseldorf"
+  },
+  "de-cologne": {
+   "lat": 50.93639,
+   "lon": 6.95278,
+   "label_town": "Cologne",
+   "source": "https://en.wikipedia.org/wiki/Cologne"
+  },
+  "de-hamburg": {
+   "lat": 53.55,
+   "lon": 10,
+   "label_town": "Hamburg",
+   "source": "https://en.wikipedia.org/wiki/Hamburg"
+  },
+  "de-hanover": {
+   "lat": 52.36667,
+   "lon": 9.71667,
+   "label_town": "Hanover",
+   "source": "https://en.wikipedia.org/wiki/Hanover"
+  },
+  "de-leipzig": {
+   "lat": 51.34,
+   "lon": 12.375,
+   "label_town": "Leipzig",
+   "source": "https://en.wikipedia.org/wiki/Leipzig"
+  },
+  "nl-rotterdam": {
+   "lat": 51.92,
+   "lon": 4.48,
+   "label_town": "Rotterdam",
+   "source": "https://en.wikipedia.org/wiki/Rotterdam"
+  },
+  "nl-hague": {
+   "lat": 52.08,
+   "lon": 4.31,
+   "label_town": "The Hague",
+   "source": "https://en.wikipedia.org/wiki/The_Hague"
+  },
+  "nl-utrecht": {
+   "lat": 52.09083,
+   "lon": 5.12167,
+   "label_town": "Utrecht",
+   "source": "https://en.wikipedia.org/wiki/Utrecht"
+  },
+  "be-antwerp": {
+   "lat": 51.21778,
+   "lon": 4.40028,
+   "label_town": "Antwerp",
+   "source": "https://en.wikipedia.org/wiki/Antwerp"
+  },
+  "ch-basel": {
+   "lat": 47.55806,
+   "lon": 7.58778,
+   "label_town": "Basel",
+   "source": "https://en.wikipedia.org/wiki/Basel"
+  },
+  "ch-bern": {
+   "lat": 46.94806,
+   "lon": 7.4475,
+   "label_town": "Bern",
+   "source": "https://en.wikipedia.org/wiki/Bern"
+  },
+  "it-rome": {
+   "lat": 41.89333,
+   "lon": 12.48278,
+   "label_town": "Rome",
+   "source": "https://en.wikipedia.org/wiki/Rome"
+  },
+  "it-florence": {
+   "lat": 43.77139,
+   "lon": 11.25417,
+   "label_town": "Florence",
+   "source": "https://en.wikipedia.org/wiki/Florence"
+  },
+  "it-turin": {
+   "lat": 45.07917,
+   "lon": 7.67611,
+   "label_town": "Turin",
+   "source": "https://en.wikipedia.org/wiki/Turin"
+  },
+  "it-venice": {
+   "lat": 45.4375,
+   "lon": 12.33583,
+   "label_town": "Venice",
+   "source": "https://en.wikipedia.org/wiki/Venice"
+  },
+  "es-malaga": {
+   "lat": 36.71944,
+   "lon": -4.42,
+   "label_town": "Málaga",
+   "source": "https://en.wikipedia.org/wiki/M%C3%A1laga"
+  },
+  "es-valencia": {
+   "lat": 39.47,
+   "lon": -0.37639,
+   "label_town": "Valencia",
+   "source": "https://en.wikipedia.org/wiki/Valencia"
+  },
+  "hu-budapest": {
+   "lat": 47.4925,
+   "lon": 19.05139,
+   "label_town": "Budapest",
+   "source": "https://en.wikipedia.org/wiki/Budapest"
+  },
+  "ro-bucharest": {
+   "lat": 44.4325,
+   "lon": 26.10389,
+   "label_town": "Bucharest",
+   "source": "https://en.wikipedia.org/wiki/Bucharest"
+  },
+  "lv-riga": {
+   "lat": 56.94889,
+   "lon": 24.10639,
+   "label_town": "Riga",
+   "source": "https://en.wikipedia.org/wiki/Riga"
+  },
+  "gr-athens": {
+   "lat": 37.98417,
+   "lon": 23.72806,
+   "label_town": "Athens",
+   "source": "https://en.wikipedia.org/wiki/Athens"
+  },
+  "gr-thessaloniki": {
+   "lat": 40.6403,
+   "lon": 22.9356,
+   "label_town": "Thessaloniki",
+   "source": "https://en.wikipedia.org/wiki/Thessaloniki"
+  },
+  "sk-bratislava": {
+   "lat": 48.14389,
+   "lon": 17.10972,
+   "label_town": "Bratislava",
+   "source": "https://en.wikipedia.org/wiki/Bratislava"
+  },
+  "lt-vilnius": {
+   "lat": 54.68722,
+   "lon": 25.28,
+   "label_town": "Vilnius",
+   "source": "https://en.wikipedia.org/wiki/Vilnius"
+  },
+  "bg-sofia": {
+   "lat": 42.7,
+   "lon": 23.33,
+   "label_town": "Sofia",
+   "source": "https://en.wikipedia.org/wiki/Sofia"
+  },
+  "hr-zagreb": {
+   "lat": 45.81306,
+   "lon": 15.9775,
+   "label_town": "Zagreb",
+   "source": "https://en.wikipedia.org/wiki/Zagreb"
+  },
+  "rs-belgrade": {
+   "lat": 44.81778,
+   "lon": 20.45694,
+   "label_town": "Belgrade",
+   "source": "https://en.wikipedia.org/wiki/Belgrade"
+  },
+  "md-chisinau": {
+   "lat": 47.02278,
+   "lon": 28.83528,
+   "label_town": "Chișinău",
+   "source": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u"
+  },
+  "mc-monaco": {
+   "lat": 43.73111,
+   "lon": 7.42,
+   "label_town": "Monaco",
+   "source": "https://en.wikipedia.org/wiki/Monaco"
+  },
+  "gi-gibraltar": {
+   "lat": 36.14,
+   "lon": -5.35,
+   "label_town": "Gibraltar",
+   "source": "https://en.wikipedia.org/wiki/Gibraltar"
+  },
+  "pl-wroclaw": {
+   "lat": 51.11,
+   "lon": 17.0325,
+   "label_town": "Wrocław",
+   "source": "https://en.wikipedia.org/wiki/Wroc%C5%82aw"
+  },
+  "it-livorno": {
+   "lat": 43.55194,
+   "lon": 10.30833,
+   "label_town": "Livorno",
+   "source": "https://en.wikipedia.org/wiki/Livorno"
+  },
+  "jp-tokyo": {
+   "lat": 35.68972,
+   "lon": 139.69222,
+   "label_town": "Tokyo",
+   "source": "https://en.wikipedia.org/wiki/Tokyo"
+  },
+  "jp-kobe": {
+   "lat": 34.69,
+   "lon": 135.19556,
+   "label_town": "Kobe",
+   "source": "https://en.wikipedia.org/wiki/Kobe"
+  },
+  "jp-osaka": {
+   "lat": 34.69389,
+   "lon": 135.50222,
+   "label_town": "Osaka",
+   "source": "https://en.wikipedia.org/wiki/Osaka"
+  },
+  "jp-kyoto": {
+   "lat": 35.01161,
+   "lon": 135.76811,
+   "label_town": "Kyoto",
+   "source": "https://en.wikipedia.org/wiki/Kyoto"
+  }
+ },
+ "airports": {
+  "AGP": {
+   "lat": 36.67823,
+   "lon": -4.50021,
+   "name": "Málaga-Costa del Sol Airport",
+   "source": "https://ourairports.com/airports/LEMG/"
+  },
+  "ALB": {
+   "lat": 42.7483,
+   "lon": -73.8017,
+   "name": "Albany International Airport",
+   "source": "https://ourairports.com/airports/KALB/"
+  },
+  "AMS": {
+   "lat": 52.3086,
+   "lon": 4.76389,
+   "name": "Amsterdam Airport Schiphol",
+   "source": "https://ourairports.com/airports/EHAM/"
+  },
+  "ANR": {
+   "lat": 51.19067,
+   "lon": 4.46315,
+   "name": "Antwerp International Airport (Deurne)",
+   "source": "https://ourairports.com/airports/EBAW/"
+  },
+  "ARN": {
+   "lat": 59.64849,
+   "lon": 17.92883,
+   "name": "Stockholm-Arlanda Airport",
+   "source": "https://ourairports.com/airports/ESSA/"
+  },
+  "ATH": {
+   "lat": 37.9364,
+   "lon": 23.9445,
+   "name": "Athens Eleftherios Venizelos International Airport",
+   "source": "https://ourairports.com/airports/LGAV/"
+  },
+  "ATL": {
+   "lat": 33.6367,
+   "lon": -84.4281,
+   "name": "Hartsfield Jackson Atlanta International Airport",
+   "source": "https://ourairports.com/airports/KATL/"
+  },
+  "AUS": {
+   "lat": 30.19753,
+   "lon": -97.66201,
+   "name": "Austin Bergstrom International Airport",
+   "source": "https://ourairports.com/airports/KAUS/"
+  },
+  "BCN": {
+   "lat": 41.2971,
+   "lon": 2.07846,
+   "name": "Josep Tarradellas Barcelona-El Prat Airport",
+   "source": "https://ourairports.com/airports/LEBL/"
+  },
+  "BDL": {
+   "lat": 41.93856,
+   "lon": -72.68802,
+   "name": "Bradley International Airport",
+   "source": "https://ourairports.com/airports/KBDL/"
+  },
+  "BEG": {
+   "lat": 44.8184,
+   "lon": 20.3091,
+   "name": "Belgrade Nikola Tesla Airport",
+   "source": "https://ourairports.com/airports/LYBE/"
+  },
+  "BER": {
+   "lat": 52.36174,
+   "lon": 13.50234,
+   "name": "Berlin Brandenburg Airport",
+   "source": "https://ourairports.com/airports/EDDB/"
+  },
+  "BHX": {
+   "lat": 52.4539,
+   "lon": -1.74803,
+   "name": "Birmingham Airport",
+   "source": "https://ourairports.com/airports/EGBB/"
+  },
+  "BOD": {
+   "lat": 44.82865,
+   "lon": -0.71536,
+   "name": "Bordeaux–Mérignac Airport",
+   "source": "https://ourairports.com/airports/LFBD/"
+  },
+  "BOS": {
+   "lat": 42.36197,
+   "lon": -71.0079,
+   "name": "Boston Logan International Airport",
+   "source": "https://ourairports.com/airports/KBOS/"
+  },
+  "BRS": {
+   "lat": 51.38233,
+   "lon": -2.71645,
+   "name": "Bristol Airport",
+   "source": "https://ourairports.com/airports/EGGD/"
+  },
+  "BRU": {
+   "lat": 50.9014,
+   "lon": 4.48444,
+   "name": "Brussels Airport",
+   "source": "https://ourairports.com/airports/EBBR/"
+  },
+  "BSL": {
+   "lat": 47.60068,
+   "lon": 7.52112,
+   "name": "EuroAirport Basel–Mulhouse–Freiburg",
+   "source": "https://ourairports.com/airports/LFSB/"
+  },
+  "BTS": {
+   "lat": 48.1702,
+   "lon": 17.2127,
+   "name": "M. R. Štefánik Airport",
+   "source": "https://ourairports.com/airports/LZIB/"
+  },
+  "BUD": {
+   "lat": 47.43018,
+   "lon": 19.26239,
+   "name": "Budapest Liszt Ferenc International Airport",
+   "source": "https://ourairports.com/airports/LHBP/"
+  },
+  "BWI": {
+   "lat": 39.1754,
+   "lon": -76.6683,
+   "name": "Baltimore/Washington International Thurgood Marshall Airport",
+   "source": "https://ourairports.com/airports/KBWI/"
+  },
+  "CDG": {
+   "lat": 49.00896,
+   "lon": 2.55412,
+   "name": "Charles de Gaulle International Airport",
+   "source": "https://ourairports.com/airports/LFPG/"
+  },
+  "CGN": {
+   "lat": 50.8659,
+   "lon": 7.14274,
+   "name": "Cologne Bonn Airport",
+   "source": "https://ourairports.com/airports/EDDK/"
+  },
+  "CLE": {
+   "lat": 41.4117,
+   "lon": -81.8498,
+   "name": "Cleveland Hopkins International Airport",
+   "source": "https://ourairports.com/airports/KCLE/"
+  },
+  "CLT": {
+   "lat": 35.214,
+   "lon": -80.9431,
+   "name": "Charlotte Douglas International Airport",
+   "source": "https://ourairports.com/airports/KCLT/"
+  },
+  "CMH": {
+   "lat": 39.998,
+   "lon": -82.8919,
+   "name": "John Glenn Columbus International Airport",
+   "source": "https://ourairports.com/airports/KCMH/"
+  },
+  "CPH": {
+   "lat": 55.6179,
+   "lon": 12.656,
+   "name": "Copenhagen Kastrup Airport",
+   "source": "https://ourairports.com/airports/EKCH/"
+  },
+  "CVG": {
+   "lat": 39.0488,
+   "lon": -84.6678,
+   "name": "Cincinnati Northern Kentucky International Airport",
+   "source": "https://ourairports.com/airports/KCVG/"
+  },
+  "CWL": {
+   "lat": 51.3967,
+   "lon": -3.34333,
+   "name": "Cardiff International Airport",
+   "source": "https://ourairports.com/airports/EGFF/"
+  },
+  "DEN": {
+   "lat": 39.86003,
+   "lon": -104.67379,
+   "name": "Denver International Airport",
+   "source": "https://ourairports.com/airports/KDEN/"
+  },
+  "DFW": {
+   "lat": 32.8968,
+   "lon": -97.038,
+   "name": "Dallas Fort Worth International Airport",
+   "source": "https://ourairports.com/airports/KDFW/"
+  },
+  "DTW": {
+   "lat": 42.21377,
+   "lon": -83.35379,
+   "name": "Detroit Metropolitan Wayne County Airport",
+   "source": "https://ourairports.com/airports/KDTW/"
+  },
+  "DUB": {
+   "lat": 53.42871,
+   "lon": -6.26212,
+   "name": "Dublin Airport",
+   "source": "https://ourairports.com/airports/EIDW/"
+  },
+  "DUS": {
+   "lat": 51.2895,
+   "lon": 6.76678,
+   "name": "Düsseldorf Airport",
+   "source": "https://ourairports.com/airports/EDDL/"
+  },
+  "EDI": {
+   "lat": 55.95014,
+   "lon": -3.37229,
+   "name": "Edinburgh Airport",
+   "source": "https://ourairports.com/airports/EGPH/"
+  },
+  "EMA": {
+   "lat": 52.8311,
+   "lon": -1.32806,
+   "name": "East Midlands Airport",
+   "source": "https://ourairports.com/airports/EGNX/"
+  },
+  "ETZ": {
+   "lat": 48.9821,
+   "lon": 6.25132,
+   "name": "Metz-Nancy-Lorraine Airport",
+   "source": "https://ourairports.com/airports/LFJL/"
+  },
+  "EWR": {
+   "lat": 40.6894,
+   "lon": -74.17055,
+   "name": "Newark Liberty International Airport",
+   "source": "https://ourairports.com/airports/KEWR/"
+  },
+  "FCO": {
+   "lat": 41.80453,
+   "lon": 12.252,
+   "name": "Rome–Fiumicino Leonardo da Vinci International Airport",
+   "source": "https://ourairports.com/airports/LIRF/"
+  },
+  "FLL": {
+   "lat": 26.0726,
+   "lon": -80.1527,
+   "name": "Fort Lauderdale Hollywood International Airport",
+   "source": "https://ourairports.com/airports/KFLL/"
+  },
+  "FLR": {
+   "lat": 43.80856,
+   "lon": 11.20282,
+   "name": "Florence Airport, Peretola",
+   "source": "https://ourairports.com/airports/LIRQ/"
+  },
+  "FRA": {
+   "lat": 50.02671,
+   "lon": 8.55835,
+   "name": "Frankfurt Main Airport",
+   "source": "https://ourairports.com/airports/EDDF/"
+  },
+  "GLA": {
+   "lat": 55.8719,
+   "lon": -4.43306,
+   "name": "Glasgow Airport",
+   "source": "https://ourairports.com/airports/EGPF/"
+  },
+  "GOT": {
+   "lat": 57.6628,
+   "lon": 12.2798,
+   "name": "Göteborg Landvetter Airport",
+   "source": "https://ourairports.com/airports/ESGG/"
+  },
+  "GVA": {
+   "lat": 46.2381,
+   "lon": 6.10895,
+   "name": "Geneva International Airport",
+   "source": "https://ourairports.com/airports/LSGG/"
+  },
+  "HAJ": {
+   "lat": 52.4611,
+   "lon": 9.68508,
+   "name": "Hannover Airport",
+   "source": "https://ourairports.com/airports/EDDV/"
+  },
+  "HAM": {
+   "lat": 53.6304,
+   "lon": 9.98823,
+   "name": "Hamburg Helmut Schmidt Airport",
+   "source": "https://ourairports.com/airports/EDDH/"
+  },
+  "HEL": {
+   "lat": 60.31836,
+   "lon": 24.96334,
+   "name": "Helsinki Vantaa Airport",
+   "source": "https://ourairports.com/airports/EFHK/"
+  },
+  "IAD": {
+   "lat": 38.9445,
+   "lon": -77.4558,
+   "name": "Washington Dulles International Airport",
+   "source": "https://ourairports.com/airports/KIAD/"
+  },
+  "IAH": {
+   "lat": 29.9844,
+   "lon": -95.3414,
+   "name": "George Bush Intercontinental Airport",
+   "source": "https://ourairports.com/airports/KIAH/"
+  },
+  "ITM": {
+   "lat": 34.78085,
+   "lon": 135.44083,
+   "name": "Osaka Itami International Airport",
+   "source": "https://ourairports.com/airports/RJOO/"
+  },
+  "JAX": {
+   "lat": 30.49247,
+   "lon": -81.68781,
+   "name": "Jacksonville International Airport",
+   "source": "https://ourairports.com/airports/KJAX/"
+  },
+  "JFK": {
+   "lat": 40.63945,
+   "lon": -73.77932,
+   "name": "John F. Kennedy International Airport",
+   "source": "https://ourairports.com/airports/KJFK/"
+  },
+  "KRK": {
+   "lat": 50.0777,
+   "lon": 19.7848,
+   "name": "Kraków John Paul II International Airport",
+   "source": "https://ourairports.com/airports/EPKK/"
+  },
+  "LAS": {
+   "lat": 36.08336,
+   "lon": -115.15182,
+   "name": "Harry Reid International Airport",
+   "source": "https://ourairports.com/airports/KLAS/"
+  },
+  "LAX": {
+   "lat": 33.9425,
+   "lon": -118.408,
+   "name": "Los Angeles International Airport",
+   "source": "https://ourairports.com/airports/KLAX/"
+  },
+  "LBA": {
+   "lat": 53.8659,
+   "lon": -1.66057,
+   "name": "Leeds Bradford Airport",
+   "source": "https://ourairports.com/airports/EGNM/"
+  },
+  "LEJ": {
+   "lat": 51.42066,
+   "lon": 12.2327,
+   "name": "Leipzig/Halle Airport",
+   "source": "https://ourairports.com/airports/EDDP/"
+  },
+  "LGW": {
+   "lat": 51.14874,
+   "lon": -0.18574,
+   "name": "London Gatwick Airport",
+   "source": "https://ourairports.com/airports/EGKK/"
+  },
+  "LHR": {
+   "lat": 51.47075,
+   "lon": -0.45991,
+   "name": "London Heathrow Airport",
+   "source": "https://ourairports.com/airports/EGLL/"
+  },
+  "LIL": {
+   "lat": 50.56656,
+   "lon": 3.10243,
+   "name": "Lille Airport",
+   "source": "https://ourairports.com/airports/LFQQ/"
+  },
+  "LIS": {
+   "lat": 38.7813,
+   "lon": -9.13592,
+   "name": "Lisbon Humberto Delgado Airport",
+   "source": "https://ourairports.com/airports/LPPT/"
+  },
+  "LPL": {
+   "lat": 53.33486,
+   "lon": -2.84964,
+   "name": "Liverpool John Lennon Airport",
+   "source": "https://ourairports.com/airports/EGGP/"
+  },
+  "LUX": {
+   "lat": 49.62685,
+   "lon": 6.21213,
+   "name": "Luxembourg-Findel International Airport",
+   "source": "https://ourairports.com/airports/ELLX/"
+  },
+  "LYS": {
+   "lat": 45.726,
+   "lon": 5.09014,
+   "name": "Lyon Saint-Exupéry Airport",
+   "source": "https://ourairports.com/airports/LFLL/"
+  },
+  "MAD": {
+   "lat": 40.49341,
+   "lon": -3.57225,
+   "name": "Adolfo Suárez Madrid–Barajas Airport",
+   "source": "https://ourairports.com/airports/LEMD/"
+  },
+  "MAN": {
+   "lat": 53.34938,
+   "lon": -2.27952,
+   "name": "Manchester Airport",
+   "source": "https://ourairports.com/airports/EGCC/"
+  },
+  "MCO": {
+   "lat": 28.4294,
+   "lon": -81.309,
+   "name": "Orlando International Airport",
+   "source": "https://ourairports.com/airports/KMCO/"
+  },
+  "MIA": {
+   "lat": 25.79601,
+   "lon": -80.28975,
+   "name": "Miami International Airport",
+   "source": "https://ourairports.com/airports/KMIA/"
+  },
+  "MKE": {
+   "lat": 42.9472,
+   "lon": -87.8966,
+   "name": "General Mitchell International Airport",
+   "source": "https://ourairports.com/airports/KMKE/"
+  },
+  "MPL": {
+   "lat": 43.5762,
+   "lon": 3.96301,
+   "name": "Montpellier-Méditerranée Airport",
+   "source": "https://ourairports.com/airports/LFMT/"
+  },
+  "MRS": {
+   "lat": 43.43809,
+   "lon": 5.2125,
+   "name": "Marseille Provence Airport",
+   "source": "https://ourairports.com/airports/LFML/"
+  },
+  "MSP": {
+   "lat": 44.88008,
+   "lon": -93.22174,
+   "name": "Minneapolis–Saint Paul International Airport / Wold–Chamberlain Field",
+   "source": "https://ourairports.com/airports/KMSP/"
+  },
+  "MUC": {
+   "lat": 48.3538,
+   "lon": 11.7861,
+   "name": "Munich Airport",
+   "source": "https://ourairports.com/airports/EDDM/"
+  },
+  "MXP": {
+   "lat": 45.6306,
+   "lon": 8.72811,
+   "name": "Milan Malpensa International Airport",
+   "source": "https://ourairports.com/airports/LIMC/"
+  },
+  "NCE": {
+   "lat": 43.6584,
+   "lon": 7.21587,
+   "name": "Nice-Côte d'Azur Airport",
+   "source": "https://ourairports.com/airports/LFMN/"
+  },
+  "NCL": {
+   "lat": 55.03796,
+   "lon": -1.68958,
+   "name": "Newcastle International Airport",
+   "source": "https://ourairports.com/airports/EGNT/"
+  },
+  "NRT": {
+   "lat": 35.76858,
+   "lon": 140.38871,
+   "name": "Narita International Airport",
+   "source": "https://ourairports.com/airports/RJAA/"
+  },
+  "OPO": {
+   "lat": 41.2481,
+   "lon": -8.68139,
+   "name": "Francisco de Sá Carneiro Airport",
+   "source": "https://ourairports.com/airports/LPPR/"
+  },
+  "ORD": {
+   "lat": 41.9786,
+   "lon": -87.9048,
+   "name": "Chicago O'Hare International Airport",
+   "source": "https://ourairports.com/airports/KORD/"
+  },
+  "ORK": {
+   "lat": 51.8413,
+   "lon": -8.49111,
+   "name": "Cork International Airport",
+   "source": "https://ourairports.com/airports/EICK/"
+  },
+  "OSL": {
+   "lat": 60.1939,
+   "lon": 11.1004,
+   "name": "Oslo Airport",
+   "source": "https://ourairports.com/airports/ENGM/"
+  },
+  "OTP": {
+   "lat": 44.57179,
+   "lon": 26.10328,
+   "name": "Bucharest Henri Coandă International Airport",
+   "source": "https://ourairports.com/airports/LROP/"
+  },
+  "PDX": {
+   "lat": 45.5887,
+   "lon": -122.598,
+   "name": "Portland International Airport",
+   "source": "https://ourairports.com/airports/KPDX/"
+  },
+  "PHL": {
+   "lat": 39.8719,
+   "lon": -75.2411,
+   "name": "Philadelphia International Airport",
+   "source": "https://ourairports.com/airports/KPHL/"
+  },
+  "PHX": {
+   "lat": 33.4353,
+   "lon": -112.0059,
+   "name": "Phoenix Sky Harbor International Airport",
+   "source": "https://ourairports.com/airports/KPHX/"
+  },
+  "PIT": {
+   "lat": 40.4915,
+   "lon": -80.2329,
+   "name": "Pittsburgh International Airport",
+   "source": "https://ourairports.com/airports/KPIT/"
+  },
+  "PRG": {
+   "lat": 50.10087,
+   "lon": 14.25991,
+   "name": "Václav Havel Airport Prague",
+   "source": "https://ourairports.com/airports/LKPR/"
+  },
+  "PVD": {
+   "lat": 41.72504,
+   "lon": -71.42567,
+   "name": "Rhode Island T. F. Green International Airport",
+   "source": "https://ourairports.com/airports/KPVD/"
+  },
+  "RIX": {
+   "lat": 56.92075,
+   "lon": 23.97071,
+   "name": "Riga International Airport",
+   "source": "https://ourairports.com/airports/EVRA/"
+  },
+  "RMO": {
+   "lat": 46.92774,
+   "lon": 28.9317,
+   "name": "Chişinău International Airport",
+   "source": "https://ourairports.com/airports/LUKK/"
+  },
+  "SAN": {
+   "lat": 32.7336,
+   "lon": -117.19,
+   "name": "San Diego International Airport",
+   "source": "https://ourairports.com/airports/KSAN/"
+  },
+  "SAT": {
+   "lat": 29.5337,
+   "lon": -98.4698,
+   "name": "San Antonio International Airport",
+   "source": "https://ourairports.com/airports/KSAT/"
+  },
+  "SEA": {
+   "lat": 47.44794,
+   "lon": -122.31028,
+   "name": "Seattle–Tacoma International Airport",
+   "source": "https://ourairports.com/airports/KSEA/"
+  },
+  "SFO": {
+   "lat": 37.61981,
+   "lon": -122.37482,
+   "name": "San Francisco International Airport",
+   "source": "https://ourairports.com/airports/KSFO/"
+  },
+  "SKG": {
+   "lat": 40.51928,
+   "lon": 22.97001,
+   "name": "Thessaloniki Macedonia International Airport",
+   "source": "https://ourairports.com/airports/LGTS/"
+  },
+  "SLC": {
+   "lat": 40.78886,
+   "lon": -111.97987,
+   "name": "Salt Lake City International Airport",
+   "source": "https://ourairports.com/airports/KSLC/"
+  },
+  "SMF": {
+   "lat": 38.6954,
+   "lon": -121.591,
+   "name": "Sacramento International Airport",
+   "source": "https://ourairports.com/airports/KSMF/"
+  },
+  "SOF": {
+   "lat": 42.69636,
+   "lon": 23.41767,
+   "name": "Sofia Airport",
+   "source": "https://ourairports.com/airports/LBSF/"
+  },
+  "STR": {
+   "lat": 48.6899,
+   "lon": 9.22196,
+   "name": "Stuttgart Airport",
+   "source": "https://ourairports.com/airports/EDDS/"
+  },
+  "SXB": {
+   "lat": 48.5383,
+   "lon": 7.62823,
+   "name": "Strasbourg Airport",
+   "source": "https://ourairports.com/airports/LFST/"
+  },
+  "TLL": {
+   "lat": 59.41325,
+   "lon": 24.83264,
+   "name": "Lennart Meri Tallinn Airport",
+   "source": "https://ourairports.com/airports/EETN/"
+  },
+  "TLS": {
+   "lat": 43.6291,
+   "lon": 1.36382,
+   "name": "Toulouse-Blagnac Airport",
+   "source": "https://ourairports.com/airports/LFBO/"
+  },
+  "TLV": {
+   "lat": 32.0114,
+   "lon": 34.8867,
+   "name": "Ben Gurion International Airport",
+   "source": "https://ourairports.com/airports/LLBG/"
+  },
+  "TPA": {
+   "lat": 27.9755,
+   "lon": -82.5332,
+   "name": "Tampa International Airport",
+   "source": "https://ourairports.com/airports/KTPA/"
+  },
+  "TRN": {
+   "lat": 45.2008,
+   "lon": 7.64963,
+   "name": "Turin Airport",
+   "source": "https://ourairports.com/airports/LIMF/"
+  },
+  "TUS": {
+   "lat": 32.115,
+   "lon": -110.93805,
+   "name": "Tucson International Airport",
+   "source": "https://ourairports.com/airports/KTUS/"
+  },
+  "VCE": {
+   "lat": 45.5053,
+   "lon": 12.3519,
+   "name": "Venice Marco Polo Airport",
+   "source": "https://ourairports.com/airports/LIPZ/"
+  },
+  "VIE": {
+   "lat": 48.1103,
+   "lon": 16.5697,
+   "name": "Vienna International Airport",
+   "source": "https://ourairports.com/airports/LOWW/"
+  },
+  "VLC": {
+   "lat": 39.48916,
+   "lon": -0.48096,
+   "name": "Valencia Airport",
+   "source": "https://ourairports.com/airports/LEVC/"
+  },
+  "VNO": {
+   "lat": 54.6341,
+   "lon": 25.2858,
+   "name": "Vilnius International Airport",
+   "source": "https://ourairports.com/airports/EYVI/"
+  },
+  "WAW": {
+   "lat": 52.1657,
+   "lon": 20.9671,
+   "name": "Warsaw Chopin Airport",
+   "source": "https://ourairports.com/airports/EPWA/"
+  },
+  "WRO": {
+   "lat": 51.10372,
+   "lon": 16.8821,
+   "name": "Copernicus Wrocław Airport",
+   "source": "https://ourairports.com/airports/EPWR/"
+  },
+  "YEG": {
+   "lat": 53.3097,
+   "lon": -113.58,
+   "name": "Edmonton International Airport",
+   "source": "https://ourairports.com/airports/CYEG/"
+  },
+  "YHZ": {
+   "lat": 44.8808,
+   "lon": -63.5086,
+   "name": "Halifax / Stanfield International Airport",
+   "source": "https://ourairports.com/airports/CYHZ/"
+  },
+  "YOW": {
+   "lat": 45.3225,
+   "lon": -75.6692,
+   "name": "Ottawa Macdonald-Cartier International Airport",
+   "source": "https://ourairports.com/airports/CYOW/"
+  },
+  "YUL": {
+   "lat": 45.46784,
+   "lon": -73.74229,
+   "name": "Montreal / Pierre Elliott Trudeau International Airport",
+   "source": "https://ourairports.com/airports/CYUL/"
+  },
+  "YVR": {
+   "lat": 49.1939,
+   "lon": -123.184,
+   "name": "Vancouver International Airport",
+   "source": "https://ourairports.com/airports/CYVR/"
+  },
+  "YWG": {
+   "lat": 49.91,
+   "lon": -97.2399,
+   "name": "Winnipeg / James Armstrong Richardson International Airport",
+   "source": "https://ourairports.com/airports/CYWG/"
+  },
+  "YYC": {
+   "lat": 51.11882,
+   "lon": -114.00993,
+   "name": "Calgary International Airport",
+   "source": "https://ourairports.com/airports/CYYC/"
+  },
+  "YYZ": {
+   "lat": 43.67594,
+   "lon": -79.62942,
+   "name": "Toronto Pearson International Airport",
+   "source": "https://ourairports.com/airports/CYYZ/"
+  },
+  "ZAG": {
+   "lat": 45.7429,
+   "lon": 16.0688,
+   "name": "Zagreb Franjo Tuđman International Airport",
+   "source": "https://ourairports.com/airports/LDZA/"
+  },
+  "ZRH": {
+   "lat": 47.45806,
+   "lon": 8.54806,
+   "name": "Zürich Airport",
+   "source": "https://ourairports.com/airports/LSZH/"
+  }
+ }
+}

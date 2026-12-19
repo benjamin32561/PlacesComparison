@@ -1,0 +1,29 @@
+{
+ "country": "Finland",
+ "currency": "EUR",
+ "year": "2026",
+ "note": "Tax year 2026 (calendar year), single employee aged 27 (the age-based TyEL and unemployment rates are for under 53 and 18 to 64), mainland Finland, not a church member (no church tax), wages only. Earned income net of the 750 EUR work-expense deduction, the employee's TyEL, unemployment and sickness-allowance contributions is the pure earned income; the basic deduction (perusvähennys) takes it to the taxable income used for state tax, municipal tax and the health-care contribution. The earned-income credit (työtulovähennys) is set against state tax first and the remainder against municipal tax and the medical-care contribution in proportion. Yle tax has no credits. B is the employee's TyEL pension contribution (7.30%). Health is the two sickness-insurance contributions the law names: the medical-care contribution (sairaanhoitomaksu, 1.10% of taxable earned income) and the sickness-allowance contribution (päivärahamaksu, 0.88% of wages, not charged when wages are below 17,255 EUR a year); both are withheld from pay and both are in the stored A cell, so golden A is the stored A less this health layer.",
+ "years": {
+  "2026": {
+   "work_expense_deduction": 750,
+   "tyel_rate": 0.073,
+   "unemployment_rate": 0.0089,
+   "daily_allowance": {"rate": 0.0088, "minimum_wages": 17255},
+   "medical_care_rate": 0.011,
+   "basic_deduction": {"max": 4265, "rate": 0.18},
+   "state_tax_bands": [[22000, 0.1264], [32600, 0.19], [40100, 0.3025], [52100, 0.3325], [null, 0.375]],
+   "earned_income_credit": {"rate": 0.18, "max": 3430, "reduction_from": 35000, "reduction_rate": 0.02, "reduction_to": 50550},
+   "yle_tax": {"rate": 0.025, "from": 15150, "max": 160},
+   "sources": {
+    "withholding_decision": "https://vero.fi/syventavat-vero-ohjeet/paatokset/47363/verohallinnon-paatos-ennakonpidatysprosenttien-laskentaperusteista-palkkatuloa-varten-ja-ennakonkannossa-maarattavan-ennakkoveron-laskentaperusteista-vuodelle-2026/",
+    "state_scale": "https://www.veronmaksajat.fi/neuvot/henkiloverotus/tyo-elake-ja-etuudet/ansiotulojen-verot-ja-maksut/valtion-tulovero/",
+    "municipal_rates": "https://www.finlex.fi/api/media/statute/729385/mainPdf/main.pdf"
+   }
+  }
+ },
+ "places": {
+  "fi-helsinki": {"municipal_rate": 0.053},
+  "fi-westend": {"municipal_rate": 0.053},
+  "fi-kauniainen": {"municipal_rate": 0.047}
+ }
+}

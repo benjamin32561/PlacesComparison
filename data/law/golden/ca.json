@@ -1,0 +1,21 @@
+{
+ "note": "Cases the Canadian income-law module must reproduce, in CAD, each with where the expected amounts come from. A here is income tax plus employee CPP/QPP, EI and QPIP WITHOUT the Ontario Health Premium, which is its own layer (the stored Ontario tax cell A_usd includes it, and the stored healthcare cell shows it as already inside A).",
+ "cases": [
+  {"place": "ca-toronto", "gross": 256302.0, "A": 95694.35, "B": 0, "health": 900.0,
+   "source": "The stored, sourced $180,000 figures (gross CAD 256,302 = $180,000 x 1.4239; CRA T4127 2026 tables 8.22-8.29), read 2026-12-09: stored A CAD 96,594.35 less the Ontario Health Premium CAD 900.00 (T4127 V2 schedule, maximum reached at 200,600 of taxable income), which is the stored healthcare public_annual of CAD 900. All nine Ontario places share it."},
+  {"place": "ca-toronto", "gross": 30000.0, "A": 4217.86, "B": 0, "health": 300.0,
+   "source": "Built by hand from CRA T4127 (2026 tables 8.22-8.28) at CAD 30,000: CPP 4.95% x 26,500 = 1,311.75, first additional 1% = 265.00, EI 1.63% = 489.00; taxable income 29,735; federal 14% x 29,735 less 14% x (16,452 + 1,311.75 + 489 + 1,501 Canada employment amount) = 1,397.38; Ontario 5.05% x 29,735 less 5.05% x (12,989 + 1,311.75 + 489) = 754.74, no surtax, tax reduction nil (2 x 300 less 754.74 is negative); Ontario Health Premium min(300, 6% x (29,735 - 20,000)) = 300 (V2 formula). Not from an official calculator."},
+  {"place": "ca-vancouver", "gross": 30000.0, "A": 3745.62, "B": 0,
+   "source": "Built by hand from CRA T4127 and gov.bc.ca at CAD 30,000: federal and CPP/EI as for Toronto (1,397.38 + 1,576.75 + 489.00); BC 5.6% x 29,735 less 5.6% x (13,216 + 1,311.75 + 489) = 824.26, less the tax reduction credit 690 - 3.56% x (29,735 - 25,570) = 541.73, so 282.53. Not from an official calculator."},
+  {"place": "ca-calgary", "gross": 256302.0, "A": 86042.85, "B": 0,
+   "source": "The stored, sourced $180,000 figure for Alberta (CRA T4127 2026 tables 8.22-8.29), read 2026-12-09; no health layer (Alberta has no premium). Edmonton is the same."},
+  {"place": "ca-halifax", "gross": 256302.0, "A": 103986.10, "B": 0,
+   "source": "The stored, sourced $180,000 figure for Nova Scotia (CRA T4127 2026 tables 8.22-8.29), read 2026-12-09."},
+  {"place": "ca-montreal", "gross": 256302.0, "A": 104629.08, "B": 0,
+   "source": "The stored, sourced $180,000 figure for Quebec (CRA T4127 2026 tables 8.22-8.29; Revenu Quebec 2026 rates, basic amount 18,952, deduction for workers), read 2026-12-09; the stored healthcare cell is 0."},
+  {"place": "ca-vancouver", "gross": 256302.0, "A": 89678.04, "B": 0,
+   "source": "The stored, sourced $180,000 figure for British Columbia (CRA T4127 2026 tables 8.22-8.29; gov.bc.ca 2026 rates), read 2026-12-09; MSP premiums ended in 2020 so no health layer. Victoria is the same."},
+  {"place": "ca-winnipeg", "gross": 256302.0, "A": 97613.17, "B": 0,
+   "source": "The stored, sourced $180,000 figure for Manitoba (CRA T4127 2026 tables 8.22-8.29, Manitoba BPAMB formula), read 2026-12-09, including the stored decision to subtract the CAD 625 Renters Affordability Tax Credit (the owner's decision 3, 2026-12-10)."}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "country": "Bulgaria",
+ "currency": "EUR",
+ "year": "2026",
+ "note": "Calendar year 2026, in euro (Bulgaria adopted the euro on 1 January 2026). Employee born after 31 December 1959, employment contract, third category of labour, resident. Contributions are charged on the monthly insurable income up to the maximum (EUR 2,111.64 from January to July, EUR 2,300 from August to December); the module treats the year as twelve equal months. Contributions are also charged on at least the minimum insurable income (ZBDOO 2026 art. 9, annexes 1 and 1A): the module uses the lowest minimum of the tables (EUR 550.66 to July, EUR 620.20 from August, the figure for unskilled work in an ordinary activity); managers, specialists and technicians and some activities have higher minimums that are not encoded, and part-time proportional minimums are not encoded. Income tax is a flat 10% on the pay after the employee's mandatory contributions (pension, sickness and maternity, unemployment, health and the universal pension fund); there is no personal allowance for an employee and no municipal income tax. A is the income tax plus the pension, sickness and maternity and unemployment contributions; health is the 3.2% employee share of the 8% health insurance contribution; B is the 2.2% employee share into the universal pension fund (II pillar, compulsory for those born after 1959 under KSO art. 127 and 157).",
+ "years": {
+  "2026": {
+   "insurable_income_monthly": [
+    {"months": 7, "floor": 550.66, "cap": 2111.64},
+    {"months": 5, "floor": 620.20, "cap": 2300}
+   ],
+   "employee_rates": {
+    "pension": 0.0658,
+    "sickness_maternity": 0.014,
+    "unemployment": 0.004,
+    "health": 0.032,
+    "universal_pension_fund": 0.022
+   },
+   "income_tax_rate": 0.10,
+   "sources": {
+    "insurable_income": "https://noi.bg/dohod01082026",
+    "minimum_insurable_income": "https://nssi.bg/wp-content/uploads/zbdoo-2026.pdf",
+    "contributions": "https://nra.web.egov.bg/upload/4429/0bf217383d070f1e90d4f8ec23ec7e3e5767c719/%D0%97%D0%9C%D0%94%D0%A2_01.01.2026%D0%B3.docx",
+    "rates_table": "https://noi.bg/wp-content/uploads/Darjavni_slujiteli.pdf",
+    "health": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244981",
+    "income_tax": "https://nra.web.egov.bg/upload/4378/5811e89dfd37bbb0fe1e2b54f6395f1fa0b5073b/%D0%97%D0%94%D0%94%D0%A4%D0%9B+%D1%81%D0%B5%D0%BF%D1%82%D0%B5%D0%BC%D0%B2%D1%80%D0%B8+2026.docx",
+    "upf": "https://nssi.bg/wp-content/uploads/KCO-7.pdf"
+   }
+  }
+ },
+ "places": {}
+}

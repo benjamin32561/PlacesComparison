@@ -1,0 +1,9 @@
+{
+ "note": "Cases the UK income-law module must reproduce, in GBP, each with where the expected amounts come from.",
+ "cases": [
+  {"place": "uk-london", "gross": 138525.48, "A": 53320.58, "B": 2201.5,
+   "source": "The stored, sourced $180,000 figures (HMRC rates and thresholds for employers 2026 to 2027; gov.uk workplace pensions), read 2026-12-09."},
+  {"place": "uk-glasgow", "gross": 138525.48, "A": 58907.69, "B": 2201.5,
+   "source": "The stored, sourced $180,000 figures (HMRC Scottish rates and thresholds 2026 to 2027), read 2026-12-09."}
+ ]
+}

@@ -1,0 +1,355 @@
+{
+ "note": "Cases the US income-law module must reproduce, in USD (A without Medicare; health = employee Medicare), each with where the expected amounts come from. No official calculator was reachable: the off-salary cases are plain arithmetic on the official printed schedules, computed outside the module.",
+ "cases": [
+  {
+   "place": "us-albany",
+   "gross": 180000.0,
+   "A": 53684.76,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-atherton",
+   "gross": 180000.0,
+   "A": 57784.86,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-atlanta",
+   "gross": 180000.0,
+   "A": 51327.5,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-austin",
+   "gross": 180000.0,
+   "A": 43094.0,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-baltimore",
+   "gross": 180000.0,
+   "A": 57468.2,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-boston",
+   "gross": 180000.0,
+   "A": 52402.0,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell. Stored A local_value $55,212 is stale: its own note and value say $55,012 (rental deduction at the $4,000 cap), used here."
+  },
+  {
+   "place": "us-bronx",
+   "gross": 180000.0,
+   "A": 59778.18,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-charlotte",
+   "gross": 180000.0,
+   "A": 49767.28,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-cherry-hill",
+   "gross": 180000.0,
+   "A": 53006.64,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-cherry-hills",
+   "gross": 180000.0,
+   "A": 51097.6,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-chicago",
+   "gross": 180000.0,
+   "A": 51859.21,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-cincinnati",
+   "gross": 180000.0,
+   "A": 50847.38,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-cleveland",
+   "gross": 180000.0,
+   "A": 52107.38,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-denver",
+   "gross": 180000.0,
+   "A": 51166.6,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-detroit",
+   "gross": 180000.0,
+   "A": 54798.85,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-fairfield-county",
+   "gross": 180000.0,
+   "A": 54044.0,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-fox-chapel",
+   "gross": 180000.0,
+   "A": 50598.0,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-great-falls",
+   "gross": 180000.0,
+   "A": 52629.9,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-lake-oswego",
+   "gross": 180000.0,
+   "A": 60620.9,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-lakewood",
+   "gross": 180000.0,
+   "A": 53052.04,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-mercer-island",
+   "gross": 180000.0,
+   "A": 45590.89,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-metrowest-nj",
+   "gross": 180000.0,
+   "A": 53028.38,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-middlesex-monmouth",
+   "gross": 180000.0,
+   "A": 53006.91,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-milwaukee",
+   "gross": 180000.0,
+   "A": 51693.36,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-minneapolis",
+   "gross": 180000.0,
+   "A": 55182.94,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-northern-nj",
+   "gross": 180000.0,
+   "A": 52979.12,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-philadelphia",
+   "gross": 180000.0,
+   "A": 55473.5,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-phoenix",
+   "gross": 180000.0,
+   "A": 47191.5,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-pittsburgh",
+   "gross": 180000.0,
+   "A": 54198.0,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-portland",
+   "gross": 180000.0,
+   "A": 61452.4,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-portland-me",
+   "gross": 180000.0,
+   "A": 55965.28,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-providence",
+   "gross": 180000.0,
+   "A": 51142.13,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-salt-lake-city",
+   "gross": 180000.0,
+   "A": 51104.0,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-tenafly",
+   "gross": 180000.0,
+   "A": 52860.79,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-upper-st-clair",
+   "gross": 180000.0,
+   "A": 51138.0,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell."
+  },
+  {
+   "place": "us-washington-dc",
+   "gross": 180000.0,
+   "A": 55519.0,
+   "health": 2610.0,
+   "source": "The stored, sourced $180,000 figure (data/domains/tax A_usd, read 2026-12-10; sources in its note) minus the stored Medicare ($2,610, the healthcare cell public_annual_usd, 'already inside tax A'), health = that Medicare cell. The stored DC A is the law's: DC's own $15,000 standard deduction for 2026 (OTR notice of 23 Nov 2026)."
+  },
+  {
+   "place": "us-houston",
+   "gross": 30000.0,
+   "A": 3280.0,
+   "health": 435.0,
+   "source": "Hand arithmetic from official schedules: IRS 2026 brackets and $16,100 standard deduction (IRS inflation-adjustment release), Social Security base $184,500 (IRS Pub. 15), Medicare per IRS Topic 560; Texas has no income tax."
+  },
+  {
+   "place": "us-houston",
+   "gross": 500000.0,
+   "A": 149573.25,
+   "health": 9950.0,
+   "source": "Hand arithmetic from official schedules: IRS 2026 brackets and $16,100 standard deduction (IRS inflation-adjustment release), Social Security base $184,500 (IRS Pub. 15), Medicare per IRS Topic 560; Texas has no income tax."
+  },
+  {
+   "place": "us-providence",
+   "gross": 98500.0,
+   "A": 23107.38,
+   "health": 1428.25,
+   "source": "RI 2026 uniform schedule: taxable income $82,050 (= $98,500 - $11,200 standard deduction - $5,250 exemption) owes $3,076.88 (printed in the schedule); TDI 1.1% (below the $100,000 base); IRS 2026 brackets and $16,100 standard deduction (IRS inflation-adjustment release), Social Security base $184,500 (IRS Pub. 15), Medicare per IRS Topic 560"
+  },
+  {
+   "place": "us-portland-me",
+   "gross": 85850.0,
+   "A": 19925.95,
+   "health": 1244.83,
+   "source": "Maine 2026 rate schedule: taxable $64,850 (= $85,850 - $15,700 standard deduction (no phase-out under $102,250) - $5,300 exemption) owes $4,117 (printed); PFML 0.5%; IRS 2026 brackets and $16,100 standard deduction (IRS inflation-adjustment release), Social Security base $184,500 (IRS Pub. 15), Medicare per IRS Topic 560"
+  },
+  {
+   "place": "us-atherton",
+   "gross": 500000.0,
+   "A": 199615.75,
+   "health": 9950.0,
+   "source": "CA 2026 Schedule X printed row ($39,951.95 + 11.3% over $460,927) on taxable $494,100, less the $158 exemption credit; SDI 1.3% of all wages; IRS 2026 brackets and $16,100 standard deduction (IRS inflation-adjustment release), Social Security base $184,500 (IRS Pub. 15), Medicare per IRS Topic 560"
+  },
+  {
+   "place": "us-bronx",
+   "gross": 400000.0,
+   "A": 156049.98,
+   "health": 7600.0,
+   "source": "NY IT-2105-I: printed 2026 schedule row ($12,141 + 6.85% over $215,400) plus worksheet 8's recapture ($567 base + $2,047 fully phased in) on taxable $392,000; NYC printed row ($1,813 + 3.876% over $50,000) less the rate-reduction credit ($21 + 0.228% over $12,000; the $62.50 fixed credit stops above $250,000); SDI $31.20, PFL $411.91 (cap); IRS 2026 brackets and $16,100 standard deduction (IRS inflation-adjustment release), Social Security base $184,500 (IRS Pub. 15), Medicare per IRS Topic 560"
+  },
+  {
+   "place": "us-bronx",
+   "gross": 24000.0,
+   "A": 3499.14,
+   "health": 348.0,
+   "source": "NY IT-2105-I printed rows on taxable $16,000 ($586 + 5.4% over $13,900); household credit $40 (Tax Law s.606(b), income $20,000 to $25,000); NYC row ($369 + 3.762% over $12,000) less the fixed $62.50 and the rate-reduction credit; SDI capped at $31.20, PFL 0.432%; IRS 2026 brackets and $16,100 standard deduction (IRS inflation-adjustment release), Social Security base $184,500 (IRS Pub. 15), Medicare per IRS Topic 560"
+  },
+  {
+   "place": "us-tenafly",
+   "gross": 500000.0,
+   "A": 179724.04,
+   "health": 9950.0,
+   "source": "NJ-1040 2026 Table A printed rows (6.37% less $2,126.25 to $500,000) on $500,000 - $1,000 - $6,566.40 (18% of $36,480 rent); payroll: UI+WF 0.425% of $44,800, DI 0.19% and FLI 0.23% of $171,100 (NJ Labor, 2026); IRS 2026 brackets and $16,100 standard deduction (IRS inflation-adjustment release), Social Security base $184,500 (IRS Pub. 15), Medicare per IRS Topic 560"
+  },
+  {
+   "place": "us-portland",
+   "gross": 150000.0,
+   "A": 48462.4,
+   "health": 2175.0,
+   "source": "OR 2026 Chart S printed row ($10,618 + 9.9% over $125,000) on $150,000 - $2,900 standard deduction (subtraction of federal tax is nil from $145,000 of AGI); Paid Leave Oregon 0.6%, transit 0.1%; Metro SHS 1% over $128,000; Multnomah PFA 1.5% over $125,000; Arts tax $50; IRS 2026 brackets and $16,100 standard deduction (IRS inflation-adjustment release), Social Security base $184,500 (IRS Pub. 15), Medicare per IRS Topic 560"
+  },
+  {
+   "place": "us-seattle",
+   "gross": 500000.0,
+   "A": 153962.46,
+   "health": 9950.0,
+   "source": "WA Cares 0.58% of all wages (WA Cares Fund); PFML 1.13% to $184,500, employee 71.43%; no income tax; IRS 2026 brackets and $16,100 standard deduction (IRS inflation-adjustment release), Social Security base $184,500 (IRS Pub. 15), Medicare per IRS Topic 560"
+  },
+  {
+   "place": "us-new-haven",
+   "gross": 30000.0,
+   "A": 3804.0,
+   "health": 435.0,
+   "source": "CT TPG-211 (2026): exemption $15,000 (full to $30,000 of AGI), Table B ($200 + 4.5% of the excess over $10,000) on $15,000, Table E credit .12 at $30,000, no add-back or recapture; Paid Leave 0.5%; IRS 2026 brackets and $16,100 standard deduction (IRS inflation-adjustment release), Social Security base $184,500 (IRS Pub. 15), Medicare per IRS Topic 560"
+  },
+  {
+   "place": "us-washington-dc",
+   "gross": 500000.0,
+   "A": 190960.75,
+   "health": 9950.0,
+   "source": "DC OTR printed schedule row ($19,650 + 9.25% over $250,000) on $500,000 - $15,000 standard deduction (OTR notice of 23 Nov 2026); IRS 2026 brackets and $16,100 standard deduction (IRS inflation-adjustment release), Social Security base $184,500 (IRS Pub. 15), Medicare per IRS Topic 560"
+  },
+  {
+   "place": "us-denver",
+   "gross": 5000.0,
+   "A": 332.0,
+   "health": 72.5,
+   "source": "Colorado taxes federal taxable income (nil at $5,000); Denver's OPT needs $500 a month ($5,000 is $417); FAMLI employee 0.44%; IRS 2026 brackets and $16,100 standard deduction (IRS inflation-adjustment release), Social Security base $184,500 (IRS Pub. 15), Medicare per IRS Topic 560"
+  },
+  {
+   "place": "us-pittsburgh",
+   "gross": 30000.0,
+   "A": 5174.0,
+   "health": 435.0,
+   "source": "PA 3.07% flat, UC withholding 0.07%, Pittsburgh EIT 3% (1% city + 2% school district) and the $52 local services tax (DCED register); IRS 2026 brackets and $16,100 standard deduction (IRS inflation-adjustment release), Social Security base $184,500 (IRS Pub. 15), Medicare per IRS Topic 560"
+  }
+ ]
+}

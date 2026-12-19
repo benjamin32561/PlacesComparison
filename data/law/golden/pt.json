@@ -1,0 +1,19 @@
+{
+ "note": "Cases the Portuguese income-law module must reproduce, in EUR, each with where the expected amounts come from.",
+ "cases": [
+   {"place": "pt-birre", "gross": 165669.66, "A": 77676.42, "B": 0.0,
+    "source": "The stored, sourced $180,000 figure (CIRS art. 25, 68 as in Decreto-Lei 212/2026, 68-A, 78-B, 78-E; Lei 73/2013 art. 26 with the Portal das Financas municipal shares for 2026), read 2026-12-09 and 2026-12-10."},
+   {"place": "pt-gulpilhares", "gross": 165669.66, "A": 76481.39, "B": 0.0,
+    "source": "The stored, sourced $180,000 figure (CIRS art. 25, 68 as in Decreto-Lei 212/2026, 68-A, 78-B, 78-E; Lei 73/2013 art. 26 with the Portal das Financas municipal shares for 2026), read 2026-12-09 and 2026-12-10."},
+   {"place": "pt-lisbon", "gross": 165669.66, "A": 74987.6, "B": 0.0,
+    "source": "The stored, sourced $180,000 figure (CIRS art. 25, 68 as in Decreto-Lei 212/2026, 68-A, 78-B, 78-E; Lei 73/2013 art. 26 with the Portal das Financas municipal shares for 2026), read 2026-12-09 and 2026-12-10."},
+   {"place": "pt-porto", "gross": 165669.66, "A": 76481.39, "B": 0.0,
+    "source": "The stored, sourced $180,000 figure (CIRS art. 25, 68 as in Decreto-Lei 212/2026, 68-A, 78-B, 78-E; Lei 73/2013 art. 26 with the Portal das Financas municipal shares for 2026), read 2026-12-09 and 2026-12-10."},
+   {"place": "pt-quinta-da-marinha", "gross": 165669.66, "A": 77676.42, "B": 0.0,
+    "source": "The stored, sourced $180,000 figure (CIRS art. 25, 68 as in Decreto-Lei 212/2026, 68-A, 78-B, 78-E; Lei 73/2013 art. 26 with the Portal das Financas municipal shares for 2026), read 2026-12-09 and 2026-12-10."},
+   {"place": "pt-valadares", "gross": 165669.66, "A": 76481.39, "B": 0.0,
+    "source": "The stored, sourced $180,000 figure (CIRS art. 25, 68 as in Decreto-Lei 212/2026, 68-A, 78-B, 78-E; Lei 73/2013 art. 26 with the Portal das Financas municipal shares for 2026), read 2026-12-09 and 2026-12-10."},
+   {"place": "pt-lisbon", "gross": 12880.0, "A": 1416.8, "B": 0.0,
+    "source": "Statutory worked case: CIRS art. 70 sets the minimum-of-existence reference value at EUR 12,880 (14 x the EUR 920 minimum wage), and pay up to it carries no IRS, so A is the Social Security alone, 11% x 12,880 = EUR 1,416.80 (the abatement leaves a taxable income whose tax equals the EUR 250 general-expenses deduction). https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs70.aspx"}
+ ]
+}

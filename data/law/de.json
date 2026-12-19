@@ -1,0 +1,53 @@
+{
+ "country": "Germany",
+ "currency": "EUR",
+ "year": "2026",
+ "note": "Calendar year 2026. Single employee, age 27, no children, statutory health insurance (GKV), no church tax (the stored A does not include it). A is income tax (EStG §32a tariff, computed as an annual assessment) plus the solidarity surcharge plus the employee's pension, unemployment and long-term-care (Pflegeversicherung, with the childless surcharge) contributions. health is the employee's statutory health insurance: half of the general rate plus half of the BMG average Zusatzbeitrag (the stored healthcare cell shows the 7.3% part as public_annual_usd and the 1.45% Zusatzbeitrag as other_annual_usd; the module returns both as the one health layer). B is 0: no law forces a contribution into the employee's own fund (BetrAVG §1a is optional); the statutory pension is in A. Taxable income = gross minus the employee allowance (§9a), the special-expense allowance (§10c), the pension contributions (§10(1) no. 2a), the health contributions less 4% for the sick-pay entitlement and the care contributions (§10(1) no. 3); unemployment contributions are deductible only if the health, care and unemployment total is above the cap (§10(4)), which for an employee is EUR 1,900. Saxony (Leipzig): the employee carries 1 point of the care contribution alone (SGB XI §58(3)), so the employee's care rate is 0.5 points higher than elsewhere (the employer's falls by 0.5; 2.3% instead of 1.8% before the childless surcharge). Low pay (pay spread over 12 equal months): up to the Geringfügigkeitsgrenze (EUR 603 a month) the job is a Minijob: no income tax for the employee (the employer pays the flat tax, EStG §40a(2)), no health, unemployment or care contribution, and the employee's own pension share is 3.6% (18.6% less the employer's flat 15%), at least on a base of EUR 175 a month; the employee's right to opt out of that pension share is not modelled (the default is that it is paid). From EUR 603.01 to EUR 2,000 a month (Übergangsbereich, Midijob) the employee's contributions run on a reduced base that rises to full pay at EUR 2,000 (SGB IV §20(2a)); the childless care surcharge is on the reduced total base. Not modelled: the employer-side shares, a monthly pay that varies, several jobs. The pension contribution never reaches the §10(3) deduction cap at any pay (18.6% of the EUR 101,400 ceiling is EUR 18,860.40 against a cap of about EUR 25,000), so the cap is not modelled.",
+ "years": {
+  "2026": {
+   "tariff": {
+    "basic_allowance": 12348,
+    "zone2_upper": 17799,
+    "zone2": [914.51, 1400],
+    "zone3_upper": 69878,
+    "zone3": [173.10, 2397, 1034.87],
+    "zone4_upper": 277825,
+    "zone4": [0.42, 11135.63],
+    "zone5": [0.45, 19470.38]
+   },
+   "employee_allowance": 1230,
+   "special_expense_allowance": 36,
+   "provision_cap": 1900,
+   "sick_pay_reduction": 0.04,
+   "solidarity": {"rate": 0.055, "exemption": 20350, "mitigation_rate": 0.119},
+   "pension": {"employee_rate": 0.093, "ceiling": 101400},
+   "unemployment": {"employee_rate": 0.013, "ceiling": 101400},
+   "health": {"employee_rate": 0.073, "average_additional_employee_rate": 0.0145, "ceiling": 69750},
+   "care": {"employee_rate": 0.018, "childless_surcharge": 0.006, "ceiling": 69750},
+   "minijob": {"limit_monthly": 603, "employer_pension_rate": 0.15, "pension_minimum_base_monthly": 175},
+   "transition_zone": {"upper_monthly": 2000, "factor_f": 0.6619},
+   "months": 12,
+   "sources": {
+    "minijob": "https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Allgemeine-Informationen/Wissenswertes-zur-Rente/FAQs/Minijobs/Minijobs.html",
+    "minijob_limit": "https://www.gesetze-im-internet.de/sgb_4/__8.html",
+    "minijob_flat_tax": "https://www.gesetze-im-internet.de/estg/__40a.html",
+    "transition_zone": "https://www.deutsche-rentenversicherung.de/DRV/DE/Experten/Arbeitgeber-und-Steuerberater/summa-summarum/Lexikon/U/uebergangsbereich.html",
+    "transition_zone_statute": "https://www.gesetze-im-internet.de/sgb_4/__20.html",
+    "income_tax": "https://www.gesetze-im-internet.de/estg/__32a.html",
+    "employee_allowance": "https://www.gesetze-im-internet.de/estg/__9a.html",
+    "special_expense_allowance": "https://www.gesetze-im-internet.de/estg/__10c.html",
+    "provision": "https://www.gesetze-im-internet.de/estg/__10.html",
+    "solidarity": "https://www.gesetze-im-internet.de/solzg_1995/__4.html",
+    "solidarity_exemption": "https://www.gesetze-im-internet.de/solzg_1995/__3.html",
+    "pension_unemployment": "https://www.deutsche-rentenversicherung.de/DRV/DE/Experten/Zahlen-und-Fakten/Werte-der-Rentenversicherung/werte-der-rentenversicherung_node.html",
+    "health": "https://www.bundesgesundheitsministerium.de/beitraege",
+    "care": "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/die-pflegeversicherung/finanzierung/seite",
+    "care_employee_split": "https://www.gesetze-im-internet.de/sgb_11/__58.html",
+    "care_childless": "https://www.gesetze-im-internet.de/sgb_11/__55.html"
+   }
+  }
+ },
+ "places": {
+  "de-leipzig": {"care_employee_extra": 0.005}
+ }
+}

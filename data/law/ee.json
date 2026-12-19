@@ -1,0 +1,22 @@
+{
+ "country": "Estonia",
+ "currency": "EUR",
+ "year": "2026",
+ "note": "Calendar tax year 2026. Resident employee, age 27 (inside the cohort that joined the mandatory II pillar), no children, employed all year, with the basic exemption claimed from the one employer. A = income tax + the employee's 1.6% unemployment insurance premium; the premium and the II-pillar contribution are deducted before income tax together with the basic exemption of EUR 700 a month (EUR 8,400 a year, no longer tapering with income from 2026). B = the II-pillar funded pension contribution at the default 2% of gross pay (4% or 6% only on the person's application); the state's extra 4% comes from the employer's social tax and is not the employee's payment. The 22% rate holds for 2026: the increase to 24% planned for 2026 was cancelled (EMTA news, 18 December 2025). Tallinn, Viimsi and Pringi have no municipal income tax, so no place needs parameters. The employer's 33% social tax and 0.8% unemployment premium are excluded; the employee pays no health contribution.",
+ "years": {
+  "2026": {
+   "income_tax_rate": 0.22,
+   "basic_exemption": 8400,
+   "unemployment_insurance_rate": 0.016,
+   "funded_pension_rate": 0.02,
+   "sources": {
+    "income_tax": "https://emta.ee/en/private-client/taxes-and-payment/declaration-income/tax-rates",
+    "basic_exemption": "https://www.emta.ee/en/private-client/taxes-and-payment/tax-incentives/calculation-basic-exemption",
+    "unemployment_insurance": "https://www.emta.ee/en/business-client/taxes-and-payment/income-and-social-taxes/unemployment-insurance-premiums",
+    "funded_pension": "https://emta.ee/en/private-client/taxes-and-payment/declaration-income/tax-rates",
+    "rate_unchanged": "https://emta.ee/en/news/reminder-increase-basic-exemption-contact-your-employer"
+   }
+  }
+ },
+ "places": {}
+}

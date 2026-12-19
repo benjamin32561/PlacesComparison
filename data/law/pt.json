@@ -1,0 +1,56 @@
+{
+ "country": "Portugal",
+ "currency": "EUR",
+ "year": "2026",
+ "note": "Tax year 2026 (1 January to 31 December), mainland Portugal. The person: single, age 27, employee (category A) for the whole year, no dependants, tax resident in the place's municipality, renting the main home. A is the employee's Social Security (11% of all pay, no ceiling) plus IRS: the taxable income is the pay less the specific deduction (art. 25 CIRS: the greater of 8.54 x IAS and the compulsory Social Security paid) less the minimum-of-existence abatement (art. 70, zero above about EUR 16,500 of pay); the art. 68 scale (as cut by Decreto-Lei 212/2026, using the average-rate method of art. 68(2)) plus the art. 68-A solidarity surcharge gives the tax before deductions; the deductions from the tax are the renter relief (art. 78-E: 15% of rent, at most EUR 900 in 2026, assumed used in full, i.e. rent of EUR 6,000 or more) and the general family expenses (art. 78-B: 35% of invoiced spending, at most EUR 250, assumed used in full); the municipality then returns to its residents the part of its 5% share of the IRS (after those deductions) that it does not keep (Lei 73/2013 art. 26(4)). The municipal shares are those the Portal das Financas lists for 2026 income. B is 0: Social Security is the state pool and Portugal has no compulsory personal fund. There is no income-based health payment (the SNS is funded from general taxation). IRS Jovem (CIRS art. 12-B, opt-in for the first ten years of earned income up to age 35) is not applied, by the project's decision.",
+ "years": {
+  "2026": {
+   "social_security_rate": 0.11,
+   "ias": 537.13,
+   "specific_deduction_ias_multiple": 8.54,
+   "irs_table": [
+    [8342, 0.122, 0.12200],
+    [12587, 0.152, 0.13212],
+    [17838, 0.207, 0.15416],
+    [23089, 0.236, 0.17277],
+    [29397, 0.306, 0.20136],
+    [43090, 0.346, 0.24732],
+    [46566, 0.431, 0.26103],
+    [86634, 0.446, 0.34658],
+    [null, 0.48, null]
+   ],
+   "solidarity_surcharge": [[80000, 0.0], [250000, 0.025], [null, 0.05]],
+   "deductions": {"rent": 900, "general_family_expenses": 250},
+   "municipal_share": 0.05,
+   "existence_minimum": {
+    "reference_floor": 12880,
+    "reference_ias_multiple": 21.0,
+    "no_abatement_above_ias_multiple": 30.8,
+    "second_slope": 2.60,
+    "third_slope": 1.35,
+    "third_divisor": 3.60,
+    "general_expenses_limit": 250
+   },
+   "sources": {
+    "social_security": "https://www.seg-social.pt/ptss/pssd/documento/cmd3e0ssc0019hn2y4z341qa8",
+    "irs_table": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs68.aspx",
+    "surcharge": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs68a.aspx",
+    "specific_deduction": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs25.aspx",
+    "existence_minimum": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs70.aspx",
+    "rent_deduction": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs78e.aspx",
+    "family_expenses": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs78b.aspx",
+    "municipal_share": "https://pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=1&nid=1989&pagina=1&tabela=leis",
+    "ias": "https://rtp.pt/noticias/economia/indexante-dos-apoios-sociais-sobe-para-537-13-euros-em-2026_n1706890",
+    "scale_decree": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2026-1190825214"
+   }
+  }
+ },
+ "places": {
+  "pt-lisbon": {"municipality": "Lisboa", "keeps": 0.0},
+  "pt-porto": {"municipality": "Porto", "keeps": 0.025},
+  "pt-birre": {"municipality": "Cascais", "keeps": 0.045},
+  "pt-quinta-da-marinha": {"municipality": "Cascais", "keeps": 0.045},
+  "pt-gulpilhares": {"municipality": "Vila Nova de Gaia", "keeps": 0.025},
+  "pt-valadares": {"municipality": "Vila Nova de Gaia", "keeps": 0.025}
+ }
+}

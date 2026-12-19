@@ -1,0 +1,21 @@
+{
+ "note": "Cases the Spanish income-law module must reproduce, in EUR, each with where the expected amounts come from.",
+ "cases": [
+   {"place": "es-alella", "gross": 165669.66, "A": 67097.18, "B": 0.0,
+    "source": "The stored, sourced $180,000 figure (Orden PJC/297/2026; LIRPF art. 19, 20, 63; Ministry of Finance 'Tributacion autonomica, medidas 2026'), read 2026-12-09. The stored A is 67097.19; the law's lines (each at its own rate) sum to 67097.18: the stored figure rounds the four ordinary Social Security rates together, so the golden uses the law's 67097.18 (one cent)."},
+   {"place": "es-barcelona", "gross": 165669.66, "A": 67097.18, "B": 0.0,
+    "source": "The stored, sourced $180,000 figure (Orden PJC/297/2026; LIRPF art. 19, 20, 63; Ministry of Finance 'Tributacion autonomica, medidas 2026'), read 2026-12-09. The stored A is 67097.19; the law's lines (each at its own rate) sum to 67097.18: the stored figure rounds the four ordinary Social Security rates together, so the golden uses the law's 67097.18 (one cent)."},
+   {"place": "es-la-moraleja", "gross": 165669.66, "A": 63100.52, "B": 0.0,
+    "source": "The stored, sourced $180,000 figure (Orden PJC/297/2026; LIRPF art. 19, 20, 63; Ministry of Finance 'Tributacion autonomica, medidas 2026'), read 2026-12-09."},
+   {"place": "es-madrid", "gross": 165669.66, "A": 63100.52, "B": 0.0,
+    "source": "The stored, sourced $180,000 figure (Orden PJC/297/2026; LIRPF art. 19, 20, 63; Ministry of Finance 'Tributacion autonomica, medidas 2026'), read 2026-12-09."},
+   {"place": "es-malaga", "gross": 165669.66, "A": 65755.37, "B": 0.0,
+    "source": "The stored, sourced $180,000 figure (Orden PJC/297/2026; LIRPF art. 19, 20, 63; Ministry of Finance 'Tributacion autonomica, medidas 2026'), read 2026-12-09. The stored A is 65755.38; the law's lines (each at its own rate) sum to 65755.37: the stored figure rounds the four ordinary Social Security rates together, so the golden uses the law's 65755.37 (one cent)."},
+   {"place": "es-valencia", "gross": 165669.66, "A": 70100.03, "B": 0.0,
+    "source": "The stored, sourced $180,000 figure (Orden PJC/297/2026; LIRPF art. 19, 20, 63; Ministry of Finance 'Tributacion autonomica, medidas 2026'), read 2026-12-09. The stored A is 70100.04; the law's lines (each at its own rate) sum to 70100.03: the stored figure rounds the four ordinary Social Security rates together, so the golden uses the law's 70100.03 (one cent)."},
+   {"place": "es-valldoreix", "gross": 165669.66, "A": 67097.18, "B": 0.0,
+    "source": "The stored, sourced $180,000 figure (Orden PJC/297/2026; LIRPF art. 19, 20, 63; Ministry of Finance 'Tributacion autonomica, medidas 2026'), read 2026-12-09. The stored A is 67097.19; the law's lines (each at its own rate) sum to 67097.18: the stored figure rounds the four ordinary Social Security rates together, so the golden uses the law's 67097.18 (one cent)."},
+   {"place": "es-madrid", "gross": 17000.0, "A": 1105.0, "B": 0.0,
+    "source": "Official worked example: the Ministry of Finance's 17 February 2026 note on RDL 5/2026 says a worker paid EUR 17,000 pays EUR 0 of IRPF in 2026 (EUR 356 in 2025); the Social Security is 6.50% x 17,000 = EUR 1,105.00 at the Orden PJC/297/2026 employee rates (no solidarity contribution below the cap). https://www.hacienda.gob.es/gl-ES/Prensa/Noticias/Paginas/2026/20260217-NP-CM-SMI-DEDUCCION-2026.aspx"}
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "note": "Cases the Norway income-law module must reproduce, in NOK, each with where the expected amounts come from.",
+ "cases": [
+  {"place": "no-oslo", "gross": 1779948, "A": 670893, "B": 0,
+   "source": "The stored, sourced $180,000 figure (local_value NOK 670,893.00; same figure for no-asker and no-stabekk; Skatteetaten rates 2026, regjeringen.no skattesatser 2026), read 2026-12-19. Health: stored 0, trygdeavgift stays inside A."},
+  {"place": "no-asker", "gross": 150000, "A": 11400, "B": 0,
+   "source": "Worked by hand from the Skatteetaten 2026 rate pages (no official calculator or worked example was reachable). Ordinary income 150,000 - 69,000 minstefradrag - 114,540 personfradrag is below zero, so no tax on ordinary income; no trinnskatt below 226,100; trygdeavgift min(7.6% x 150,000 = 11,400; 25% x (150,000 - 99,650) = 12,587.50) = 11,400."},
+  {"place": "no-stabekk", "gross": 100000, "A": 87.5, "B": 0,
+   "source": "Worked by hand from the Skatteetaten 2026 rate pages (no official example reachable): only trygdeavgift, 25% x (100,000 - 99,650) = 87.50, because the phase-in cap is lower than 7.6%."}
+ ]
+}

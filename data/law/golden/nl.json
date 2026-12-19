@@ -1,0 +1,11 @@
+{
+ "note": "Cases the Netherlands income-law module must reproduce, in EUR, each with where the expected amounts come from.",
+ "cases": [
+  {"place": "nl-amsterdam", "gross": 165669.66, "A": 71938.63, "B": 0,
+   "source": "The stored, sourced $180,000 figure (local_value, all nine Dutch places share it): Belastingdienst box 1 2026 and the 2026 general-credit and labour-credit tables, read 2026-12-19. Both credits are zero at this income. B is the stored sourced 0 (no statutory employee pension). Health stays a stored flat-premium cell."},
+  {"place": "nl-utrecht", "gross": 60000, "A": 15906.47, "B": 0,
+   "source": "Worked by hand from the same Belastingdienst 2026 tables (no official calculator or worked example for 2026 was reachable): 13,900.67 + 7,931.55 = 21,832.22 tax; general credit 3,115 - 6.398% x (60,000 - 29,736) = 1,178.71; labour credit 5,685 - 6.51% x (60,000 - 45,592) = 4,747.04; A = 15,906.47."},
+  {"place": "nl-amsterdam", "gross": 20000, "A": 547.43, "B": 0,
+   "source": "Worked by hand from the same Belastingdienst 2026 tables (no official calculator or worked example for 2026 was reachable), low pay where both credits are large: 35.75% x 20,000 = 7,150 tax; general credit 3,115 (income below 29,737); labour credit 996 + 31.009% x (20,000 - 11,965) = 3,487.57; A = 547.43."}
+ ]
+}

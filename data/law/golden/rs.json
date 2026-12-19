@@ -1,0 +1,10 @@
+{
+ "note": "Cases the Serbian income-law module must reproduce, in RSD, each with where the expected amounts come from. A here is salary tax plus the annual income tax plus the employee's pension and unemployment contributions WITHOUT the health contribution, which is its own layer (the stored tax cell A_usd includes it). B is 0: Serbia forces no individual account. The 2026 average annual wage behind the annual tax is provisional (see data/law/rs.json).",
+ "cases": [
+  {"place": "rs-belgrade", "gross": 19567998.0, "A": 3538051.4, "B": 0.0, "health": 452882.76,
+   "source": "The stored, sourced $180,000 figures (gross RSD 19,567,998 = RSD 1,630,666.50 a month, read 2026-12-10), with the health contribution split out: stored A RSD 3,990,934.16 less stored health RSD 452,882.76 = RSD 3,538,051.40. Salary tax 1,915,734.60, annual tax 325,225.40 on the provisional 2026 average annual wage RSD 1,976,568 (12 x RZS January-September 2026 gross average RSD 164,714), pension 14% x 732,820 x 12 = 1,231,137.60, unemployment 0.75% = 65,953.80."},
+  {"place": "rs-belgrade", "gross": 1200000.0, "A": 255934.8, "B": 0.0, "health": 61800.0,
+   "source": "Worked example of RSD 100,000 a month gross for 2026 (https://feruvi.rs/alati/bruto-u-neto-kalkulator and https://platica.rs/cesta-pitanja, private sites; no official calculator was reachable): contributions PIO 14,000 + health 5,150 + unemployment 750, salary tax 10% x (100,000 - 34,221) = 6,577.90, net 73,522.10; a year of it is below the annual-tax threshold. A = 12 x (6,577.90 + 14,000 + 750); health = 12 x 5,150."},
+  {"place": "rs-belgrade", "gross": 600000.0, "A": 109730.49, "B": 0.0, "health": 31701.55, "source": "RSD 50,000 a month, below the minimum contribution base RSD 51,297 (hand computed from the Zakon o doprinosima art. 37, 44 and ZPDG art. 15a, 16; no official worked example was reachable): salary tax 10% x (50,000 - 34,221) x 12 = 18,934.80; pension 14% and unemployment 0.75% and health 5.15% of 51,297 x 12 = 615,564 give 86,178.96, 4,616.73 and 31,701.55; below the annual-tax threshold."}
+ ]
+}

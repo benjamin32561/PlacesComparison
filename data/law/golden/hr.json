@@ -1,0 +1,10 @@
+{
+ "note": "Cases the Croatian income-law module must reproduce, in EUR, each with where the expected amounts come from. Health insurance is employer-only in Croatia, so there is no health figure.",
+ "cases": [
+  {"place": "hr-zagreb", "gross": 165669.66, "A": 51448.65, "B": 7174.8,
+   "source": "The stored, sourced $180,000 figures (gross EUR 165,669.66 = EUR 13,805.81 a month, above the EUR 11,958 monthly maximum base, Naredba NN 150/2025; Zagreb 23%/33%; read 2026-12-10): pillar I 15% x EUR 143,496 = 21,524.40, pillar II 5% = 7,174.80, tax base 129,770.46, tax 36,824.25 less 50% of the lower-rate tax (6,900) = 29,924.25; A = 29,924.25 + 21,524.40."},
+  {"place": "hr-zagreb", "gross": 96000.0, "A": 24468.0, "B": 4800.0,
+   "source": "Worked example of EUR 8,000 a month gross in Zagreb, netoplaca.hr 2026 (https://netoplaca.hr/vodic/porez-za-mlade; a private site, no official worked example was reachable): annual base EUR 69,600, tax 13,800 + 3,168 = 16,968, refund for a person aged 26-30 EUR 6,900, so tax 10,068; pillar I 15% x 96,000 = 14,400 (A = 24,468), pillar II 5% = 4,800."},
+  {"place": "hr-zagreb", "gross": 6000.0, "A": 1363.21, "B": 454.4, "source": "EUR 500 a month, below the minimum base (hand computed from Naredba NN 150/2025 art. 3, minimum monthly base EUR 757.34, and Zakon o doprinosima art. 200(3); no official worked example was reachable): pillar I 15% x 9,088.08 = 1,363.21, pillar II 5% = 454.40; the tax base 6,000 - 1,817.61 - 7,200 is below zero, so no income tax."}
+ ]
+}

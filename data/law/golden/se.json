@@ -1,0 +1,19 @@
+{
+ "note": "Cases the Sweden income-law module must reproduce, in SEK, each with where the expected amounts come from.",
+ "cases": [
+  {"place": "se-stockholm", "gross": 1857817.8, "A": 753265.48, "B": 0,
+   "source": "The stored, sourced $180,000 figure (local_value SEK 753,265.48; Skatteverket SKV 433 technical description 2026 and 2026 municipal rate file), read 2026-12-19. Health: stored 0, no income-based health payment."},
+  {"place": "se-danderyd", "gross": 1857817.8, "A": 757855.29, "B": 0,
+   "source": "The stored, sourced $180,000 figure (local_value SEK 757,855.29; same figure for se-djursholm), read 2026-12-19."},
+  {"place": "se-gothenburg", "gross": 1857817.8, "A": 791762.37, "B": 0,
+   "source": "The stored, sourced $180,000 figure (local_value SEK 791,762.37; same figure for se-hovas), read 2026-12-19."},
+  {"place": "se-saro", "gross": 1857817.8, "A": 791427.29, "B": 0,
+   "source": "The stored, sourced $180,000 figure (local_value SEK 791,427.29; Kungsbacka), read 2026-12-19."},
+  {"place": "se-skv433-table34", "gross": 216000, "A": 35889, "B": 0,
+   "source": "Skatteverket, SKV 433 bilaga 3 'Exempelsamling' 2026, exempel 1 (monthly pay 18,000, table column 1, rate 34): SUMMA SKATT FOR AR 35,889."},
+  {"place": "se-skv433-table34", "gross": 31200, "A": 2331, "B": 0,
+   "source": "Skatteverket, SKV 433 bilaga 3 'Exempelsamling' 2026, exempel 2 (monthly pay 2,600, low income: the pension-fee credit is limited by municipal tax): SUMMA SKATT FOR AR 2,331."},
+  {"place": "se-skv433-table34", "gross": 1020000, "A": 359353, "B": 0,
+   "source": "Skatteverket, SKV 433 bilaga 3 'Exempelsamling' 2026, exempel 3 (monthly pay 85,000, state tax and pension-fee ceiling): SUMMA SKATT FOR AR 359,353."}
+ ]
+}

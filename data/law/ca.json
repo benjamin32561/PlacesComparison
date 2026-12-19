@@ -1,0 +1,83 @@
+{
+ "country": "Canada",
+ "currency": "CAD",
+ "year": "2026",
+ "note": "Calendar tax year 2026. The person is a single employee, age 27, no dependants, resident in the place's province on 31 December. A is federal income tax + provincial income tax (Ontario: incl. surtax and tax reduction; Quebec: Revenu Quebec tax after the federal abatement) + employee CPP (QPP in Quebec, base + first additional + second additional/CPP2) + EI (Quebec rate) + QPIP (Quebec). Only non-refundable credits that every single employee has are used: the basic personal amount, base CPP/QPP, EI (and QPIP federally), the Canada employment amount; Quebec's basic amount already covers its own contributions. Refundable credits and benefits are not counted, with one exception the project decided (the owner's decision 3, 2026-12-10): Manitoba's flat Renters Affordability Tax Credit of CAD 625 is subtracted from A for a Manitoba place. Additional CPP/QPP contributions (first additional 1% and CPP2 4%) are deducted from taxable income (federal, provincial, Quebec). health is the Ontario Health Premium, a schedule on taxable income (V2 of CRA T4127), never part of A; Quebec's health services fund contribution is paid by the employer only, so Quebec has no employee health line. B is 0: no law makes an employee pay into a fund of their own (CPP/QPP are public plans, in A; RRSPs and workplace pensions are voluntary). Federal and Manitoba basic personal amounts are rounded to the cent as CRA's formula note says. Alberta's K5P supplemental credit is not used: it can only apply where K1P+K2P exceeds about 4,994, far above what this person's Alberta credits reach (8% of about 27,400).",
+ "years": {
+  "2026": {
+   "federal": {
+    "bands": [[58523, 0.14], [117045, 0.205], [181440, 0.26], [258482, 0.29], [null, 0.33]],
+    "lowest_rate": 0.14,
+    "bpa_max": 16452,
+    "bpa_min": 14829,
+    "bpa_phase_from": 181440,
+    "bpa_phase_to": 258482,
+    "canada_employment_amount": 1501,
+    "quebec_abatement": 0.165
+   },
+   "cpp": {
+    "exemption": 3500,
+    "ympe": 74600,
+    "yampe": 85000,
+    "base_rate": 0.0495,
+    "qpp_base_rate": 0.0530,
+    "first_additional_rate": 0.01,
+    "second_additional_rate": 0.04
+   },
+   "ei": {"max_insurable": 68900, "rate": 0.0163, "quebec_rate": 0.0130},
+   "qpip": {"max_insurable": 103000, "rate": 0.0043},
+   "provinces": {
+    "AB": {"name": "Alberta", "bpa": 22769,
+           "bands": [[61200, 0.08], [154259, 0.10], [185111, 0.12], [246813, 0.13], [370220, 0.14], [null, 0.15]]},
+    "BC": {"name": "British Columbia", "bpa": 13216,
+           "bands": [[50363, 0.056], [100728, 0.077], [115648, 0.105], [140430, 0.1229], [190405, 0.147], [265545, 0.168], [null, 0.205]],
+           "tax_reduction": {"max": 690, "threshold": 25570, "factor": 0.0356}},
+    "MB": {"name": "Manitoba", "bpa_max": 15780, "bpa_phase_from": 200000, "bpa_phase_to": 400000,
+           "bands": [[47000, 0.108], [100000, 0.1275], [null, 0.174]],
+           "renters_credit": 625},
+    "NS": {"name": "Nova Scotia", "bpa": 11932,
+           "bands": [[30995, 0.0879], [61991, 0.1495], [97417, 0.1667], [157124, 0.175], [null, 0.21]]},
+    "ON": {"name": "Ontario", "bpa": 12989,
+           "bands": [[53891, 0.0505], [107785, 0.0915], [150000, 0.1116], [220000, 0.1216], [null, 0.1316]],
+           "surtax": {"first_threshold": 5818, "first_rate": 0.20, "second_threshold": 7446, "second_rate": 0.36},
+           "tax_reduction_base": 300,
+           "health_premium": [[20000, 0, 0, 0], [36000, 0.06, 0, 300], [48000, 0.06, 300, 450], [72000, 0.25, 450, 600], [200000, 0.25, 600, 750], [null, 0.25, 750, 900]]},
+    "QC": {"name": "Quebec", "bpa": 18952, "credit_rate": 0.14,
+           "bands": [[54345, 0.14], [108680, 0.19], [132245, 0.24], [null, 0.2575]],
+           "worker_deduction_rate": 0.06, "worker_deduction_max": 1450}
+   },
+   "sources": {
+    "federal": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan/t4127-jan-payroll-deductions-formulas-computer-programs.html",
+    "federal_amounts": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "cpp_ei": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan/t4127-jan-payroll-deductions-formulas-computer-programs.html",
+    "alberta": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan/t4127-jan-payroll-deductions-formulas-computer-programs.html",
+    "british_columbia": "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/personal/tax-rates",
+    "british_columbia_credits": "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/personal/credits/basic",
+    "manitoba": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4008-payroll-deductions-supplementary-tables/t4008mb-jan/t4008mb-january-general-information.html",
+    "manitoba_credits": "https://www.gov.mb.ca/finance/personal/pcredits.html",
+    "nova_scotia": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan/t4127-jan-payroll-deductions-formulas-computer-programs.html",
+    "ontario": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan/t4127-jan-payroll-deductions-formulas-computer-programs.html",
+    "quebec": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/income-tax-rates/",
+    "quebec_qpp_ei_qpip": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan/t4127-jan-payroll-deductions-formulas-computer-programs.html"
+   }
+  }
+ },
+ "places": {
+  "ca-barrie": {"province": "ON"},
+  "ca-hamilton": {"province": "ON"},
+  "ca-kingston": {"province": "ON"},
+  "ca-kitchener": {"province": "ON"},
+  "ca-london": {"province": "ON"},
+  "ca-oshawa": {"province": "ON"},
+  "ca-ottawa": {"province": "ON"},
+  "ca-st-catharines": {"province": "ON"},
+  "ca-toronto": {"province": "ON"},
+  "ca-calgary": {"province": "AB"},
+  "ca-edmonton": {"province": "AB"},
+  "ca-halifax": {"province": "NS"},
+  "ca-montreal": {"province": "QC"},
+  "ca-vancouver": {"province": "BC"},
+  "ca-victoria": {"province": "BC"},
+  "ca-winnipeg": {"province": "MB"}
+ }
+}

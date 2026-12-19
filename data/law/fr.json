@@ -1,0 +1,39 @@
+{
+ "country": "France",
+ "currency": "EUR",
+ "year": "2026",
+ "note": "Income tax: the 2026 scale (loi de finances pour 2026), which applies to income earned in 2025 and is the scale the stored notes use; one part (single, no children); 10% flat professional-expense allowance on the salary net of deductible contributions (minimum 509, maximum 14,555); décote; contribution exceptionnelle sur les hauts revenus (CEHR) on income above 250,000. The contribution différentielle (minimum 20% on the very highest incomes) is not modelled. Employee social contributions: old-age insurance (capped 6.90% + uncapped 0.40%), CSG 9.2% and CRDS 0.5% on 98.25% of pay (100% above 4 times the ceiling), 6.8 points of CSG deductible. B is the employee's mandatory AGIRC-ARRCO complementary pension (as the stored B). health is the Alsace-Moselle local health regime (1.30% of uncapped gross), only for workplaces in Haut-Rhin, Bas-Rhin and Moselle (places strasbourg and metz); the employee pays no other health contribution (the 13% maladie is employer-only; CSG stays inside A, as the stored healthcare cells say). APEC (0.024% for cadres) is not modelled, as in the stored cells.",
+ "years": {
+  "2026": {
+   "social_security_ceiling": 48060,
+   "income_tax_bands": [[11600, 0.0], [29579, 0.11], [84577, 0.30], [181917, 0.41], [null, 0.45]],
+   "professional_expenses": {"rate": 0.10, "minimum": 509, "maximum": 14555},
+   "decote": {"threshold": 1982, "base": 897, "rate": 0.4525},
+   "high_income_contribution": [[250000, 0.0], [500000, 0.03], [null, 0.04]],
+   "old_age": {"capped_rate": 0.069, "uncapped_rate": 0.004},
+   "csg_crds": {"csg_rate": 0.092, "csg_deductible_rate": 0.068, "crds_rate": 0.005, "base_share": 0.9825, "full_base_above_ceilings": 4},
+   "agirc_arrco": {
+    "tranche_1_rate": 0.0315, "ceg_tranche_1_rate": 0.0086,
+    "tranche_2_rate": 0.0864, "ceg_tranche_2_rate": 0.0108,
+    "tranche_2_upper_ceilings": 8,
+    "cet_rate": 0.0014
+   },
+   "alsace_moselle_rate": 0.013,
+   "sources": {
+    "income_tax": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1419",
+    "professional_expenses": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1989",
+    "decote": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34328",
+    "high_income_contribution": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31130",
+    "old_age": "https://www.cleiss.fr/docs/cotisations/france.html",
+    "csg_crds": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2971",
+    "agirc_arrco": "https://www.agirc-arrco.fr/nous-connaitre/nos-etudes-et-publications/documentation-institutionnelle/parametres-et-donnees-statistiques/",
+    "alsace_moselle": "https://regime-local.fr/foire-aux-questions-faq/",
+    "ceiling": "https://www.agirc-arrco.fr/nous-connaitre/nos-etudes-et-publications/documentation-institutionnelle/parametres-et-donnees-statistiques/"
+   }
+  }
+ },
+ "places": {
+  "fr-strasbourg": {"alsace_moselle": true},
+  "fr-metz": {"alsace_moselle": true}
+ }
+}

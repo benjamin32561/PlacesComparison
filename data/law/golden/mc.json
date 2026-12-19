@@ -1,0 +1,7 @@
+{
+ "note": "Cases the Monaco income-law module must reproduce, in EUR, each with where the expected amounts come from.",
+ "cases": [
+  {"place": "mc-monaco", "gross": 165669.66, "A": 9033.84, "B": 13360.08,
+   "source": "The stored, sourced $180,000 figures (Caisses Sociales de Monaco contribution rates and ceilings, CMRC letter to employers, read 2026-12-10); no income tax for a non-French resident; the CCSS health contribution is employer-only (stored health 0)."}
+ ]
+}

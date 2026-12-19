@@ -1,0 +1,116 @@
+{
+ "as_of": "2026-12-07",
+ "quote": "units of foreign currency per 1 USD",
+ "rates": {
+  "USD": 1.0,
+  "EUR": 0.920387,
+  "GBP": 0.769586,
+  "CHF": 0.852186,
+  "ILS": 3.289,
+  "CAD": 1.4239,
+  "DKK": 6.8784,
+  "SEK": 10.32121,
+  "NOK": 9.8886,
+  "PLN": 4.0919,
+  "CZK": 22.444,
+  "JPY": 160.77,
+  "HUF": 340.06,
+  "RON": 4.9215,
+  "RSD": 108.7111,
+  "MDL": 18.6273
+ },
+ "source": "Official central-bank rates for 2026-12-07, the latest day every issuing bank had published when read on 2026-12-09 (the Bank of Japan series ended 2026-12-07). The owner 2026-12-09: refresh all rates to the latest common day.",
+ "rate_sources": {
+  "EUR": {
+   "per_usd": 0.920387,
+   "what": "ECB euro reference rate 2026-12-07: 1 EUR = 1.0865 USD; per USD = 1/1.0865",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+   "local_copy": "data/sources/fx-2026-12-07/ecb-eurofxref-hist-90d.xml"
+  },
+  "GBP": {
+   "per_usd": 0.769586,
+   "what": "Bank of England XUDLUSS (USD per GBP, spot) 07 Dec 2026 = 1.2994; per USD = 1/1.2994",
+   "url": "https://www.bankofengland.co.uk/boeapps/database/",
+   "local_copy": "data/sources/fx-2026-12-07/boe-XUDLUSS.csv"
+  },
+  "CHF": {
+   "per_usd": 0.852186,
+   "what": "ECB reference rates 2026-12-07 cross: 0.9259 CHF per EUR / 1.0865 USD per EUR. SNB's daily rates were not reachable through its API from here; the BAZG customs daily rate (0.86224) is a selling rate, not a mid, so it is not used.",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+   "local_copy": "data/sources/fx-2026-12-07/ecb-eurofxref-hist-90d.xml"
+  },
+  "ILS": {
+   "per_usd": 3.289,
+   "what": "Bank of Israel representative rate USD/ILS 2026-12-07",
+   "url": "https://edge.boi.gov.il/FusionEdgeServer/sdmx/v2/data/dataflow/BOI.STATISTICS/EXR/1.0/RER_USD_ILS",
+   "local_copy": "data/sources/fx-2026-12-07/boi-RER_USD_ILS.csv"
+  },
+  "CAD": {
+   "per_usd": 1.4239,
+   "what": "Bank of Canada daily average FXUSDCAD 2026-12-07",
+   "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json",
+   "local_copy": "data/sources/fx-2026-12-07/boc-FXUSDCAD.json"
+  },
+  "DKK": {
+   "per_usd": 6.8784,
+   "what": "Danmarks Nationalbank rate via Statistics Denmark DNVALD, 2026M12D07: 687.84 DKK per 100 USD",
+   "url": "https://api.statbank.dk/v1/data/DNVALD/CSV?VALUTA=USD&KURTYP=KBH&Tid=2026M12D07",
+   "local_copy": "data/sources/fx-2026-12-07/dst-DNVALD-USD.csv"
+  },
+  "SEK": {
+   "per_usd": 10.32121,
+   "what": "Sveriges Riksbank SEKUSDPMI 2026-12-07",
+   "url": "https://api.riksbank.se/swea/v1/Observations/SEKUSDPMI/2026-12-01/2026-12-09",
+   "local_copy": "data/sources/fx-2026-12-07/riksbank-SEKUSDPMI.json"
+  },
+  "NOK": {
+   "per_usd": 9.8886,
+   "what": "Norges Bank EXR B.USD.NOK.SP 2026-12-07",
+   "url": "https://data.norges-bank.no/api/data/EXR/B.USD.NOK.SP",
+   "local_copy": "data/sources/fx-2026-12-07/norgesbank-EXR-USD-NOK.csv"
+  },
+  "PLN": {
+   "per_usd": 4.0919,
+   "what": "Narodowy Bank Polski table A 237/A/NBP/2026 (2026-12-07), USD mid",
+   "url": "https://api.nbp.pl/api/exchangerates/rates/a/usd/",
+   "local_copy": "data/sources/fx-2026-12-07/nbp-usd.json"
+  },
+  "CZK": {
+   "per_usd": 22.444,
+   "what": "Česká národní banka fixing 07 Dec 2026 #234, USD",
+   "url": "https://www.cnb.cz/en/financial-markets/foreign-exchange-market/central-bank-exchange-rate-fixing/central-bank-exchange-rate-fixing/daily.txt?date=07.12.2026",
+   "local_copy": "data/sources/fx-2026-12-07/cnb-daily-07.12.2026.txt"
+  },
+  "JPY": {
+   "per_usd": 160.77,
+   "what": "Bank of Japan Tokyo market USD/JPY central rate (FXERD05) 2026/12/07; 17:00 spot (FXERD04) 160.66",
+   "url": "https://www.stat-search.boj.or.jp/ssi/mtshtml/fm08_d_1_en.html",
+   "local_copy": "data/sources/fx-2026-12-07/boj-fm08-usdjpy-daily.html"
+  },
+  "HUF": {
+   "per_usd": 340.06,
+   "what": "Magyar Nemzeti Bank official rate USD 2026-12-07",
+   "url": "http://www.mnb.hu/arfolyamok.asmx",
+   "local_copy": "data/sources/fx-2026-12-07/mnb-GetExchangeRates-2026-12.xml"
+  },
+  "RON": {
+   "per_usd": 4.9215,
+   "what": "Banca Națională a României reference rate USD 2026-12-07",
+   "url": "https://curs.bnr.ro/files/xml/years/nbrfxrates2026.xml",
+   "local_copy": "data/sources/fx-2026-12-07/bnr-nbrfxrates2026.xml"
+  },
+  "RSD": {
+   "per_usd": 108.7111,
+   "what": "Narodna banka Srbije official middle rate, list no. 233 of 7.12.2026, USD",
+   "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=07.12.2026&ExchangeRateListTypeID=3",
+   "local_copy": "data/sources/fx-2026-12-07/nbs-srednji-kurs-07.12.2026.html"
+  },
+  "MDL": {
+   "per_usd": 18.6273,
+   "what": "Banca Națională a Moldovei official rate USD 07.12.2026",
+   "url": "https://www.bnm.md/en/official_exchange_rates?get_xml=1&date=07.12.2026",
+   "local_copy": "data/sources/fx-2026-12-07/bnm-official-07.12.2026.xml"
+  }
+ },
+ "note": "Every USD cell is re-based to these rates; cells record the rate they used. Euro countries (incl. Bulgaria since 1 Jan 2026 and Croatia) use EUR."
+}

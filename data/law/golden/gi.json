@@ -1,0 +1,7 @@
+{
+ "note": "Cases the Gibraltar income-law module must reproduce, in GBP, each with where the expected amounts come from. No official worked example for a different salary was reachable (the Income Tax Office calculator is interactive).",
+ "cases": [
+   {"place": "gi-gibraltar", "gross": 138525.48, "A": 36317.58, "B": 2770.51,
+    "source": "The stored, sourced $180,000 figure (Income Tax Office rates and allowances for 2026/27; LN 2025/120 social insurance; Private Sector Pensions Act 2019), read 2026-12-10."}
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "note": "Cases the Estonian income-law module must reproduce, in EUR, each with where the expected amounts come from. ee-tallinn, ee-viimsi and ee-pringi carry the same stored figures (no municipal income tax), so one case stands for them all.",
+ "cases": [
+  {"place": "ee-tallinn", "gross": 165669.66, "A": 35937.93, "B": 3313.39,
+   "source": "The stored, sourced $180,000 figures, identical for ee-tallinn, ee-viimsi and ee-pringi (EMTA tax rates 2026: income tax 22%, basic exemption EUR 8,400, unemployment insurance 1.6%, funded pension default 2%), read 2026-12-09 and 2026-12-10. No health layer: the employee pays none."},
+  {"place": "ee-tallinn", "gross": 12000, "A": 888.96, "B": 240.0,
+   "source": "The Tax and Customs Board's TSD example 7 (resident employee, II pillar at 2%, basic exemption 700 a month, wage 1,000 a month; http://www.emta.ee/en/business-client/taxes-and-payment/income-and-social-taxes/submission-declaration-form-tsd/naide-7-toetus-lapse-sunni-puhul, page in Estonian, last updated 07.01.2026): withheld income tax (1,000 - 16 - 20 - 700) x 22% = 58.08, unemployment premium 16, funded pension 20, each times 12 (the benefit in the same example is a separate payment and is left out). A = (58.08 + 16) x 12 = 888.96; B = 20 x 12 = 240."},
+  {"place": "ee-tallinn", "gross": 8000, "A": 128.0, "B": 160.0,
+   "source": "The same official method at a pay below the basic exemption: 8,000 x (1 - 1.6% - 2%) = 7,712, below the EUR 8,400 exemption, so income tax is 0 (EMTA: the basic exemption can be applied only up to the amount of the payment, and the tax cannot be negative; https://emta.ee/en/business-client/taxes-and-payment/income-and-social-taxes/submission-declaration-form-tsd/examples-completing-annex-2-part-1a). A = unemployment premium 1.6% x 8,000 = 128; B = 2% x 8,000 = 160. Hand arithmetic from official rates; EMTA publishes no complete example at this pay."}
+ ]
+}

@@ -1,0 +1,2943 @@
+{
+ "as_of": "2026-12-19",
+ "note": "The basket's VAT or sales-tax rule for every place: one jurisdiction per distinct rule, each with the exact list of places it applies to. rates by basket category, sku_rates for a line whose legal rate differs from its category's, prices_tax_inclusive whether shelf prices include the tax. A clothes rate may be a threshold rule (threshold_usd with rate_if_under and rate_if_over or rate_on_excess).",
+ "jurisdictions": [
+  {
+   "id": "il",
+   "applies_to": [
+    "il-tel-aviv",
+    "il-ramat-gan",
+    "il-herzliya",
+    "il-savyon",
+    "il-rishpon",
+    "il-neve-monosson",
+    "il-kfar-shmaryahu",
+    "il-gaash",
+    "il-shefayim"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.18,
+   "rates": {
+    "grocery": 0.18,
+    "protein": 0.18,
+    "produce": 0.0,
+    "eggs": 0.18,
+    "soft_drink": 0.18,
+    "confectionery": 0.18,
+    "alcohol": 0.18,
+    "restaurant": 0.18,
+    "bar_alcohol": 0.18,
+    "clothes": 0.18,
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.gov.il/he/departments/israel_tax_authority",
+    "https://www.btl.gov.il/Laws1/02_0022_100000.pdf"
+   ],
+   "note": "Standard 18%. Fresh whole fruit/veg 0% — חוק מע״מ §30(א)(13) + תקנות מע״מ תקנה 8, תוספת ראשונה (ירקות) / שנייה (פירות). Eggs are not on those lists → 18%. Frozen peas / juice / water / chocolate / restaurants 18%. Residential rent exempt."
+  },
+  {
+   "id": "us-ca-palo-alto",
+   "applies_to": [
+    "us-palo-alto"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.0975,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.0,
+    "confectionery": 0.0,
+    "alcohol": 0.0975,
+    "restaurant": 0.0975,
+    "bar_alcohol": 0.0975,
+    "clothes": 0.0975,
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://cdtfa.ca.gov/taxes-and-fees/rates.aspx"
+   ],
+   "note": "CDTFA city rate Palo Alto 9.750% (Apr–Jun 2026 table). Food products generally exempt. Clothes taxable. Corrected 2026-12-10 (audit against primary law): CDTFA Reg. 1602: food products include candy and confectionery, fruit juices and non-carbonated bottled water (exempt); confectionery and soft drinks (100% orange juice, still water) 0%."
+  },
+  {
+   "id": "us-ca-mv",
+   "applies_to": [
+    "us-mountain-view"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.0975,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.0,
+    "confectionery": 0.0,
+    "alcohol": 0.0975,
+    "restaurant": 0.0975,
+    "bar_alcohol": 0.0975,
+    "clothes": 0.0975,
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://cdtfa.ca.gov/taxes-and-fees/rates.aspx"
+   ],
+   "note": "CDTFA Mountain View 9.750%. Food products generally exempt. Clothes taxable. Corrected 2026-12-10 (audit against primary law): CDTFA Reg. 1602: food products include candy and confectionery, fruit juices and non-carbonated bottled water (exempt); confectionery and soft drinks (100% orange juice, still water) 0%."
+  },
+  {
+   "id": "us-ca-sj",
+   "applies_to": [
+    "us-san-jose"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.1,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.0,
+    "confectionery": 0.0,
+    "alcohol": 0.1,
+    "restaurant": 0.1,
+    "bar_alcohol": 0.1,
+    "clothes": 0.1,
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://cdtfa.ca.gov/taxes-and-fees/rates.aspx"
+   ],
+   "note": "CDTFA San Jose 10.000% from 1 Apr 2026. Food products generally exempt. Clothes taxable. Corrected 2026-12-10 (audit against primary law): CDTFA Reg. 1602: food products include candy and confectionery, fruit juices and non-carbonated bottled water (exempt); confectionery and soft drinks (100% orange juice, still water) 0%."
+  },
+  {
+   "id": "us-seattle",
+   "applies_to": [
+    "us-seattle"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.1055,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.1055,
+    "confectionery": 0.0,
+    "alcohol": 0.1055,
+    "restaurant": 0.1055,
+    "bar_alcohol": 0.1055,
+    "clothes": 0.1055,
+    "rent": 0.0
+   },
+   "sku_rates": {
+    "oj_1l": 0.0
+   },
+   "sources": [
+    "https://dor.wa.gov/taxes-rates/sales-and-use-tax-rates"
+   ],
+   "note": "WA combined Seattle 10.55% (Q3 2026 flyer loc 1726). Most grocery food exempt. Candy, soda, bottled water, prepared food, clothes taxable. Corrected 2026-12-10 (audit against primary law): RCW 82.08.0293: food and food ingredients exempt (candy included since I-1107); soft drinks exclude beverages over 50% juice, so orange juice 0%; bottled water stays taxable."
+  },
+  {
+   "id": "us-nyc",
+   "applies_to": [
+    "us-nyc-manhattan",
+    "us-brooklyn"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.08875,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.08875,
+    "confectionery": 0.08875,
+    "alcohol": 0.08875,
+    "restaurant": 0.08875,
+    "bar_alcohol": 0.08875,
+    "clothes": {
+     "rule": "0% if item < $110; else 8.875%",
+     "rate_if_over": 0.08875,
+     "threshold_usd": 110
+    },
+    "rent": 0.0
+   },
+   "sku_rates": {
+    "oj_1l": 0.0
+   },
+   "sources": [
+    "https://www.nyc.gov/site/finance/taxes/business-nys-sales-tax.page"
+   ],
+   "note": "NYC combined 8.875%. Unprepared food exempt. Clothing under $110 exempt. Corrected 2026-12-10 (audit against primary law): NY TB-ST-65: 70%-100% natural fruit juice is nontaxable; bottled water and candy stay taxable."
+  },
+  {
+   "id": "us-boston",
+   "applies_to": [
+    "us-boston"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.0625,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.0,
+    "confectionery": 0.0,
+    "alcohol": 0.0,
+    "restaurant": 0.07,
+    "bar_alcohol": 0.07,
+    "clothes": {
+     "rule": "0% up to $175 per item; 6.25% on the excess over $175",
+     "threshold_usd": 175,
+     "rate_on_excess": 0.0625
+    },
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.mass.gov/info-details/massachusetts-sales-and-use-tax"
+   ],
+   "note": "MA 6.25%; Boston adds the 0.75% local meals excise (in effect since 2009-10-01, DLS local options table), so restaurant meals are 7%. Groceries exempt. Clothing: an item is exempt up to $175 and taxed only on the amount above $175 (DOR sales and use tax guide). Corrected 2026-12-10 (was restaurant 6.25% and whole-price clothing tax over $175). Corrected 2026-12-10 (audit against primary law): M.G.L. c. 64H s. 6(h): food products include soft drinks, candy and confectionery (exempt); s. 6(g) exempts goods under the ch. 138 alcohol excise, so packaged alcohol 0%."
+  },
+  {
+   "id": "us-austin",
+   "applies_to": [
+    "us-austin"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.0825,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.0,
+    "confectionery": 0.0825,
+    "alcohol": 0.0825,
+    "restaurant": 0.0825,
+    "bar_alcohol": 0.0825,
+    "clothes": 0.0825,
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://comptroller.texas.gov/taxes/sales/faq/collection.php"
+   ],
+   "note": "Comptroller worked example uses Austin 8.25% (6.25% + 2% local cap). Groceries exempt. Clothes taxable. Corrected 2026-12-10 (audit against primary law): Texas 96-280: juice over 50% and unflavored water are nontaxable; candy stays taxable."
+  },
+  {
+   "id": "us-ca-sd",
+   "applies_to": [
+    "us-san-diego"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.0775,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.0,
+    "confectionery": 0.0,
+    "alcohol": 0.0775,
+    "restaurant": 0.0775,
+    "bar_alcohol": 0.0775,
+    "clothes": 0.0775,
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://cdtfa.ca.gov/taxes-and-fees/rates.aspx"
+   ],
+   "note": "CDTFA San Diego city 7.750%. Food products generally exempt. Clothes taxable. Corrected 2026-12-10 (audit against primary law): CDTFA Reg. 1602: food products include candy and confectionery, fruit juices and non-carbonated bottled water (exempt); confectionery and soft drinks (100% orange juice, still water) 0%."
+  },
+  {
+   "id": "us-denver",
+   "applies_to": [
+    "us-denver"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.0915,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.0,
+    "confectionery": 0.04,
+    "alcohol": 0.08,
+    "restaurant": 0.08,
+    "bar_alcohol": 0.08,
+    "clothes": 0.0915,
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Department-of-Finance/Our-Divisions/Treasury/Business-Tax-Information",
+    "https://tax.colorado.gov/DR1002"
+   ],
+   "note": "Denver Treasury rate table: combined general 9.15% (state 2.9 + city 5.15 + RTD 1.0 + SCFD 0.10). Prepared food/drink 8.00% (city 4% + same state/districts). RiNo/Capitol Hill are inside the city-county — one published combined rate. Unprepared food exempt. Clothes 9.15%. Corrected 2026-12-10 (audit against primary law): Denver food-and-beverage guide: alcoholic beverages at the 4.00% city rate (8.00% combined); candy is state-taxable (C.R.S. 39-26-707(1.5)) but Denver-exempt (4.00% combined); juice and still water exempt."
+  },
+  {
+   "id": "us-dc",
+   "applies_to": [
+    "us-washington-dc"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.06,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.0,
+    "confectionery": 0.0,
+    "alcohol": 0.1025,
+    "restaurant": 0.1,
+    "bar_alcohol": 0.1,
+    "clothes": 0.06,
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://otr.cfo.dc.gov/page/sales-and-use-tax-faqs"
+   ],
+   "note": "General sales 6% through 30 Sep 2026 (then 7%). Grocery food exempt. Restaurant food/drink 10%. Clothes 6%. Corrected 2026-12-10 (audit against primary law): D.C. Code 47-2001(n)(2)(E): SNAP-eligible food (incl. candy, juice, unsweetened water) is not a retail sale; 47-2002(a)(3A): off-premises alcohol 10.25%; on-premises alcohol 10%."
+  },
+  {
+   "id": "us-pittsburgh",
+   "applies_to": [
+    "us-pittsburgh"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.07,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.0,
+    "confectionery": 0.0,
+    "alcohol": 0.07,
+    "restaurant": 0.07,
+    "bar_alcohol": 0.07,
+    "clothes": 0.0,
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.revenue.pa.gov/Pages/default.aspx"
+   ],
+   "note": "PA 6% + Allegheny 1% = 7% on taxable items. Most clothing exempt. Groceries exempt. Prepared food taxable. Corrected 2026-12-10 (audit against primary law): PA REV-717 (grocery stores): candy and gum, fruit drinks with 25%+ juice, and plain water nontaxable."
+  },
+  {
+   "id": "us-portland",
+   "applies_to": [
+    "us-portland"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.0,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.0,
+    "confectionery": 0.0,
+    "alcohol": 0.0,
+    "restaurant": 0.0,
+    "bar_alcohol": 0.0,
+    "clothes": 0.0,
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.oregon.gov/dor/programs/businesses/Pages/sales-tax.aspx"
+   ],
+   "note": "Oregon has no general sales tax. D = 0 on this basket (bottle deposits / specific excises are not VAT)."
+  },
+  {
+   "id": "us-miami",
+   "applies_to": [
+    "us-miami"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.07,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.0,
+    "confectionery": 0.07,
+    "alcohol": 0.07,
+    "restaurant": 0.07,
+    "bar_alcohol": 0.07,
+    "clothes": 0.07,
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://edr.state.fl.us/content/local-government/data/county-municipal/2026LDSSrates.pdf",
+    "https://floridarevenue.com/taxes/taxesfees/Pages/discretionary_sales_surtax.aspx"
+   ],
+   "note": "FL 6% + Miami-Dade 1% discretionary surtax = 7%. EDR 2026 table (cites FL DOR History of Local Sales Tax, 1 Feb 2026): Miami-Dade current 1.0%. Brickell is countywide. Groceries exempt. Clothes taxable. Corrected 2026-12-10 (audit against primary law): Fla. Stat. 212.08(1)(b) natural fruit juices are exempt food; 212.08(4)(a)1 bottled drinking water exempt."
+  },
+  {
+   "id": "us-philly",
+   "applies_to": [
+    "us-philadelphia"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.08,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.0,
+    "confectionery": 0.0,
+    "alcohol": 0.08,
+    "restaurant": 0.08,
+    "bar_alcohol": 0.1,
+    "clothes": 0.0,
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.revenue.pa.gov/Pages/default.aspx"
+   ],
+   "note": "PA 6% + Philadelphia 2% = 8% on taxable items. Most clothing exempt. Groceries exempt. Prepared food taxable. Corrected 2026-12-10 (audit against primary law): PA REV-717: candy, juice and plain water nontaxable; Philadelphia's 10% liquor sales tax applies to drinks served by retail licensees instead of the 8% sales tax."
+  },
+  {
+   "id": "us-dallas",
+   "applies_to": [
+    "us-dallas"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.0825,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.0,
+    "confectionery": 0.0825,
+    "alcohol": 0.0825,
+    "restaurant": 0.0825,
+    "bar_alcohol": 0.0825,
+    "clothes": 0.0825,
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://comptroller.texas.gov/taxes/sales/city.php"
+   ],
+   "note": "Comptroller city-rates table: Dallas (Dallas Co) 1% + Dallas MTA 1% + state 6.25% = 8.25%. Live-here Uptown is Dallas city. Groceries exempt. Clothes taxable. Corrected 2026-12-10 (audit against primary law): Texas 96-280: juice over 50% and unflavored water are nontaxable; candy stays taxable."
+  },
+  {
+   "id": "us-d-atherton",
+   "applies_to": [
+    "us-atherton",
+    "us-portola-valley"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.09375,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0,
+    "alcohol": 0.09375,
+    "restaurant": 0.09375,
+    "bar_alcohol": 0.09375,
+    "clothes": 0.09375,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.cdtfa.ca.gov/taxes-and-fees/SalesTaxRates10-1-26.xlsx",
+    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=6359",
+    "https://cdtfa.ca.gov/lawguides/vol1/sutr/1602.html"
+   ],
+   "note": "CA: combined general rate 9.375%, restaurant 9.375%. Per-place rate build-up is in data/domains/vat.json. CDTFA Reg. 1602: food products include candy, confectionery, fruit juices and non-carbonated bottled water (exempt); alcoholic beverages are not food products."
+  },
+  {
+   "id": "us-d-los-altos-hills",
+   "applies_to": [
+    "us-los-altos-hills",
+    "us-saratoga",
+    "us-monte-sereno"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.0975,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0,
+    "alcohol": 0.0975,
+    "restaurant": 0.0975,
+    "bar_alcohol": 0.0975,
+    "clothes": 0.0975,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.cdtfa.ca.gov/taxes-and-fees/SalesTaxRates10-1-26.xlsx",
+    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=6359",
+    "https://cdtfa.ca.gov/lawguides/vol1/sutr/1602.html"
+   ],
+   "note": "CA: combined general rate 9.75%, restaurant 9.75%. Per-place rate build-up is in data/domains/vat.json. CDTFA Reg. 1602: food products include candy, confectionery, fruit juices and non-carbonated bottled water (exempt); alcoholic beverages are not food products."
+  },
+  {
+   "id": "us-d-mercer-island",
+   "applies_to": [
+    "us-mercer-island",
+    "us-sammamish"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.103,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.103,
+    "confectionery": 0,
+    "alcohol": 0.103,
+    "restaurant": 0.103,
+    "bar_alcohol": 0.103,
+    "clothes": 0.103,
+    "rent": 0
+   },
+   "sku_rates": {
+    "oj_1l": 0
+   },
+   "sources": [
+    "https://dor.wa.gov/sites/default/files/2026-08/Q426_Excel_LSU-rates-alpha.xlsx",
+    "https://dor.wa.gov/taxes-rates/retail-sales-tax",
+    "https://app.leg.wa.gov/RCW/default.aspx?cite=82.08.0293"
+   ],
+   "note": "WA: combined general rate 10.3%, restaurant 10.3%. Per-place rate build-up is in data/domains/vat.json. RCW 82.08.0293: food and food ingredients exempt (candy included); soft drinks exclude beverages over 50% juice; bottled water taxable."
+  },
+  {
+   "id": "us-d-scarsdale",
+   "applies_to": [
+    "us-scarsdale",
+    "us-westchester",
+    "us-rockland"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.08375,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.08375,
+    "confectionery": 0.08375,
+    "alcohol": 0.08375,
+    "restaurant": 0.08375,
+    "bar_alcohol": 0.08375,
+    "clothes": {
+     "rule": "4.375% if item < $110; else 8.375%",
+     "rate_if_under_110": 0.04375,
+     "rate_if_over": 0.08375,
+     "threshold_usd": 110
+    },
+    "rent": 0
+   },
+   "sku_rates": {
+    "oj_1l": 0
+   },
+   "sources": [
+    "https://www.tax.ny.gov/pdf/publications/sales/pub718.pdf",
+    "https://www.nysenate.gov/legislation/laws/TAX/1115",
+    "https://www.tax.ny.gov/pdf/publications/sales/pub718c.pdf",
+    "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm"
+   ],
+   "note": "NY: combined general rate 8.375%, restaurant 8.375%. Per-place rate build-up is in data/domains/vat.json. NY DTF beverage bulletin: 70%-100% natural fruit juice nontaxable; bottled water, beer, wine and candy taxable."
+  },
+  {
+   "id": "us-d-short-hills",
+   "applies_to": [
+    "us-short-hills",
+    "us-tenafly",
+    "us-cherry-hill",
+    "us-northern-nj",
+    "us-metrowest-nj",
+    "us-middlesex-monmouth",
+    "us-lakewood"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.06625,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0.06625,
+    "alcohol": 0.06625,
+    "restaurant": 0.06625,
+    "bar_alcohol": 0.06625,
+    "clothes": 0.0,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.nj.gov/treasury/taxation/salestax.shtml",
+    "https://www.nj.gov/treasury/taxation/pdf/pubs/sales/su4.pdf"
+   ],
+   "note": "NJ: combined general rate 6.625%, restaurant 6.625%. Per-place rate build-up is in data/domains/vat.json. NJ SU-4: \"Candy (taxable)...\"; beverages with \"more than 50% fruit or vegetable juice are not considered 'soft drinks' and are not subject to Sales Tax\"; unsweetened beverages exempt; alcoholic beverages taxable."
+  },
+  {
+   "id": "us-d-great-neck",
+   "applies_to": [
+    "us-great-neck",
+    "us-roslyn",
+    "us-nassau"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.08625,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.08625,
+    "confectionery": 0.08625,
+    "alcohol": 0.08625,
+    "restaurant": 0.08625,
+    "bar_alcohol": 0.08625,
+    "clothes": {
+     "rule": "4.625% if item < $110; else 8.625%",
+     "rate_if_under_110": 0.04625,
+     "rate_if_over": 0.08625,
+     "threshold_usd": 110
+    },
+    "rent": 0
+   },
+   "sku_rates": {
+    "oj_1l": 0
+   },
+   "sources": [
+    "https://www.tax.ny.gov/pdf/publications/sales/pub718.pdf",
+    "https://www.nysenate.gov/legislation/laws/TAX/1115",
+    "https://www.tax.ny.gov/pdf/publications/sales/pub718c.pdf",
+    "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm"
+   ],
+   "note": "NY: combined general rate 8.625%, restaurant 8.625%. Per-place rate build-up is in data/domains/vat.json. NY DTF beverage bulletin: 70%-100% natural fruit juice nontaxable; bottled water, beer, wine and candy taxable."
+  },
+  {
+   "id": "us-d-wellesley",
+   "applies_to": [
+    "us-wellesley",
+    "us-lexington-ma",
+    "us-springfield-ma",
+    "us-worcester"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.0625,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0,
+    "alcohol": 0,
+    "restaurant": 0.07,
+    "bar_alcohol": 0.07,
+    "clothes": {
+     "rule": "0% up to $175 per item; 6.25% on the excess over $175",
+     "threshold_usd": 175,
+     "rate_on_excess": 0.0625
+    },
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.mass.gov/info-details/massachusetts-tax-rates",
+    "https://www.mass.gov/guides/sales-and-use-tax",
+    "https://dls-gw.dor.state.ma.us/reports/rdpage.aspx?rdreport=localoptions.local_options_tax",
+    "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIX/Chapter64H/Section6"
+   ],
+   "note": "MA: combined general rate 6.25%, restaurant 7.0%. Per-place rate build-up is in data/domains/vat.json. G.L. c.64H s.6(h): food products include soft drinks and candy (exempt); s.6(g) exempts goods under the ch.138 alcohol excise. Meals at the town rate incl. local meals excise."
+  },
+  {
+   "id": "us-d-westlake-hills",
+   "applies_to": [
+    "us-westlake-hills",
+    "us-lakeway",
+    "us-highland-park-tx",
+    "us-university-park-tx",
+    "us-houston",
+    "us-san-antonio"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.0825,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0.0825,
+    "alcohol": 0.0825,
+    "restaurant": 0.0825,
+    "bar_alcohol": 0.0825,
+    "clothes": 0.0825,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://comptroller.texas.gov/taxes/sales/city.php",
+    "https://tcss.legis.texas.gov/resources/TX/htm/TX.151.htm",
+    "https://comptroller.texas.gov/taxes/publications/96-280.php"
+   ],
+   "note": "TX: combined general rate 8.25%, restaurant 8.25%. Per-place rate build-up is in data/domains/vat.json. Texas 96-280: juice over 50% and unflavored water nontaxable; candy taxable; alcohol taxable."
+  },
+  {
+   "id": "us-d-rancho-santa-fe",
+   "applies_to": [
+    "us-rancho-santa-fe",
+    "us-fairbanks-ranch"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.0775,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0,
+    "alcohol": 0.0775,
+    "restaurant": 0.0775,
+    "bar_alcohol": 0.0775,
+    "clothes": 0.0775,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.cdtfa.ca.gov/taxes-and-fees/SalesTaxRates10-1-26.xlsx",
+    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=6359",
+    "https://cdtfa.ca.gov/lawguides/vol1/sutr/1602.html"
+   ],
+   "note": "CA: combined general rate 7.75%, restaurant 7.75%. Per-place rate build-up is in data/domains/vat.json. CDTFA Reg. 1602: food products include candy, confectionery, fruit juices and non-carbonated bottled water (exempt); alcoholic beverages are not food products."
+  },
+  {
+   "id": "us-d-cherry-hills",
+   "applies_to": [
+    "us-cherry-hills"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.0775,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0.0425,
+    "alcohol": 0.0775,
+    "restaurant": 0.0775,
+    "bar_alcohol": 0.0775,
+    "clothes": 0.0775,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://files.arapahoeco.gov/Finance/sales%20tax%20information/2026%20City%20Contacts.pdf",
+    "https://cherryhillsvillage.com/DocumentCenter/View/4837",
+    "https://colorado.public.law/statutes/crs_39-26-707"
+   ],
+   "note": "CO: combined general rate 7.75%, restaurant 7.75%. Per-place rate build-up is in data/domains/vat.json. C.R.S. 39-26-707(1.5): state food exemption excludes candy and soft drinks (state, RTD, SCFD, county tax candy); juice and still water exempt. Cherry Hills Village Ord.: city food = SNAP food except carbonated water and gum, so no city tax on candy (4.25%); Highlands Ranch has no city tax (5.0%)."
+  },
+  {
+   "id": "us-d-highlands-ranch",
+   "applies_to": [
+    "us-highlands-ranch"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.05,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0.05,
+    "alcohol": 0.05,
+    "restaurant": 0.05,
+    "bar_alcohol": 0.05,
+    "clothes": 0.05,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://spl.cde.state.co.us/artemis/revserials/rev914internet/rev914202601internet.pdf",
+    "https://colorado.public.law/statutes/crs_39-26-707",
+    "https://cherryhillsvillage.com/DocumentCenter/View/4837"
+   ],
+   "note": "CO: combined general rate 5.0%, restaurant 5.0%. Per-place rate build-up is in data/domains/vat.json. C.R.S. 39-26-707(1.5): state food exemption excludes candy and soft drinks (state, RTD, SCFD, county tax candy); juice and still water exempt. Cherry Hills Village Ord.: city food = SNAP food except carbonated water and gum, so no city tax on candy (4.25%); Highlands Ranch has no city tax (5.0%)."
+  },
+  {
+   "id": "us-d-mclean",
+   "applies_to": [
+    "us-mclean",
+    "us-great-falls"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.06,
+   "rates": {
+    "grocery": 0.01,
+    "protein": 0.01,
+    "produce": 0.01,
+    "eggs": 0.01,
+    "soft_drink": 0.01,
+    "confectionery": 0.01,
+    "alcohol": 0.06,
+    "restaurant": 0.1,
+    "bar_alcohol": 0.1,
+    "clothes": 0.06,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.tax.virginia.gov/sales-and-use-tax",
+    "https://www.fairfaxcounty.gov/taxes/business/foodandbeverage",
+    "https://law.lis.virginia.gov/vacode/title58.1/chapter6/section58.1-611.1/"
+   ],
+   "note": "VA: combined general rate 6.0%, restaurant 10.0%. Per-place rate build-up is in data/domains/vat.json. Va. Code 58.1-611.1(D): \"food purchased for human consumption\" has the same meaning as \"food\" in the Food Stamp Act, 7 U.S.C. 2012 (includes candy, soft drinks, water; excludes alcohol) -> 1%. Alcohol 6%; Fairfax meals tax applies in restaurants (10%)."
+  },
+  {
+   "id": "us-d-potomac",
+   "applies_to": [
+    "us-potomac",
+    "us-baltimore"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.06,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0.06,
+    "alcohol": 0.09,
+    "restaurant": 0.06,
+    "bar_alcohol": 0.09,
+    "clothes": 0.06,
+    "rent": 0
+   },
+   "sku_rates": {
+    "water_1_5l": 0.06
+   },
+   "sources": [
+    "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=11-104&enactments=false",
+    "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=11-206&enactments=false",
+    "https://marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/tips/business/bustip5.pdf"
+   ],
+   "note": "MD: combined general rate 6.0%, restaurant 6.0%. Per-place rate build-up is in data/domains/vat.json. Tax-Gen 11-206(a)(3): food includes fruit juices; \"does not include... a soft drink or carbonated beverage... candy or confectionery\". Comptroller Tip #5: \"soft drinks, bottled water, alcoholic beverages, candy and confectionery are not 'food'\". 11-104(g): alcoholic beverage 9%."
+  },
+  {
+   "id": "us-d-fox-chapel",
+   "applies_to": [
+    "us-fox-chapel",
+    "us-upper-st-clair"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.07,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0,
+    "alcohol": 0.07,
+    "restaurant": 0.07,
+    "bar_alcohol": 0.07,
+    "clothes": 0.0,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.revenue.pa.gov/TaxTypes/SUT/Pages/default.aspx",
+    "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/formsforbusinesses/sut/documents/rev-717.pdf"
+   ],
+   "note": "PA: combined general rate 7.0%, restaurant 7.0%. Per-place rate build-up is in data/domains/vat.json. PA REV-717: candy and gum, fruit drinks with 25%+ juice, and plain water nontaxable. Allegheny County 7% on drinks follows the audited Pittsburgh rule (county page not readable)."
+  },
+  {
+   "id": "us-d-lake-oswego",
+   "applies_to": [
+    "us-lake-oswego",
+    "us-west-linn"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.0,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0,
+    "alcohol": 0,
+    "restaurant": 0.0,
+    "bar_alcohol": 0,
+    "clothes": 0.0,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.oregon.gov/dor/programs/businesses/Pages/sales-tax.aspx"
+   ],
+   "note": "OR: combined general rate 0.0%, restaurant 0.0%. Per-place rate build-up is in data/domains/vat.json. Oregon DOR: \"Oregon doesn't have a general sales tax\"."
+  },
+  {
+   "id": "us-d-pinecrest",
+   "applies_to": [
+    "us-pinecrest",
+    "us-palmetto-bay",
+    "us-sarasota",
+    "us-broward"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.07,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0.07,
+    "alcohol": 0.07,
+    "restaurant": 0.07,
+    "bar_alcohol": 0.07,
+    "clothes": 0.07,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://floridarevenue.com/Forms_library/current/dr15dss_26.pdf",
+    "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0212/Sections/0212.08.html",
+    "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0212/Sections/0212.08.html"
+   ],
+   "note": "FL: combined general rate 7.0%, restaurant 7.0%. Per-place rate build-up is in data/domains/vat.json. Fla. Stat. 212.08(1)(b) natural fruit juices exempt; 212.08(4)(a)1 bottled drinking water exempt; candy and alcohol taxable. Miami-Dade 2% food-and-beverage tax in large alcohol-licensed venues not applied (as in the Miami rule)."
+  },
+  {
+   "id": "us-d-queens",
+   "applies_to": [
+    "us-queens",
+    "us-bronx",
+    "us-staten-island"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.08875,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.08875,
+    "confectionery": 0.08875,
+    "alcohol": 0.08875,
+    "restaurant": 0.08875,
+    "bar_alcohol": 0.08875,
+    "clothes": {
+     "rule": "0% if item < $110; else 8.875%",
+     "rate_if_under_110": 0.0,
+     "rate_if_over": 0.08875,
+     "threshold_usd": 110
+    },
+    "rent": 0
+   },
+   "sku_rates": {
+    "oj_1l": 0
+   },
+   "sources": [
+    "https://www.tax.ny.gov/pdf/publications/sales/pub718.pdf",
+    "https://www.nysenate.gov/legislation/laws/TAX/1115",
+    "https://www.tax.ny.gov/pdf/publications/sales/pub718c.pdf",
+    "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm"
+   ],
+   "note": "NY: combined general rate 8.875%, restaurant 8.875%. Per-place rate build-up is in data/domains/vat.json. NY DTF beverage bulletin: 70%-100% natural fruit juice nontaxable; bottled water, beer, wine and candy taxable."
+  },
+  {
+   "id": "us-d-suffolk",
+   "applies_to": [
+    "us-suffolk"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.0875,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.0875,
+    "confectionery": 0.0875,
+    "alcohol": 0.0875,
+    "restaurant": 0.0875,
+    "bar_alcohol": 0.0875,
+    "clothes": {
+     "rule": "4.75% if item < $110; else 8.75%",
+     "rate_if_under_110": 0.0475,
+     "rate_if_over": 0.0875,
+     "threshold_usd": 110
+    },
+    "rent": 0
+   },
+   "sku_rates": {
+    "oj_1l": 0
+   },
+   "sources": [
+    "https://www.tax.ny.gov/pdf/publications/sales/pub718.pdf",
+    "https://www.nysenate.gov/legislation/laws/TAX/1115",
+    "https://www.tax.ny.gov/pdf/publications/sales/pub718c.pdf",
+    "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm"
+   ],
+   "note": "NY: combined general rate 8.75%, restaurant 8.75%. Per-place rate build-up is in data/domains/vat.json. NY DTF beverage bulletin: 70%-100% natural fruit juice nontaxable; bottled water, beer, wine and candy taxable."
+  },
+  {
+   "id": "us-d-orange-ny",
+   "applies_to": [
+    "us-orange-ny"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.08125,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.08125,
+    "confectionery": 0.08125,
+    "alcohol": 0.08125,
+    "restaurant": 0.08125,
+    "bar_alcohol": 0.08125,
+    "clothes": {
+     "rule": "4.125% if item < $110; else 8.125%",
+     "rate_if_under_110": 0.04125,
+     "rate_if_over": 0.08125,
+     "threshold_usd": 110
+    },
+    "rent": 0
+   },
+   "sku_rates": {
+    "oj_1l": 0
+   },
+   "sources": [
+    "https://www.tax.ny.gov/pdf/publications/sales/pub718.pdf",
+    "https://www.nysenate.gov/legislation/laws/TAX/1115",
+    "https://www.tax.ny.gov/pdf/publications/sales/pub718c.pdf",
+    "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm"
+   ],
+   "note": "NY: combined general rate 8.125%, restaurant 8.125%. Per-place rate build-up is in data/domains/vat.json. NY DTF beverage bulletin: 70%-100% natural fruit juice nontaxable; bottled water, beer, wine and candy taxable."
+  },
+  {
+   "id": "us-d-los-angeles",
+   "applies_to": [
+    "us-los-angeles"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.1025,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0,
+    "alcohol": 0.1025,
+    "restaurant": 0.1025,
+    "bar_alcohol": 0.1025,
+    "clothes": 0.1025,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.cdtfa.ca.gov/taxes-and-fees/SalesTaxRates10-1-26.xlsx",
+    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=6359",
+    "https://cdtfa.ca.gov/lawguides/vol1/sutr/1602.html"
+   ],
+   "note": "CA: combined general rate 10.25%, restaurant 10.25%. Per-place rate build-up is in data/domains/vat.json. CDTFA Reg. 1602: food products include candy, confectionery, fruit juices and non-carbonated bottled water (exempt); alcoholic beverages are not food products."
+  },
+  {
+   "id": "us-d-chicago",
+   "applies_to": [
+    "us-chicago"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.105,
+   "rates": {
+    "grocery": 0.015,
+    "protein": 0.015,
+    "produce": 0.015,
+    "eggs": 0.015,
+    "soft_drink": 0.015,
+    "confectionery": 0.105,
+    "alcohol": 0.105,
+    "restaurant": 0.11,
+    "bar_alcohol": 0.11,
+    "clothes": 0.105,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt",
+    "https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt",
+    "https://www.chicago.gov/city/en/depts/fin/supp_info/revenue/tax_list/restaurant_tax.html",
+    "https://tax.illinois.gov/content/dam/soi/en/web/tax/research/publications/documents/pios/pio-115.pdf",
+    "https://tax.illinois.gov/research/publications/bulletins/fy-2026-03.html"
+   ],
+   "note": "IL: combined general rate 10.5%, restaurant 11.0%. Per-place rate build-up is in data/domains/vat.json. IDOR PIO-115: high rate \"includes food and drink items such as alcoholic beverages... soft drinks, candy\"; unsweetened water and juices over 50% are groceries (low rate). Chicago per-bottle water tax and per-gallon liquor taxes are excises, not added; 3% Chicago soft-drink tax does not reach juice or plain water."
+  },
+  {
+   "id": "us-d-san-francisco",
+   "applies_to": [
+    "us-san-francisco"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.08625,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0,
+    "alcohol": 0.08625,
+    "restaurant": 0.08625,
+    "bar_alcohol": 0.08625,
+    "clothes": 0.08625,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.cdtfa.ca.gov/taxes-and-fees/SalesTaxRates10-1-26.xlsx",
+    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=6359",
+    "https://cdtfa.ca.gov/lawguides/vol1/sutr/1602.html"
+   ],
+   "note": "CA: combined general rate 8.625%, restaurant 8.625%. Per-place rate build-up is in data/domains/vat.json. CDTFA Reg. 1602: food products include candy, confectionery, fruit juices and non-carbonated bottled water (exempt); alcoholic beverages are not food products."
+  },
+  {
+   "id": "us-d-oakland",
+   "applies_to": [
+    "us-oakland"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.1075,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0,
+    "alcohol": 0.1075,
+    "restaurant": 0.1075,
+    "bar_alcohol": 0.1075,
+    "clothes": 0.1075,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.cdtfa.ca.gov/taxes-and-fees/SalesTaxRates10-1-26.xlsx",
+    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=6359",
+    "https://cdtfa.ca.gov/lawguides/vol1/sutr/1602.html"
+   ],
+   "note": "CA: combined general rate 10.75%, restaurant 10.75%. Per-place rate build-up is in data/domains/vat.json. CDTFA Reg. 1602: food products include candy, confectionery, fruit juices and non-carbonated bottled water (exempt); alcoholic beverages are not food products."
+  },
+  {
+   "id": "us-d-atlanta",
+   "applies_to": [
+    "us-atlanta"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.089,
+   "rates": {
+    "grocery": 0.049,
+    "protein": 0.049,
+    "produce": 0.049,
+    "eggs": 0.049,
+    "soft_drink": 0.049,
+    "confectionery": 0.049,
+    "alcohol": 0.089,
+    "restaurant": 0.089,
+    "bar_alcohol": 0.089,
+    "clothes": 0.089,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://dor.georgia.gov/document/document/general-rate-chart-effective-october-1-2026-through-december-31-2026/download",
+    "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-560-12-2-.104"
+   ],
+   "note": "GA: combined general rate 8.9%, restaurant 8.9%. Per-place rate build-up is in data/domains/vat.json. DOR chart effective 1 Oct 2026: \"060A Fulton (Atlanta) 8.9\". Rule 560-12-2-.104(3)(a): food sold to natural persons for off-premises consumption is not subject to state tax \"but [is] subject to any local sales and use tax\" -> 8.9 - 4 = 4.9%; (4)(a) lists candy and \"packaged beverages of all kinds, including bottled water\". Rule read from Cornell LII mirror. vat.json cells for Atlanta are still gaps (site was down); this chart can fill them."
+  },
+  {
+   "id": "us-d-phoenix",
+   "applies_to": [
+    "us-phoenix"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.091,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0,
+    "alcohol": 0.091,
+    "restaurant": 0.091,
+    "bar_alcohol": 0.091,
+    "clothes": 0.091,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://azdor.gov/sites/default/files/document/TPT_RATETABLE_12012026.pdf",
+    "https://www.azleg.gov/ars/42/05102.htm",
+    "https://azdor.gov/sites/default/files/2023-03/PUBLICATION_2018_575.pdf",
+    "https://www.azleg.gov/ars/42/05106.htm"
+   ],
+   "note": "AZ: combined general rate 9.1%, restaurant 9.1%. Per-place rate build-up is in data/domains/vat.json. ADOR Pub 575 exempt food lists \"Candy and confectionery\", \"soft drinks and sodas\", \"Bottled water\"; A.R.S. 42-5106(D): sealed ready-to-drink nonalcoholic beverages are food. No Phoenix/Tucson food tax."
+  },
+  {
+   "id": "us-d-cleveland",
+   "applies_to": [
+    "us-cleveland",
+    "us-columbus"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.08,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0,
+    "alcohol": 0.08,
+    "restaurant": 0.08,
+    "bar_alcohol": 0.08,
+    "clothes": 0.08,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://tax.ohio.gov/business/sales-and-use-tax/rate-tables/by-county-q4-2026",
+    "https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/sales_and_use/information_releases/st200401.pdf",
+    "https://codes.ohio.gov/ohio-revised-code/section-5739.01",
+    "https://tax.ohio.gov/help-center/faqs/sales-and-use-applying-the-tax-what-is-and-isnt-taxable"
+   ],
+   "note": "OH: combined general rate 8.0%, restaurant 8.0%. Per-place rate build-up is in data/domains/vat.json. R.C. 5739.01: \"'Food' does not include alcoholic beverages, dietary supplements, soft drinks, or tobacco\"; soft drinks exclude over 50% juice; DOR FAQ: bottled water is food. Candy is food."
+  },
+  {
+   "id": "us-d-detroit",
+   "applies_to": [
+    "us-detroit"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.06,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0,
+    "alcohol": 0.06,
+    "restaurant": 0.06,
+    "bar_alcohol": 0.06,
+    "clothes": 0.06,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.michigan.gov/taxes/business-taxes/sales-use-tax",
+    "https://www.michigan.gov/taxes/rep-legal/rab/2026-revenue-administrative-bulletins/revenue-administrative-bulletin-2026-2",
+    "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-205-54g"
+   ],
+   "note": "MI: combined general rate 6.0%, restaurant 6.0%. Per-place rate build-up is in data/domains/vat.json. MCL 205.54g: \"Food and food ingredients do not include alcoholic beverages and tobacco\" - candy, juice, water exempt (read from Internet Archive copy)."
+  },
+  {
+   "id": "us-d-las-vegas",
+   "applies_to": [
+    "us-las-vegas"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.08375,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0,
+    "alcohol": 0.08375,
+    "restaurant": 0.08375,
+    "bar_alcohol": 0.08375,
+    "clothes": 0.08375,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://tax.nv.gov/wp-content/uploads/2024/05/8.375-TaxRateSheet.pdf",
+    "https://www.leg.state.nv.us/NRS/NRS-372.html#NRS372Sec284",
+    "https://tax.nv.gov/tax-types/sales-use-tax/"
+   ],
+   "note": "NV: combined general rate 8.375%, restaurant 8.375%. Per-place rate build-up is in data/domains/vat.json. NRS 372.284(2): food for human consumption does not include only alcoholic beverages, pet foods, tonics and vitamins, prepared food - so candy, juice, water exempt (read via search copy; site returned 403)."
+  },
+  {
+   "id": "us-d-orlando",
+   "applies_to": [
+    "us-orlando",
+    "us-south-palm-beach",
+    "us-west-palm-beach"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.065,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0.065,
+    "alcohol": 0.065,
+    "restaurant": 0.065,
+    "bar_alcohol": 0.065,
+    "clothes": 0.065,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://floridarevenue.com/Forms_library/current/dr15dss_26.pdf",
+    "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0212/Sections/0212.08.html",
+    "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0212/Sections/0212.08.html"
+   ],
+   "note": "FL: combined general rate 6.5%, restaurant 6.5%. Per-place rate build-up is in data/domains/vat.json. Fla. Stat. 212.08(1)(b) natural fruit juices exempt; 212.08(4)(a)1 bottled drinking water exempt; candy and alcohol taxable."
+  },
+  {
+   "id": "us-d-minneapolis",
+   "applies_to": [
+    "us-minneapolis"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.09025,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0.09025,
+    "alcohol": 0.11525,
+    "restaurant": 0.09025,
+    "bar_alcohol": 0.11525,
+    "clothes": 0.0,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.revenue.state.mn.us/sites/default/files/2026-08/metro-tax-rate-guide-2026-q4.pdf",
+    "https://www.revisor.mn.gov/statutes/cite/297A.67",
+    "https://www.revenue.state.mn.us/sites/default/files/2025-02/fs164m.pdf",
+    "https://www.revisor.mn.gov/statutes/cite/295.75"
+   ],
+   "note": "MN: combined general rate 9.025%, restaurant 9.025%. Per-place rate build-up is in data/domains/vat.json. Minn. Stat. 297A.67 subd. 2: exempt food does not include candy or soft drinks; 295.75 subd. 2: \"A tax is imposed on each liquor retailer equal to 2.5 percent of gross receipts\" -> alcohol 9.025+2.5 = 11.525%. Downtown Minneapolis 3% liquor/restaurant taxes not included."
+  },
+  {
+   "id": "us-d-albany",
+   "applies_to": [
+    "us-albany"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.08,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.08,
+    "confectionery": 0.08,
+    "alcohol": 0.08,
+    "restaurant": 0.08,
+    "bar_alcohol": 0.08,
+    "clothes": {
+     "rule": "4% if item < $110; else 8%",
+     "rate_if_under_110": 0.04,
+     "rate_if_over": 0.08,
+     "threshold_usd": 110
+    },
+    "rent": 0
+   },
+   "sku_rates": {
+    "oj_1l": 0
+   },
+   "sources": [
+    "https://www.tax.ny.gov/pdf/publications/sales/pub718.pdf",
+    "https://www.nysenate.gov/legislation/laws/TAX/1115",
+    "https://www.tax.ny.gov/pdf/publications/sales/pub718c.pdf",
+    "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm"
+   ],
+   "note": "NY: combined general rate 8.0%, restaurant 8.0%. Per-place rate build-up is in data/domains/vat.json. NY DTF beverage bulletin: 70%-100% natural fruit juice nontaxable; bottled water, beer, wine and candy taxable."
+  },
+  {
+   "id": "us-d-hartford",
+   "applies_to": [
+    "us-hartford",
+    "us-new-haven",
+    "us-fairfield-county",
+    "us-stamford"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.0635,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0.0635,
+    "alcohol": 0.0635,
+    "restaurant": 0.0735,
+    "bar_alcohol": 0.0735,
+    "clothes": 0.0635,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.cga.ct.gov/current/pub/chap_219.htm",
+    "https://portal.ct.gov/drs/sales-tax/tax-information",
+    "https://portal.ct.gov/DRS/Sales-Tax/Exemptions-from-Sales-and-Use-Taxes"
+   ],
+   "note": "CT: combined general rate 6.35%, restaurant 7.35%. Per-place rate build-up is in data/domains/vat.json. C.G.S. 12-412(13): food includes fruit products, excludes liquors, soft drinks, candy. DRS: food exemption \"does not include meals, carbonated beverages, candy, and alcoholic beverages\" -> still water and juice exempt (medium for juice/water). 12-408(1)(I): bar drinks 7.35%."
+  },
+  {
+   "id": "us-d-charlotte",
+   "applies_to": [
+    "us-charlotte"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.0825,
+   "rates": {
+    "grocery": 0.02,
+    "protein": 0.02,
+    "produce": 0.02,
+    "eggs": 0.02,
+    "soft_drink": 0.02,
+    "confectionery": 0.0825,
+    "alcohol": 0.0825,
+    "restaurant": 0.0825,
+    "bar_alcohol": 0.0825,
+    "clothes": 0.0825,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.ncdor.gov/taxes-forms/sales-and-use-tax/other-sales-and-use-tax-resources/important-notices-issued-sales-and-use-tax-division/important-notice-mecklenburg-county-sales-and-use-tax-increase",
+    "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_105/GS_105-164.13b.html",
+    "https://www.ncdor.gov/taxes-forms/sales-and-use-tax/food-non-qualifying-food-and-prepaid-meal-plans"
+   ],
+   "note": "NC: combined general rate 8.25%, restaurant 8.25%. Per-place rate build-up is in data/domains/vat.json. G.S. 105-164.13B(a): soft drinks and candy are not exempt food; soft drink excludes over 50% juice; unsweetened water is qualifying food (2%). Mecklenburg 1% prepared-food tax not included (as in the stored restaurant cell)."
+  },
+  {
+   "id": "us-d-cincinnati",
+   "applies_to": [
+    "us-cincinnati"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.078,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0,
+    "alcohol": 0.078,
+    "restaurant": 0.078,
+    "bar_alcohol": 0.078,
+    "clothes": 0.078,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://tax.ohio.gov/business/sales-and-use-tax/rate-tables/by-county-q4-2026",
+    "https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/sales_and_use/information_releases/st200401.pdf",
+    "https://codes.ohio.gov/ohio-revised-code/section-5739.01",
+    "https://tax.ohio.gov/help-center/faqs/sales-and-use-applying-the-tax-what-is-and-isnt-taxable"
+   ],
+   "note": "OH: combined general rate 7.8%, restaurant 7.8%. Per-place rate build-up is in data/domains/vat.json. R.C. 5739.01: \"'Food' does not include alcoholic beverages, dietary supplements, soft drinks, or tobacco\"; soft drinks exclude over 50% juice; DOR FAQ: bottled water is food. Candy is food."
+  },
+  {
+   "id": "us-d-tampa",
+   "applies_to": [
+    "us-tampa",
+    "us-jacksonville"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.075,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0.075,
+    "alcohol": 0.075,
+    "restaurant": 0.075,
+    "bar_alcohol": 0.075,
+    "clothes": 0.075,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://floridarevenue.com/Forms_library/current/dr15dss_26.pdf",
+    "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0212/Sections/0212.08.html",
+    "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0212/Sections/0212.08.html"
+   ],
+   "note": "FL: combined general rate 7.5%, restaurant 7.5%. Per-place rate build-up is in data/domains/vat.json. Fla. Stat. 212.08(1)(b) natural fruit juices exempt; 212.08(4)(a)1 bottled drinking water exempt; candy and alcohol taxable."
+  },
+  {
+   "id": "us-d-sacramento",
+   "applies_to": [
+    "us-sacramento"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.0875,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0,
+    "alcohol": 0.0875,
+    "restaurant": 0.0875,
+    "bar_alcohol": 0.0875,
+    "clothes": 0.0875,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.cdtfa.ca.gov/taxes-and-fees/SalesTaxRates10-1-26.xlsx",
+    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=6359",
+    "https://cdtfa.ca.gov/lawguides/vol1/sutr/1602.html"
+   ],
+   "note": "CA: combined general rate 8.75%, restaurant 8.75%. Per-place rate build-up is in data/domains/vat.json. CDTFA Reg. 1602: food products include candy, confectionery, fruit juices and non-carbonated bottled water (exempt); alcoholic beverages are not food products."
+  },
+  {
+   "id": "us-d-tucson",
+   "applies_to": [
+    "us-tucson"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.087,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0,
+    "alcohol": 0.087,
+    "restaurant": 0.087,
+    "bar_alcohol": 0.087,
+    "clothes": 0.087,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://azdor.gov/sites/default/files/document/TPT_RATETABLE_12012026.pdf",
+    "https://www.azleg.gov/ars/42/05102.htm",
+    "https://azdor.gov/sites/default/files/2023-03/PUBLICATION_2018_575.pdf",
+    "https://www.azleg.gov/ars/42/05106.htm"
+   ],
+   "note": "AZ: combined general rate 8.7%, restaurant 8.7%. Per-place rate build-up is in data/domains/vat.json. ADOR Pub 575 exempt food lists \"Candy and confectionery\", \"soft drinks and sodas\", \"Bottled water\"; A.R.S. 42-5106(D): sealed ready-to-drink nonalcoholic beverages are food. No Phoenix/Tucson food tax."
+  },
+  {
+   "id": "us-d-milwaukee",
+   "applies_to": [
+    "us-milwaukee"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.079,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0.079,
+    "alcohol": 0.079,
+    "restaurant": 0.084,
+    "bar_alcohol": 0.084,
+    "clothes": 0.079,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://revenue.wi.gov/Pages/FAQS/ise-mkesalestax.aspx",
+    "https://www.revenue.wi.gov/pubs/pb220.pdf",
+    "https://revenue.wi.gov/DOR%20Publications/pb410.pdf"
+   ],
+   "note": "WI: combined general rate 7.9%, restaurant 8.4%. Per-place rate build-up is in data/domains/vat.json. WI Pub. 220: soft drink \"does not include a beverage that contains... more than 50 percent vegetable or fruit juice\"; unsweetened water is not a soft drink; candy and alcohol taxable. Milwaukee 0.5% food and beverage tax in bars."
+  },
+  {
+   "id": "us-d-providence",
+   "applies_to": [
+    "us-providence"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.07,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0.07,
+    "alcohol": 0.07,
+    "restaurant": 0.08,
+    "bar_alcohol": 0.08,
+    "clothes": {
+     "rule": "0% up to $250 per item; 7% on the excess over $250",
+     "threshold_usd": 250,
+     "rate_on_excess": 0.07
+    },
+    "rent": 0
+   },
+   "sku_rates": {
+    "wine_750ml": 0
+   },
+   "sources": [
+    "https://tax.ri.gov/tax-sections/sales-excise-taxes/sales-use-tax",
+    "https://rules.sos.ri.gov/Regulations/Part/280-20-70-4",
+    "https://tax.ri.gov/tax-sections/sales-excise-taxes/meals-beverage-tax",
+    "https://tax.ri.gov/sites/g/files/xkgbur541/files/regulations/salestax/280-RICR-20-70-6--SOS-Clean-Copy.pdf",
+    "https://webserver.rilegislature.gov/Statutes/TITLE44/44-18/44-18-30.htm"
+   ],
+   "note": "RI: combined general rate 7.0%, restaurant 8.0%. Per-place rate build-up is in data/domains/vat.json. R.I.G.L. 44-18-30(9): food excludes candy, soft drinks, alcohol; 280-RICR-20-70-4: soft drinks exclude over 50% juice; 44-18-30(64): exempts Class A licensee alcoholic beverages \"excluding beer and malt beverages\" -> wine 0%, beer 7%. Bars 7% + 1%."
+  },
+  {
+   "id": "us-d-salt-lake-city",
+   "applies_to": [
+    "us-salt-lake-city"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.0845,
+   "rates": {
+    "grocery": 0.03,
+    "protein": 0.03,
+    "produce": 0.03,
+    "eggs": 0.03,
+    "soft_drink": 0.03,
+    "confectionery": 0.03,
+    "alcohol": 0.0845,
+    "restaurant": 0.0945,
+    "bar_alcohol": 0.0945,
+    "clothes": 0.0845,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://files.tax.utah.gov/tax/salestax/rate/26q4simple.pdf",
+    "https://tax.utah.gov/business/sales-tax/other-sales-tax/restaurant-tax",
+    "https://tax.utah.gov/business/sales-tax/other-sales-tax/food-rate",
+    "https://files.tax.utah.gov/tax/forms/pubs/pub-25.pdf"
+   ],
+   "note": "UT: combined general rate 8.45%, restaurant 9.45%. Per-place rate build-up is in data/domains/vat.json. Utah Pub 25: \"Grocery food does not include alcoholic beverages, tobacco or prepared food\" (candy, juice, bottled water are grocery food, 3%). Restaurant tax 1% applies to bar beer."
+  },
+  {
+   "id": "us-d-portland-me",
+   "applies_to": [
+    "us-portland-me"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.055,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0,
+    "confectionery": 0.055,
+    "alcohol": 0.055,
+    "restaurant": 0.08,
+    "bar_alcohol": 0.08,
+    "clothes": 0.055,
+    "rent": 0
+   },
+   "sku_rates": {
+    "water_1_5l": 0.055
+   },
+   "sources": [
+    "https://www.maine.gov/revenue/taxes/sales-use-service-provider-tax/rates-due-dates",
+    "https://legislature.maine.gov/statutes/36/title36sec1760.html",
+    "https://legislature.maine.gov/statutes/36/title36sec1752.html",
+    "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/IB12%20FINAL%20Retailers%20of%20Food%20Products_2025_12_22.pdf"
+   ],
+   "note": "ME: combined general rate 5.5%, restaurant 8.0%. Per-place rate build-up is in data/domains/vat.json. 36 M.R.S. 1752(3-B): grocery staples do not include liquors, \"Water, including mineral bottled and carbonated waters\", candy, soft drinks; IB 12: soft drinks exclude over 50% juice. Bar drinks 8% (same as prepared food)."
+  },
+  {
+   "id": "ca-on",
+   "applies_to": [
+    "ca-toronto",
+    "ca-ottawa",
+    "ca-hamilton",
+    "ca-london",
+    "ca-barrie",
+    "ca-kitchener",
+    "ca-st-catharines",
+    "ca-oshawa",
+    "ca-kingston"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.13,
+   "rates": {
+    "grocery": 0,
+    "protein": 0,
+    "produce": 0,
+    "eggs": 0,
+    "soft_drink": 0,
+    "confectionery": 0.13,
+    "alcohol": 0.13,
+    "restaurant": 0.13,
+    "bar_alcohol": 0.13,
+    "clothes": 0.13,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://laws-lois.justice.gc.ca/eng/acts/E-15/page-121.html",
+    "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html"
+   ],
+   "note": "ETA Sched. VI Part III s.1: basic groceries zero-rated \"other than\" (a) alcoholic beverages, (c) carbonated beverages, (d) fruit drinks under 25% juice, (e) \"candies... and chocolate\"; (n)(iii) bottles larger than a single serving stay zero-rated (1 l juice, 1.5 l water 0%). Ontario HST 13% on candy, alcohol, restaurant, clothes. The 8% rebate on prepared food of $4 or less is not modelled. Ottawa-Gatineau is priced on the Ontario side, as in vat.json."
+  },
+  {
+   "id": "ca-qc",
+   "applies_to": [
+    "ca-montreal"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.14975,
+   "rates": {
+    "grocery": 0,
+    "protein": 0,
+    "produce": 0,
+    "eggs": 0,
+    "soft_drink": 0,
+    "confectionery": 0.14975,
+    "alcohol": 0.14975,
+    "restaurant": 0.14975,
+    "bar_alcohol": 0.14975,
+    "clothes": 0.14975,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://laws-lois.justice.gc.ca/eng/acts/E-15/page-121.html",
+    "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html"
+   ],
+   "note": "ETA Sched. VI Part III s.1: basic groceries zero-rated \"other than\" (a) alcoholic beverages, (c) carbonated beverages, (d) fruit drinks under 25% juice, (e) \"candies... and chocolate\"; (n)(iii) bottles larger than a single serving stay zero-rated (1 l juice, 1.5 l water 0%). GST 5% + QST 9.975% = 14.975%. Quebec's own zero-rating text was not separately read; QST basic groceries follow the GST list (medium)."
+  },
+  {
+   "id": "ca-bc",
+   "applies_to": [
+    "ca-vancouver",
+    "ca-victoria"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.12,
+   "rates": {
+    "grocery": 0,
+    "protein": 0,
+    "produce": 0,
+    "eggs": 0,
+    "soft_drink": 0,
+    "confectionery": 0.05,
+    "alcohol": 0.15,
+    "restaurant": 0.05,
+    "bar_alcohol": 0.15,
+    "clothes": 0.12,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://laws-lois.justice.gc.ca/eng/acts/E-15/page-121.html",
+    "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html",
+    "https://www2.gov.bc.ca/gov/content/taxes/sales-taxes/pst/publications/food-beverage-service-providers-retail-liquor-sellers"
+   ],
+   "note": "ETA Sched. VI Part III s.1: basic groceries zero-rated \"other than\" (a) alcoholic beverages, (c) carbonated beverages, (d) fruit drinks under 25% juice, (e) \"candies... and chocolate\"; (n)(iii) bottles larger than a single serving stay zero-rated (1 l juice, 1.5 l water 0%). BC: \"You charge 10% PST on sales of liquor\" (+5% GST = 15%, shop and bar); \"Sales of food for human consumption are exempt from PST, including: Meals... candy\" (candy and restaurant = GST 5% only); only carbonated soda is PST-taxable; clothes 5+7."
+  },
+  {
+   "id": "ca-mb",
+   "applies_to": [
+    "ca-winnipeg"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.12,
+   "rates": {
+    "grocery": 0,
+    "protein": 0,
+    "produce": 0,
+    "eggs": 0,
+    "soft_drink": 0,
+    "confectionery": 0.05,
+    "alcohol": 0.12,
+    "restaurant": 0.12,
+    "bar_alcohol": 0.12,
+    "clothes": 0.12,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://laws-lois.justice.gc.ca/eng/acts/E-15/page-121.html",
+    "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html",
+    "https://www.gov.mb.ca/finance/taxation/pubs/bulletins/029.pdf"
+   ],
+   "note": "ETA Sched. VI Part III s.1: basic groceries zero-rated \"other than\" (a) alcoholic beverages, (c) carbonated beverages, (d) fruit drinks under 25% juice, (e) \"candies... and chocolate\"; (n)(iii) bottles larger than a single serving stay zero-rated (1 l juice, 1.5 l water 0%). Manitoba RST 7%. Bulletin RST 029 (revised July 2026) Section 3 lists \"Candies, confectionery... and chocolate\" as RST exempt when sold by shops (not restaurants), so chocolate = GST 5% only. Alcohol is RST-taxable (Section 4): 12%."
+  },
+  {
+   "id": "ca-ab",
+   "applies_to": [
+    "ca-calgary",
+    "ca-edmonton"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.05,
+   "rates": {
+    "grocery": 0,
+    "protein": 0,
+    "produce": 0,
+    "eggs": 0,
+    "soft_drink": 0,
+    "confectionery": 0.05,
+    "alcohol": 0.05,
+    "restaurant": 0.05,
+    "bar_alcohol": 0.05,
+    "clothes": 0.05,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://laws-lois.justice.gc.ca/eng/acts/E-15/page-121.html",
+    "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html"
+   ],
+   "note": "ETA Sched. VI Part III s.1: basic groceries zero-rated \"other than\" (a) alcoholic beverages, (c) carbonated beverages, (d) fruit drinks under 25% juice, (e) \"candies... and chocolate\"; (n)(iii) bottles larger than a single serving stay zero-rated (1 l juice, 1.5 l water 0%). Alberta: GST 5% only."
+  },
+  {
+   "id": "ca-ns",
+   "applies_to": [
+    "ca-halifax"
+   ],
+   "prices_tax_inclusive": false,
+   "standard": 0.14,
+   "rates": {
+    "grocery": 0,
+    "protein": 0,
+    "produce": 0,
+    "eggs": 0,
+    "soft_drink": 0,
+    "confectionery": 0.14,
+    "alcohol": 0.14,
+    "restaurant": 0.14,
+    "bar_alcohol": 0.14,
+    "clothes": 0.14,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://laws-lois.justice.gc.ca/eng/acts/E-15/page-121.html",
+    "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html"
+   ],
+   "note": "ETA Sched. VI Part III s.1: basic groceries zero-rated \"other than\" (a) alcoholic beverages, (c) carbonated beverages, (d) fruit drinks under 25% juice, (e) \"candies... and chocolate\"; (n)(iii) bottles larger than a single serving stay zero-rated (1 l juice, 1.5 l water 0%). Nova Scotia HST 14%."
+  },
+  {
+   "id": "uk",
+   "applies_to": [
+    "uk-london",
+    "uk-cambridge",
+    "uk-virginia-water",
+    "uk-esher",
+    "uk-gerrards-cross",
+    "uk-histon",
+    "uk-great-shelford",
+    "uk-manchester",
+    "uk-leeds",
+    "uk-glasgow",
+    "uk-gateshead",
+    "uk-liverpool",
+    "uk-birmingham",
+    "uk-brighton",
+    "uk-bournemouth",
+    "uk-oxford",
+    "uk-bristol",
+    "uk-cardiff",
+    "uk-edinburgh",
+    "uk-newcastle",
+    "uk-nottingham"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.2,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.2,
+    "confectionery": 0.2,
+    "alcohol": 0.2,
+    "restaurant": 0.2,
+    "bar_alcohol": 0.2,
+    "clothes": 0.2,
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.gov.uk/vat-rates",
+    "https://www.gov.uk/guidance/food-products-and-vat-notice-70114"
+   ],
+   "note": "Most food for home 0%. Chocolate, bottled water, juice, alcohol, catering, adult clothes 20%. VAT Notice 701/14."
+  },
+  {
+   "id": "ie",
+   "applies_to": [
+    "ie-dublin",
+    "ie-cork",
+    "ie-malahide",
+    "ie-foxrock",
+    "ie-killiney",
+    "ie-douglas",
+    "ie-carrigaline"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.23,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.23,
+    "confectionery": 0.23,
+    "alcohol": 0.23,
+    "restaurant": 0.09,
+    "bar_alcohol": 0.23,
+    "clothes": 0.23,
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.revenue.ie/en/vat/vat-rates/what-are-the-vat-rates-in-ireland/index.aspx"
+   ],
+   "note": "Most food 0%. Standard 23% from 1 Jan 2026. Restaurant/catering 9% from 1 Jul 2026. Adult clothes 23%."
+  },
+  {
+   "id": "nl",
+   "applies_to": [
+    "nl-amsterdam",
+    "nl-eindhoven",
+    "nl-wassenaar",
+    "nl-blaricum",
+    "nl-laren",
+    "nl-waalre",
+    "nl-nuenen",
+    "nl-rotterdam",
+    "nl-hague",
+    "nl-utrecht"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.21,
+   "rates": {
+    "grocery": 0.09,
+    "protein": 0.09,
+    "produce": 0.09,
+    "eggs": 0.09,
+    "soft_drink": 0.09,
+    "confectionery": 0.09,
+    "alcohol": 0.21,
+    "restaurant": 0.09,
+    "bar_alcohol": 0.21,
+    "clothes": 0.21,
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/tarieven_en_vrijstellingen/"
+   ],
+   "note": "Food and non-alcohol 9%. Alcohol 21%. Restaurant food 9%, drinks 21%. Clothes 21%. Rent exempt."
+  },
+  {
+   "id": "fr",
+   "applies_to": [
+    "fr-paris",
+    "fr-nice",
+    "fr-le-vesinet",
+    "fr-louveciennes",
+    "fr-ville-davray",
+    "fr-sarcelles",
+    "fr-valbonne",
+    "fr-mougins",
+    "fr-opio",
+    "fr-marseille",
+    "fr-lyon",
+    "fr-strasbourg",
+    "fr-toulouse",
+    "fr-bordeaux",
+    "fr-grenoble",
+    "fr-montpellier",
+    "fr-lille",
+    "fr-nancy",
+    "fr-metz",
+    "fr-aix",
+    "fr-cannes"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.2,
+   "rates": {
+    "grocery": 0.055,
+    "protein": 0.055,
+    "produce": 0.055,
+    "eggs": 0.055,
+    "soft_drink": 0.055,
+    "confectionery": 0.2,
+    "alcohol": 0.2,
+    "restaurant": 0.1,
+    "bar_alcohol": 0.2,
+    "clothes": 0.2,
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F22399"
+   ],
+   "note": "Most groceries 5.5% (some sweets 20%). Restaurant food 10%, alcohol 20%. Clothes 20%. Corrected 2026-12-10 (audit against primary law): CGI art. 278-0 bis (BOFiP BOI-TVA-LIQ-30-10-10): food for human consumption at 5.5%, which covers orange juice and water; milk chocolate stays 20% ('chocolat au lait' excluded)."
+  },
+  {
+   "id": "de",
+   "applies_to": [
+    "de-berlin",
+    "de-munich",
+    "de-stuttgart",
+    "de-kleinmachnow",
+    "de-stahnsdorf",
+    "de-grunwald",
+    "de-pullach",
+    "de-gerlingen",
+    "de-frankfurt",
+    "de-dusseldorf",
+    "de-cologne",
+    "de-hamburg",
+    "de-hanover",
+    "de-leipzig"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.19,
+   "rates": {
+    "grocery": 0.07,
+    "protein": 0.07,
+    "produce": 0.07,
+    "eggs": 0.07,
+    "soft_drink": 0.19,
+    "confectionery": 0.07,
+    "alcohol": 0.19,
+    "restaurant": 0.07,
+    "bar_alcohol": 0.19,
+    "clothes": 0.19,
+    "rent": 0.0
+   },
+   "sku_rates": {
+    "cappuccino": 0.19
+   },
+   "sources": [
+    "https://www.gesetze-im-internet.de/ustg_1980/__12.html"
+   ],
+   "note": "Staples 7%. Restaurant food 7% from 1 Jan 2026; drinks 19%. Clothes 19%. Corrected 2026-12-10 (audit against primary law): UStG § 12 Abs. 2 Nr. 15: restaurant services 7% 'mit Ausnahme der Abgabe von Getränken'; a café cappuccino 19%."
+  },
+  {
+   "id": "ch",
+   "applies_to": [
+    "ch-zurich",
+    "ch-geneva",
+    "ch-lausanne",
+    "ch-zollikon",
+    "ch-kusnacht",
+    "ch-zumikon",
+    "ch-cologny",
+    "ch-vandoeuvres",
+    "ch-genthod",
+    "ch-lutry",
+    "ch-saint-sulpice",
+    "ch-basel",
+    "ch-bern"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.081,
+   "rates": {
+    "grocery": 0.026,
+    "protein": 0.026,
+    "produce": 0.026,
+    "eggs": 0.026,
+    "soft_drink": 0.026,
+    "confectionery": 0.026,
+    "alcohol": 0.081,
+    "restaurant": 0.081,
+    "bar_alcohol": 0.081,
+    "clothes": 0.081,
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.estv.admin.ch/en/vat-rates-switzerland"
+   ],
+   "note": "Food 2.6%. Restaurant services 8.1%. Clothes 8.1%. Alcohol 8.1%. Corrected 2026-12-10 (audit against primary law): MWSTG art. 25 Abs. 2: 2.6% on food under the Food Act except alcoholic drinks, so juice, water and chocolate 2.6%."
+  },
+  {
+   "id": "se",
+   "applies_to": [
+    "se-stockholm",
+    "se-gothenburg",
+    "se-djursholm",
+    "se-danderyd",
+    "se-hovas",
+    "se-saro"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.25,
+   "rates": {
+    "grocery": 0.06,
+    "protein": 0.06,
+    "produce": 0.06,
+    "eggs": 0.06,
+    "soft_drink": 0.06,
+    "confectionery": 0.06,
+    "alcohol": 0.25,
+    "restaurant": 0.12,
+    "bar_alcohol": 0.25,
+    "clothes": 0.25,
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://skatteverket.se/servicelankar/otherlanguages/englishengelska/businessesandemployers/startingandrunningaswedishbusiness/declaringtaxesbusinesses/vat/vatratesandvatexemption.4.676f4884175c97df419255d.html"
+   ],
+   "note": "Food 6% from 1 Apr 2026 (temporary through 2027). Restaurant eat-in 12%. Alcohol 25%. Clothes 25%. Corrected 2026-12-10 (audit against primary law): Skatteverket: from 1 April 2026 food is 6%, including non-alcoholic drinks and bottled drinking water; chocolate 6%."
+  },
+  {
+   "id": "dk",
+   "applies_to": [
+    "dk-copenhagen",
+    "dk-charlottenlund",
+    "dk-vedbaek",
+    "dk-holte"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.25,
+   "rates": {
+    "grocery": 0.25,
+    "protein": 0.25,
+    "produce": 0.25,
+    "eggs": 0.25,
+    "soft_drink": 0.25,
+    "confectionery": 0.25,
+    "alcohol": 0.25,
+    "restaurant": 0.25,
+    "bar_alcohol": 0.25,
+    "clothes": 0.25,
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://europa.eu/youreurope/business/finance-and-tax/vat/vat-rules-rates/index_en.htm"
+   ],
+   "note": "Denmark has no reduced food rate. 25% on groceries, restaurants, clothes."
+  },
+  {
+   "id": "no",
+   "applies_to": [
+    "no-oslo",
+    "no-asker",
+    "no-stabekk"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.25,
+   "rates": {
+    "grocery": 0.15,
+    "protein": 0.15,
+    "produce": 0.15,
+    "eggs": 0.15,
+    "soft_drink": 0.25,
+    "confectionery": 0.25,
+    "alcohol": 0.25,
+    "restaurant": 0.25,
+    "bar_alcohol": 0.25,
+    "clothes": 0.25,
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.skatteetaten.no/en/rates/value-added-tax/"
+   ],
+   "note": "Food 15%. Restaurant service 25%: Skatteetaten's 2026 rate table lists 12% only for passenger transport, cinema and room letting, so served food takes the 25% normal rate (takeaway food 15%). Clothes 25%. Corrected 2026-12-10 (was restaurant 12%)."
+  },
+  {
+   "id": "fi",
+   "applies_to": [
+    "fi-helsinki",
+    "fi-kauniainen",
+    "fi-westend"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.255,
+   "rates": {
+    "grocery": 0.135,
+    "protein": 0.135,
+    "produce": 0.135,
+    "eggs": 0.135,
+    "soft_drink": 0.135,
+    "confectionery": 0.135,
+    "alcohol": 0.255,
+    "restaurant": 0.135,
+    "bar_alcohol": 0.255,
+    "clothes": 0.255,
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://europa.eu/youreurope/business/finance-and-tax/vat/vat-rules-rates/index_en.htm"
+   ],
+   "note": "Standard 25.5%. Food reduced 13.5% from 2026. Clothes 25.5%. Corrected 2026-12-10 (audit against primary law): Vero: 13.5% on groceries including food and beverages (not alcohol), so juice, water and chocolate 13.5%."
+  },
+  {
+   "id": "es",
+   "applies_to": [
+    "es-barcelona",
+    "es-madrid",
+    "es-valldoreix",
+    "es-alella",
+    "es-la-moraleja",
+    "es-malaga",
+    "es-valencia"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.21,
+   "rates": {
+    "grocery": 0.04,
+    "protein": 0.1,
+    "produce": 0.04,
+    "eggs": 0.04,
+    "soft_drink": 0.1,
+    "confectionery": 0.1,
+    "alcohol": 0.21,
+    "restaurant": 0.1,
+    "bar_alcohol": 0.21,
+    "clothes": 0.21,
+    "rent": 0.0
+   },
+   "sku_rates": {
+    "tuna_160g": 0.1,
+    "pasta_500g": 0.1,
+    "butter_250g": 0.1,
+    "cereal_500g": 0.1,
+    "peanut_butter_350g": 0.1,
+    "sugar_1kg": 0.1,
+    "coffee_250g": 0.1
+   },
+   "sources": [
+    "https://europa.eu/youreurope/business/finance-and-tax/vat/vat-rules-rates/index_en.htm"
+   ],
+   "note": "Super-reduced 4% on many staples (bread, milk, eggs, fruit/veg). Meat/fish typically 10%. Restaurant 10%, alcohol 21%, clothes 21%. Corrected 2026-12-10 (audit against primary law): Ley 37/1992 art. 91.Dos.1.1º: 4% only for bread, bread flour, milk incl. fermented (yoghurt), cheese, eggs, natural fruit/vegetables/legumes/tubers/cereals (rice, frozen peas) and olive oil; other food (tuna, pasta, butter, cereal, peanut butter, sugar, coffee, chocolate) 10% (art. 91.Uno.1.1º); water 10% (art. 91.Uno.1.4º); juice without added sugar 10%."
+  },
+  {
+   "id": "pt",
+   "applies_to": [
+    "pt-lisbon",
+    "pt-porto",
+    "pt-birre",
+    "pt-quinta-da-marinha",
+    "pt-gulpilhares",
+    "pt-valadares"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.23,
+   "rates": {
+    "grocery": 0.06,
+    "protein": 0.06,
+    "produce": 0.06,
+    "eggs": 0.06,
+    "soft_drink": 0.23,
+    "confectionery": 0.23,
+    "alcohol": 0.23,
+    "restaurant": 0.13,
+    "bar_alcohol": 0.23,
+    "clothes": 0.23,
+    "rent": 0.0
+   },
+   "sku_rates": {
+    "oj_1l": 0.06,
+    "water_1_5l": 0.13,
+    "wine_750ml": 0.13,
+    "sugar_1kg": 0.23,
+    "coffee_250g": 0.23,
+    "peanut_butter_350g": 0.23,
+    "cereal_500g": 0.23,
+    "shrimp_500g": 0.23
+   },
+   "sources": [
+    "https://europa.eu/youreurope/business/finance-and-tax/vat/vat-rules-rates/index_en.htm"
+   ],
+   "note": "Food 6%, restaurant 13%, standard 23% clothes/alcohol. Corrected 2026-12-10 (audit against primary law): CIVA Lista I (6%) 1.11 juices; Lista II (13%) 1.11 spring/mineral water and 1.10 'vinhos comuns'; sugar, roasted coffee, peanut butter and sweetened corn flakes are on neither list (23%; only unsweetened pressed flakes are 13%, Lista II 1.12); Lista I 1.3 covers fish and molluscs, not crustaceans, so shrimp 23%."
+  },
+  {
+   "id": "pl",
+   "applies_to": [
+    "pl-warsaw",
+    "pl-krakow",
+    "pl-konstancin",
+    "pl-zabierzow",
+    "pl-modlnica",
+    "pl-wroclaw"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.23,
+   "rates": {
+    "grocery": 0.05,
+    "protein": 0.05,
+    "produce": 0.05,
+    "eggs": 0.05,
+    "soft_drink": 0.23,
+    "confectionery": 0.23,
+    "alcohol": 0.23,
+    "restaurant": 0.08,
+    "bar_alcohol": 0.23,
+    "clothes": 0.23,
+    "rent": 0.0
+   },
+   "sku_rates": {
+    "oj_1l": 0.05,
+    "sugar_1kg": 0.08,
+    "coffee_250g": 0.23,
+    "shrimp_500g": 0.23,
+    "cappuccino": 0.23
+   },
+   "sources": [
+    "https://europa.eu/youreurope/business/finance-and-tax/vat/vat-rules-rates/index_en.htm"
+   ],
+   "note": "Food 5%, restaurant 8%, clothes 23%. Corrected 2026-12-10 (audit against primary law): VAT Act (Dz.U. 2026 poz. 1263): Annex 10 (5%) item 13 ex 20 juices; Annex 3 (8%) item 2 ex 17 sugars; Annex 3 item 1 excludes coffee (CN 0901), so 23%; Annex 10 item 2 excludes CN 0306-0308 (shrimp), so 23%; art. 41 ust. 12f excludes drinks not in Annex 3/10 from the 8% catering rate, so a café cappuccino 23%."
+  },
+  {
+   "id": "cz",
+   "applies_to": [
+    "cz-prague",
+    "cz-nebusice",
+    "cz-horomerice"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.21,
+   "rates": {
+    "grocery": 0.12,
+    "protein": 0.12,
+    "produce": 0.12,
+    "eggs": 0.12,
+    "soft_drink": 0.21,
+    "confectionery": 0.12,
+    "alcohol": 0.21,
+    "restaurant": 0.12,
+    "bar_alcohol": 0.21,
+    "clothes": 0.21,
+    "rent": 0.0
+   },
+   "sku_rates": {
+    "cappuccino": 0.21
+   },
+   "sources": [
+    "https://europa.eu/youreurope/business/finance-and-tax/vat/vat-rules-rates/index_en.htm"
+   ],
+   "note": "Your Europe: CZ 21% / 12%. Food and restaurant food 12%; clothes 21%. Corrected 2026-12-10 (audit against primary law): Act 235/2004 Annex 3: food of CN chapters 1-5, 7-23 at 12% incl. chocolate (1806); Annex 2: catering 12% except drinks other than drinking water and 'vybrané nápoje' (milk drinks of chapter 4 and CN 2202 99 11/15), so a café cappuccino 21%."
+  },
+  {
+   "id": "at",
+   "applies_to": [
+    "at-vienna",
+    "at-perchtoldsdorf",
+    "at-hinterbruhl"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.2,
+   "rates": {
+    "grocery": 0.1,
+    "protein": 0.1,
+    "produce": 0.049,
+    "eggs": 0.049,
+    "soft_drink": 0.2,
+    "confectionery": 0.2,
+    "alcohol": 0.2,
+    "restaurant": 0.1,
+    "bar_alcohol": 0.2,
+    "clothes": 0.2,
+    "rent": 0.0
+   },
+   "sku_rates": {
+    "milk_1l": 0.049,
+    "bread_white": 0.049,
+    "rice_1kg": 0.049,
+    "pasta_500g": 0.049,
+    "flour_1kg": 0.049,
+    "butter_250g": 0.049,
+    "yogurt_150g": 0.049,
+    "peas_450g": 0.049,
+    "bananas_1kg": 0.1
+   },
+   "sources": [
+    "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_37/BGBLA_2026_I_37.pdf"
+   ],
+   "note": "UStG § 10 Abs. 1a and Anlage 3 (BGBl. I Nr. 37/2026), from 1 July 2026: 4.9% on milk, yoghurt, butter, fresh hen eggs, fresh, chilled and frozen vegetables, fruit of CN 0808-0809 (apples, pears, stone fruit), rice, wheat flour, plain pasta, bread and salt. Basket: milk, white loaf, rice, pasta, flour, butter, yoghurt, frozen peas, eggs, potatoes, tomatoes, onions, cucumbers and apples 4.9%; bananas (CN 0803), cheese, cottage cheese, tuna, olive oil, cereal, peanut butter, sugar, coffee, meat and fish 10% (§ 10 Abs. 2, Anlage 1). Restaurant food 10%; drinks generally 20%. Clothes 20%. Corrected 2026-12-10 (was 10% on all food, from the Your Europe summary, which does not list the 4.9% rate)."
+  },
+  {
+   "id": "it",
+   "applies_to": [
+    "it-milan",
+    "it-basiglio",
+    "it-arcore",
+    "it-rome",
+    "it-florence",
+    "it-turin",
+    "it-venice",
+    "it-livorno"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.22,
+   "rates": {
+    "grocery": 0.04,
+    "protein": 0.1,
+    "produce": 0.04,
+    "eggs": 0.1,
+    "soft_drink": 0.22,
+    "confectionery": 0.1,
+    "alcohol": 0.22,
+    "restaurant": 0.1,
+    "bar_alcohol": 0.1,
+    "clothes": 0.22,
+    "rent": 0.0
+   },
+   "sku_rates": {
+    "yogurt_150g": 0.1,
+    "tuna_160g": 0.1,
+    "sugar_1kg": 0.1,
+    "cereal_500g": 0.1,
+    "peanut_butter_350g": 0.1,
+    "coffee_250g": 0.22
+   },
+   "sources": [
+    "https://europa.eu/youreurope/business/finance-and-tax/vat/vat-rules-rates/index_en.htm"
+   ],
+   "note": "Basic food 4%, many other foods / restaurant 10%, standard 22% clothes and alcohol. Corrected 2026-12-10 (audit against primary law): DPR 633/72 Tabella A Parte III (10%): eggs (14), yoghurt (11), fish preserves (58), sugar (59), puffed/toasted cereals (67), fruit otherwise prepared (74), and bar/restaurant service of food and drink incl. beer (121); roasted coffee is on no reduced list (22%)."
+  },
+  {
+   "id": "lu",
+   "applies_to": [
+    "lu-luxembourg",
+    "lu-niederanven",
+    "lu-sandweiler"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.17,
+   "rates": {
+    "grocery": 0.03,
+    "protein": 0.03,
+    "produce": 0.03,
+    "eggs": 0.03,
+    "soft_drink": 0.17,
+    "confectionery": 0.17,
+    "alcohol": 0.17,
+    "restaurant": 0.03,
+    "bar_alcohol": 0.17,
+    "clothes": 0.17,
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://pfi.public.lu/dam-assets/pdf/tva/loi-tva-2025-01-01.pdf"
+   ],
+   "note": "Loi TVA (consolidated 1 January 2025), Annexe B, taux super-réduit 3%: food for human consumption (point 1) and point 9, 'Services de restaurant et de restauration, à l'exclusion desdits services ou de la part desdits services portant sur des boissons alcooliques'. Groceries and restaurant meals 3%; alcohol 17%; clothes 17%. Corrected 2026-12-10 (restaurant was 8%)."
+  },
+  {
+   "id": "ee",
+   "applies_to": [
+    "ee-tallinn",
+    "ee-viimsi",
+    "ee-pringi"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.24,
+   "rates": {
+    "grocery": 0.24,
+    "protein": 0.24,
+    "produce": 0.24,
+    "eggs": 0.24,
+    "soft_drink": 0.24,
+    "confectionery": 0.24,
+    "alcohol": 0.24,
+    "restaurant": 0.24,
+    "bar_alcohol": 0.24,
+    "clothes": 0.24,
+    "rent": 0.0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.emta.ee/en/business-client/taxes-and-payment/value-added-tax/vat-rates-and-supply-exempt-tax/supply-taxable-9-vat-rate"
+   ],
+   "note": "EMTA: Estonian VAT rates are 24%, 13%, 9% and 0%. The 9% list is books and educational literature, medicines and medical items, and press publications; 13% is accommodation. Food, groceries and restaurant meals are on neither list, so the 24% standard rate (from 1 July 2025) applies. Clothes 24%. Corrected 2026-12-10 (was 9% food and restaurant)."
+  },
+  {
+   "id": "be",
+   "applies_to": [
+    "be-brussels",
+    "be-lasne",
+    "be-rhode-saint-genese",
+    "be-antwerp"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.21,
+   "rates": {
+    "grocery": 0.06,
+    "protein": 0.06,
+    "produce": 0.06,
+    "eggs": 0.06,
+    "soft_drink": 0.06,
+    "confectionery": 0.06,
+    "alcohol": 0.21,
+    "restaurant": 0.12,
+    "bar_alcohol": 0.21,
+    "clothes": 0.21,
+    "rent": 0.0
+   },
+   "sku_rates": {
+    "cappuccino": 0.21
+   },
+   "sources": [
+    "https://europa.eu/youreurope/business/finance-and-tax/vat/vat-rules-rates/index_en.htm"
+   ],
+   "note": "Groceries 6%. On-site restaurant food 12%, drinks 21%. Clothes 21%. Hotels moved 6→12 Mar 2026 (not our basket). Corrected 2026-12-10 (audit against primary law): AR n° 20, Tableau A: food products (X, 17°) incl. non-alcoholic drinks, and chocolate (X, 5°) at 6%; Tableau B, I: restaurant services 12% 'à l'exclusion de la fourniture de boissons', so a café cappuccino 21%."
+  },
+  {
+   "id": "hu",
+   "applies_to": [
+    "hu-budapest"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.27,
+   "rates": {
+    "grocery": 0.27,
+    "protein": 0.05,
+    "produce": 0.27,
+    "eggs": 0.05,
+    "soft_drink": 0.27,
+    "confectionery": 0.27,
+    "alcohol": 0.27,
+    "restaurant": 0.05,
+    "bar_alcohol": 0.27,
+    "clothes": 0.27,
+    "rent": 0
+   },
+   "sku_rates": {
+    "milk_1l": 0.05,
+    "bread_white": 0.18,
+    "butter_250g": 0.18,
+    "cheese_400g": 0.18,
+    "yogurt_150g": 0.18,
+    "cottage_250g": 0.18,
+    "cereal_500g": 0.18,
+    "shrimp_500g": 0.27,
+    "tuna_160g": 0.27
+   },
+   "sources": [
+    "https://nav.gov.hu/pfile/file?path=/ugyfeliranytu/adokulcsok_jarulekmertekek/afakulcs_adomen/Afa_kulcsok_es_a_tevekenyseg_kozerdeku_vagy_egyeb_sajatos_jellegere_tekintettel_adomentes_tevekenysegek_kore",
+    "https://nav.gov.hu/ado/adozasi_kerdes/2026_2._Adozasi_kerdes_-_A_haziasitott_szarvasmarha_elelmezesi_celra_alkalmas_husa_vagasi_mellektermeke_es_belsosege_ertekesitesenek_5_-os_adomertekerol",
+    "https://njt.jog.gov.hu/jogszabaly/2007-127-00-00"
+   ],
+   "note": "Áfa tv. annex 3: poultry meat (52), eggs (53), milk CN 0401 10/20 (54), fresh fish (56-57) 5%; NAV 2026/2: from 1 Jan 2026 \"Háziasított szarvasmarha... húsa\" incl. boneless cuts 5% (row 60). Annex 3/A: other dairy and products of cereal/flour/starch/milk under CN 1901, 1903, 1904, 1905 18% (pasta 1902 and flour 1101 are not listed: 27%). Annex 3 part II: restaurant food and non-alcoholic drinks made on site 5% (\"Étkezőhelyi vendéglátásban az étel- és a helyben készített, nem alkoholtartalmú italforgalom\")."
+  },
+  {
+   "id": "ro",
+   "applies_to": [
+    "ro-bucharest"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.21,
+   "rates": {
+    "grocery": 0.11,
+    "protein": 0.11,
+    "produce": 0.11,
+    "eggs": 0.11,
+    "soft_drink": 0.11,
+    "confectionery": 0.21,
+    "alcohol": 0.21,
+    "restaurant": 0.11,
+    "bar_alcohol": 0.21,
+    "clothes": 0.21,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://static.anaf.ro/static/10/Anaf/legislatie/Cod_fiscal_norme_2023.htm"
+   ],
+   "note": "Codul fiscal art. 291(2)(b): 11% for \"alimente, inclusiv băuturi\" except alcoholic drinks, NC 2202 drinks, and \"alimentelor cu zahăr adăugat, al căror conținut total de zahăr este de minimum 10 g/100 g\" (chocolate 21%). Juice (NC 2009) and still water (NC 2201) 11%. Restaurant 11% except alcohol and NC 2202. Assumed: cereal and peanut butter under 10 g sugar; white sugar not 'added sugar' (medium)."
+  },
+  {
+   "id": "lv",
+   "applies_to": [
+    "lv-riga"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.21,
+   "rates": {
+    "grocery": 0.21,
+    "protein": 0.21,
+    "produce": 0.12,
+    "eggs": 0.12,
+    "soft_drink": 0.21,
+    "confectionery": 0.21,
+    "alcohol": 0.21,
+    "restaurant": 0.21,
+    "bar_alcohol": 0.21,
+    "clothes": 0.21,
+    "rent": 0
+   },
+   "sku_rates": {
+    "milk_1l": 0.12,
+    "bread_white": 0.12,
+    "chicken_breast_1kg": 0.12,
+    "chicken_thighs_1kg": 0.12,
+    "bananas_1kg": 0.21,
+    "peas_450g": 0.21
+   },
+   "sources": [
+    "https://likumi.lv/ta/id/253451-pievienotas-vertibas-nodokla-likums"
+   ],
+   "note": "PVN likums 42(16): 12% for Annex 1 fresh fruit and vegetables (apples, potatoes, tomatoes, onions, cucumbers listed; bananas not; not frozen) and \"maize, piens, mājputnu gaļa un olas\" (Annex 2: not UHT milk, not frozen poultry); transitional point 48: 1 Jul 2026 - 30 Jun 2027. Milk assumed pasteurised, chicken fresh. Rates are those in force now, not a calendar-2026 average."
+  },
+  {
+   "id": "gr",
+   "applies_to": [
+    "gr-athens",
+    "gr-thessaloniki"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.24,
+   "rates": {
+    "grocery": 0.13,
+    "protein": 0.13,
+    "produce": 0.13,
+    "eggs": 0.13,
+    "soft_drink": 0.13,
+    "confectionery": 0.13,
+    "alcohol": 0.24,
+    "restaurant": 0.13,
+    "bar_alcohol": 0.24,
+    "clothes": 0.24,
+    "rent": 0
+   },
+   "sku_rates": {
+    "cappuccino": 0.24
+   },
+   "sources": [
+    "https://www.aade.gr/sites/default/files/2025-12/parartima-III-ekdosi13.pdf"
+   ],
+   "note": "VAT Code (L.5144/2024) Annex III, ed. 13: A.4-6 meat, fish, dairy, eggs; A.24 sugar and sugar confectionery; A.25 \"Κακάο και παρασκευάσματα αυτού\" (1806, chocolate 13%); A.27 juices; A.29 still water. B.9: cafés and restaurants 13% \"με εξαίρεση τη διάθεση αλκοολούχων και μη αλκοολούχων ποτών, χυμών και ροφημάτων\" (served drinks incl. cappuccino 24%). Read from the Internet Archive copy."
+  },
+  {
+   "id": "sk",
+   "applies_to": [
+    "sk-bratislava"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.23,
+   "rates": {
+    "grocery": 0.19,
+    "protein": 0.05,
+    "produce": 0.05,
+    "eggs": 0.19,
+    "soft_drink": 0.19,
+    "confectionery": 0.23,
+    "alcohol": 0.23,
+    "restaurant": 0.05,
+    "bar_alcohol": 0.23,
+    "clothes": 0.23,
+    "rent": 0
+   },
+   "sku_rates": {
+    "milk_1l": 0.05,
+    "bread_white": 0.05,
+    "butter_250g": 0.05,
+    "yogurt_150g": 0.05,
+    "peanut_butter_350g": 0.23,
+    "salmon_1kg": 0.19,
+    "shrimp_500g": 0.19,
+    "bananas_1kg": 0.19,
+    "oj_1l": 0.05,
+    "cappuccino": 0.19
+   },
+   "sources": [
+    "https://static.slov-lex.sk/static/SK/ZZ/2004/222/20260101.html",
+    "https://static.slov-lex.sk/pdf/prilohy/SK/ZZ/2004/222/20260101_5815198-2.pdf",
+    "https://static.slov-lex.sk/pdf/prilohy/SK/ZZ/2004/222/20260101_5747469-2.pdf"
+   ],
+   "note": "Act 222/2004 § 27: 23% basic; 19% Annex 7 point 1 and Annex 7a point 1; 5% Annex 7 points 2-3 and 7a point 2. Point 2 (5%): fresh beef, pork, poultry, freshwater fish only, milk, yoghurt, butter, fresh bread, potatoes, tomatoes, onions, cucumbers, apples, juices with at most 5 g added sugar/100 ml. Point 1 (19%) other food and plain water, but excludes 1704, 1806 (chocolate 23%) and CN 2008 (peanut butter 23%, medium: wording ambiguous). Cereal assumed without added sugar (19%). Restaurant food 5%, non-alcoholic drinks 19%."
+  },
+  {
+   "id": "lt",
+   "applies_to": [
+    "lt-vilnius"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.21,
+   "rates": {
+    "grocery": 0.21,
+    "protein": 0.21,
+    "produce": 0.21,
+    "eggs": 0.21,
+    "soft_drink": 0.21,
+    "confectionery": 0.21,
+    "alcohol": 0.21,
+    "restaurant": 0.21,
+    "bar_alcohol": 0.21,
+    "clothes": 0.21,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.vmi.lt/evmi/pvm-tarifai"
+   ],
+   "note": "VMI: standard 21%; no reduced rate for food or catering (the 9% catering rate ended 31.12.2023)."
+  },
+  {
+   "id": "bg",
+   "applies_to": [
+    "bg-sofia"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.2,
+   "rates": {
+    "grocery": 0.2,
+    "protein": 0.2,
+    "produce": 0.2,
+    "eggs": 0.2,
+    "soft_drink": 0.2,
+    "confectionery": 0.2,
+    "alcohol": 0.2,
+    "restaurant": 0.2,
+    "bar_alcohol": 0.2,
+    "clothes": 0.2,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://nra.web.egov.bg/upload/4434/6e2f6ab3a53550ccc274c43d71db6d1ffde81517/%D0%97%D0%94%D0%94%D0%A1_2026.docx"
+   ],
+   "note": "ZDDS art. 66(1): \"Стандартната ставка на данъка е 20 на сто\"; art. 66a reduced list has no basket food or restaurant service."
+  },
+  {
+   "id": "hr",
+   "applies_to": [
+    "hr-zagreb"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.25,
+   "rates": {
+    "grocery": 0.25,
+    "protein": 0.05,
+    "produce": 0.05,
+    "eggs": 0.05,
+    "soft_drink": 0.25,
+    "confectionery": 0.25,
+    "alcohol": 0.25,
+    "restaurant": 0.13,
+    "bar_alcohol": 0.25,
+    "clothes": 0.25,
+    "rent": 0
+   },
+   "sku_rates": {
+    "milk_1l": 0.05,
+    "bread_white": 0.05,
+    "olive_oil_1l": 0.05,
+    "butter_250g": 0.05,
+    "cappuccino": 0.25
+   },
+   "sources": [
+    "https://www.zakon.hr/z/1455/Zakon-o-porezu-na-dodanu-vrijednost"
+   ],
+   "note": "Zakon o PDV čl. 38(2): 5% \"sve vrste kruha\", liquid milk (not yoghurt), \"jestiva ulja i masti... maslac i margarin\", fresh/chilled meat, fish, crustaceans, vegetables, fruit, eggs; frozen peas not covered (25%). Shrimp assumed fresh (frozen would be 25%). 38(3)(l): 13% \"pripremanje i usluživanje jela i slastica\" - drinks stay 25%. zakon.hr is an unofficial consolidation."
+  },
+  {
+   "id": "rs",
+   "applies_to": [
+    "rs-belgrade"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.2,
+   "rates": {
+    "grocery": 0.1,
+    "protein": 0.1,
+    "produce": 0.1,
+    "eggs": 0.1,
+    "soft_drink": 0.2,
+    "confectionery": 0.2,
+    "alcohol": 0.2,
+    "restaurant": 0.2,
+    "bar_alcohol": 0.2,
+    "clothes": 0.2,
+    "rent": 0
+   },
+   "sku_rates": {
+    "tuna_160g": 0.2,
+    "pasta_500g": 0.2,
+    "cereal_500g": 0.2,
+    "peanut_butter_350g": 0.2,
+    "coffee_250g": 0.2,
+    "shrimp_500g": 0.2
+   },
+   "sources": [
+    "https://pravno-informacioni-sistem.rs/eli/rep/sgrs/skupstina/zakon/2004/84/4/reg",
+    "https://www.purs.gov.rs/upload/media/2025/12/15/760518/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD_%D0%BE_%D0%BF%D0%BE%D1%80%D0%B5%D0%B7%D1%83_%D0%BD%D0%B0_%D0%B4%D0%BE%D0%B4%D0%B0%D1%82%D1%83_%D0%B2%D1%80%D0%B5%D0%B4%D0%BD%D0%BE%D1%81%D1%82_-_%D1%83_%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8_%D0%BE%D0%B4_01042026_%D0%BE%D1%81%D0%B8%D0%BC_%D1%87%D0%BB._14_%D1%83_%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8_%D0%BE%D0%B4_01012026%2C_%D1%87%D0%BB._50_%D1%83_%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8_%D0%BE%D0%B4_01012027.pdf"
+   ],
+   "note": "Zakon o PDV čl. 23 st. 2: 10% for \"хлеба и других пекарских производа, млека и млечних производа, брашна, шећера, јестивог уља од ... маслине\", \"свежег, расхлађеног и смрзнутог воћа, поврћа, меса... рибе и јаја\", cereals (rulebook includes пиринач/rice). Shrimp is not 'fish' (medium); canned fish, pasta, flakes, peanut butter, coffee, bottled water, juice 20%."
+  },
+  {
+   "id": "md",
+   "applies_to": [
+    "md-chisinau"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.2,
+   "rates": {
+    "grocery": 0.2,
+    "protein": 0.2,
+    "produce": 0.08,
+    "eggs": 0.2,
+    "soft_drink": 0.2,
+    "confectionery": 0.2,
+    "alcohol": 0.2,
+    "restaurant": 0.08,
+    "bar_alcohol": 0.2,
+    "clothes": 0.2,
+    "rent": 0
+   },
+   "sku_rates": {
+    "milk_1l": 0.08,
+    "bread_white": 0.08,
+    "butter_250g": 0.08,
+    "yogurt_150g": 0.08,
+    "cottage_250g": 0.08,
+    "sugar_1kg": 0.08,
+    "bananas_1kg": 0.2
+   },
+   "sources": [
+    "https://e-lex.md/eli/md/cod/1997/1163/ro/tit_III__chp_3__art_96"
+   ],
+   "note": "Codul fiscal art. 96 lit. b): 8% \"la pâinea și produsele de panificație... la laptele și produsele lactate (0401, 0402, 0403, 0405, 040610300 și 040610500)\" (hard cheese 0406 90 not listed: 20%; cottage = fresh cheese); listed fresh produce 0701-0709, 0808 (bananas 0803 absent); \"zahărul din sfeclă de zahăr\" 8% (beet sugar assumed); HoReCa food and non-alcoholic drinks 8%. e-lex.md is an unofficial consolidation of legis.md."
+  },
+  {
+   "id": "mc",
+   "applies_to": [
+    "mc-monaco"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.2,
+   "rates": {
+    "grocery": 0.055,
+    "protein": 0.055,
+    "produce": 0.055,
+    "eggs": 0.055,
+    "soft_drink": 0.055,
+    "confectionery": 0.2,
+    "alcohol": 0.2,
+    "restaurant": 0.1,
+    "bar_alcohol": 0.2,
+    "clothes": 0.2,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://legimonaco.mc/code/code-taxes-chiffre-affaires/"
+   ],
+   "note": "Code des taxes sur le chiffre d'affaires art. 52-0 A 1: food 5.5%, excluding confectionery, most chocolate, margarine, caviar, alcohol; restaurant 10% (alcohol 20%). Same treatment as the audited FR rule (juice and water 5.5%; milk chocolate 20%, dark chocolate would be 5.5%). prices_tax_inclusive true is an assumption: no Monegasque price-display rule found (vat.json gap)."
+  },
+  {
+   "id": "gi",
+   "applies_to": [
+    "gi-gibraltar"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": null,
+   "rates": {
+    "grocery": 0.0,
+    "protein": 0.0,
+    "produce": 0.0,
+    "eggs": 0.0,
+    "soft_drink": 0.0,
+    "confectionery": null,
+    "alcohol": null,
+    "restaurant": 0.0,
+    "bar_alcohol": null,
+    "clothes": null,
+    "rent": null
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://www.gibraltarlaws.gov.gi/uploads/legislations/treaty-on-gibraltar/2026-11/2026-11(15-07-26).pdf"
+   ],
+   "note": "No VAT. Treaty on Gibraltar and the EU Act 2026: transaction tax is charged on goods imported or produced (s.98), paid by the importer/producer on customs value, not on the retail price, so no tax share of a till price can be computed. All rates null on purpose; D stays a gap. vat.json stores 0% transaction tax for food. Food, non-alcoholic drinks and restaurant meals 0% (Treaty on Gibraltar and the European Union Act 2026, Sch. 2 para 3(3)); the other categories' share of a shop price is unknown (transaction tax charged at import), so the basket tax stays incomplete."
+  },
+  {
+   "id": "jp",
+   "applies_to": [
+    "jp-tokyo",
+    "jp-kobe",
+    "jp-osaka",
+    "jp-kyoto"
+   ],
+   "prices_tax_inclusive": true,
+   "standard": 0.1,
+   "rates": {
+    "grocery": 0.08,
+    "protein": 0.08,
+    "produce": 0.08,
+    "eggs": 0.08,
+    "soft_drink": 0.08,
+    "confectionery": 0.08,
+    "alcohol": 0.1,
+    "restaurant": 0.1,
+    "bar_alcohol": 0.1,
+    "clothes": 0.1,
+    "rent": 0
+   },
+   "sku_rates": {},
+   "sources": [
+    "https://laws.e-gov.go.jp/api/2/law_data/363AC0000000108?response_format=json"
+   ],
+   "note": "Consumption Tax Act Annex 1 item 1: reduced 8% for 飲食料品 (foods, 酒類を除く = excluding liquor); excluded: 食事の提供 (eat-in service at tables/counters); take-away stays 8%. Restaurant SKUs assumed eaten in (10%)."
+  }
+ ]
+}

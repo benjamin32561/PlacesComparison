@@ -1,0 +1,15 @@
+{
+ "note": "Cases the Luxembourg income-law module must reproduce, in EUR, each with where the expected amounts come from. The stored tax cell A_usd includes the employee's health contribution (3.05%, EUR 5,009.14 at the stored pay); here A is the stored A less that amount and health is its own layer.",
+ "cases": [
+  {"place": "lu-luxembourg", "gross": 165669.66, "A": 64153.05, "B": 0, "health": 5009.14,
+   "source": "The stored, sourced $180,000 figures read 2026-12-09 (LIR art. 118/124/126/154quater, CCSS notices of 16-01-2026 and 14-08-2026): stored A EUR 69,162.19 includes health, so A = 69,162.19 - 5,009.14 = 64,153.05 (tariff tax 44,850 + employment fund 3,139 + pension 13,959.89 + dependency 2,204.16; the CIS and CI-CO2 credits are 0 from EUR 80,000); health = 3.05% x 164,234.04 (five months at the ceiling 13,518.68, seven at the pay) = 5,009.14."},
+  {"place": "lu-niederanven", "gross": 165669.66, "A": 64153.05, "B": 0, "health": 5009.14,
+   "source": "As Luxembourg City: stored A EUR 69,162.19 less health EUR 5,009.14 (communes levy no wage tax; home and job in the same commune)."},
+  {"place": "lu-sandweiler", "gross": 165669.66, "A": 64153.05, "B": 0, "health": 5009.14,
+   "source": "As Luxembourg City: stored A EUR 69,162.19 less health EUR 5,009.14."},
+  {"place": "lu-luxembourg", "gross": 30000.0, "A": 3403.79, "B": 0, "health": 915.0,
+   "source": "Hand computation from the statute values on 2026-12-19 (the ACD net-pay calculators are script-only and were not reachable): pay 2,500 a month; pension 8.5% = 2,550.00; health 3.05% = 915.00; dependency 1.4% x (30,000 - (5 x 675.93 + 7 x 692.83 = 8,229.46)) = 304.79; taxable 30,000 - 540 - 480 - 2,550 - 915 = 25,515, rounded down to 25,500 (art. 126(2)); tariff tax 176.40 + 198.45 + 220.50 + 242.55 + 264.60 (to 24,255) + 14% x 1,245 = 1,276.80, rounded down to 1,276; employment fund 7% = 89.32, down to 89; CIS 600 + CI-CO2 216 = 816 (art. 154quater). A = 1,276 + 89 - 816 + 2,550.00 + 304.79 = 3,403.79."},
+  {"place": "lu-luxembourg", "gross": 12000.0, "A": 256.79, "B": 0, "health": 366.0,
+   "source": "Hand computation from the statute values on 2026-12-19: pay 1,000 a month; pension 8.5% = 1,020.00; health 3.05% = 366.00; dependency 1.4% x (12,000 - 8,229.46) = 52.79; taxable 12,000 - 540 - 480 - 1,020 - 366 = 9,594, below the 13,230 tariff threshold, tax 0; CIS 600 (pay above 11,265, art. 154quater) + CI-CO2 216 = 816 refundable. A = 1,020.00 + 52.79 - 816 = 256.79."}
+ ]
+}

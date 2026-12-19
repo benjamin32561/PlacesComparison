@@ -1,0 +1,313 @@
+{
+ "note": "Cases the Swiss income-law module must reproduce, in CHF: the 13 stored $180,000 figures (A, B per commune) plus cases at other salaries from the official ESTV Steuerrechner (each with where the expected amounts come from). Known one-franc differences from the calculator that are not golden cases: Basel-Stadt at CHF 100,000 and CHF 1,000,000 (the calculator rounds the canton half and the Basel-city half of the simple tax separately; the law has one cantonal tax, § 2 Abs. 3 and § 36a StG BS) and Vaud at CHF 1,000,000 (rounding of the 30% cap split between canton and commune).",
+ "cases": [
+  {
+   "place": "ch-basel",
+   "gross": 153393.48,
+   "A": 38352.0,
+   "B": 2249.1,
+   "source": "The stored, sourced $180,000 figures: ESTV Steuerrechner (swisstaxcalculator.estv.admin.ch) tax year 2026, commune Basel BS, single, age 27, no church, gross CHF 153,393.48 ($180,000 x 0.852186); A = federal + cantonal + communal tax + personal tax + AHV/IV/EO 5.3% + ALV 1.1% up to CHF 148,200, NBU and church tax not in A; B = BVG 3.5% x CHF 64,260 (BVG Art. 16, BSV 2026 figures). Read 2026-12-09."
+  },
+  {
+   "place": "ch-bern",
+   "gross": 153393.48,
+   "A": 41645.0,
+   "B": 2249.1,
+   "source": "The stored, sourced $180,000 figures: ESTV Steuerrechner (swisstaxcalculator.estv.admin.ch) tax year 2026, commune Bern BE, single, age 27, no church, gross CHF 153,393.48 ($180,000 x 0.852186); A = federal + cantonal + communal tax + personal tax + AHV/IV/EO 5.3% + ALV 1.1% up to CHF 148,200, NBU and church tax not in A; B = BVG 3.5% x CHF 64,260 (BVG Art. 16, BSV 2026 figures). Read 2026-12-09."
+  },
+  {
+   "place": "ch-cologny",
+   "gross": 153393.48,
+   "A": 38197.0,
+   "B": 2249.1,
+   "source": "The stored, sourced $180,000 figures: ESTV Steuerrechner (swisstaxcalculator.estv.admin.ch) tax year 2026, commune Cologny GE, single, age 27, no church, gross CHF 153,393.48 ($180,000 x 0.852186); A = federal + cantonal + communal tax + personal tax + AHV/IV/EO 5.3% + ALV 1.1% up to CHF 148,200, NBU and church tax not in A; B = BVG 3.5% x CHF 64,260 (BVG Art. 16, BSV 2026 figures). Read 2026-12-09."
+  },
+  {
+   "place": "ch-geneva",
+   "gross": 153393.48,
+   "A": 41228.0,
+   "B": 2249.1,
+   "source": "The stored, sourced $180,000 figures: ESTV Steuerrechner (swisstaxcalculator.estv.admin.ch) tax year 2026, commune Geneve GE, single, age 27, no church, gross CHF 153,393.48 ($180,000 x 0.852186); A = federal + cantonal + communal tax + personal tax + AHV/IV/EO 5.3% + ALV 1.1% up to CHF 148,200, NBU and church tax not in A; B = BVG 3.5% x CHF 64,260 (BVG Art. 16, BSV 2026 figures). Read 2026-12-09."
+  },
+  {
+   "place": "ch-genthod",
+   "gross": 153393.48,
+   "A": 38197.0,
+   "B": 2249.1,
+   "source": "The stored, sourced $180,000 figures: ESTV Steuerrechner (swisstaxcalculator.estv.admin.ch) tax year 2026, commune Genthod GE, single, age 27, no church, gross CHF 153,393.48 ($180,000 x 0.852186); A = federal + cantonal + communal tax + personal tax + AHV/IV/EO 5.3% + ALV 1.1% up to CHF 148,200, NBU and church tax not in A; B = BVG 3.5% x CHF 64,260 (BVG Art. 16, BSV 2026 figures). Read 2026-12-09."
+  },
+  {
+   "place": "ch-kusnacht",
+   "gross": 153393.48,
+   "A": 30650.0,
+   "B": 2249.1,
+   "source": "The stored, sourced $180,000 figures: ESTV Steuerrechner (swisstaxcalculator.estv.admin.ch) tax year 2026, commune Kusnacht ZH, single, age 27, no church, gross CHF 153,393.48 ($180,000 x 0.852186); A = federal + cantonal + communal tax + personal tax + AHV/IV/EO 5.3% + ALV 1.1% up to CHF 148,200, NBU and church tax not in A; B = BVG 3.5% x CHF 64,260 (BVG Art. 16, BSV 2026 figures). Read 2026-12-09."
+  },
+  {
+   "place": "ch-lausanne",
+   "gross": 153393.48,
+   "A": 43088.0,
+   "B": 2249.1,
+   "source": "The stored, sourced $180,000 figures: ESTV Steuerrechner (swisstaxcalculator.estv.admin.ch) tax year 2026, commune Lausanne VD, single, age 27, no church, gross CHF 153,393.48 ($180,000 x 0.852186); A = federal + cantonal + communal tax + personal tax + AHV/IV/EO 5.3% + ALV 1.1% up to CHF 148,200, NBU and church tax not in A; B = BVG 3.5% x CHF 64,260 (BVG Art. 16, BSV 2026 figures). Read 2026-12-09."
+  },
+  {
+   "place": "ch-lutry",
+   "gross": 153393.48,
+   "A": 40054.0,
+   "B": 2249.1,
+   "source": "The stored, sourced $180,000 figures: ESTV Steuerrechner (swisstaxcalculator.estv.admin.ch) tax year 2026, commune Lutry VD, single, age 27, no church, gross CHF 153,393.48 ($180,000 x 0.852186); A = federal + cantonal + communal tax + personal tax + AHV/IV/EO 5.3% + ALV 1.1% up to CHF 148,200, NBU and church tax not in A; B = BVG 3.5% x CHF 64,260 (BVG Art. 16, BSV 2026 figures). Read 2026-12-09."
+  },
+  {
+   "place": "ch-saint-sulpice",
+   "gross": 153393.48,
+   "A": 40178.0,
+   "B": 2249.1,
+   "source": "The stored, sourced $180,000 figures: ESTV Steuerrechner (swisstaxcalculator.estv.admin.ch) tax year 2026, commune St-Sulpice VD, single, age 27, no church, gross CHF 153,393.48 ($180,000 x 0.852186); A = federal + cantonal + communal tax + personal tax + AHV/IV/EO 5.3% + ALV 1.1% up to CHF 148,200, NBU and church tax not in A; B = BVG 3.5% x CHF 64,260 (BVG Art. 16, BSV 2026 figures). Read 2026-12-09."
+  },
+  {
+   "place": "ch-vandoeuvres",
+   "gross": 153393.48,
+   "A": 38493.0,
+   "B": 2249.1,
+   "source": "The stored, sourced $180,000 figures: ESTV Steuerrechner (swisstaxcalculator.estv.admin.ch) tax year 2026, commune Vandoeuvres GE, single, age 27, no church, gross CHF 153,393.48 ($180,000 x 0.852186); A = federal + cantonal + communal tax + personal tax + AHV/IV/EO 5.3% + ALV 1.1% up to CHF 148,200, NBU and church tax not in A; B = BVG 3.5% x CHF 64,260 (BVG Art. 16, BSV 2026 figures). Read 2026-12-09."
+  },
+  {
+   "place": "ch-zollikon",
+   "gross": 153393.48,
+   "A": 30927.0,
+   "B": 2249.1,
+   "source": "The stored, sourced $180,000 figures: ESTV Steuerrechner (swisstaxcalculator.estv.admin.ch) tax year 2026, commune Zollikon ZH, single, age 27, no church, gross CHF 153,393.48 ($180,000 x 0.852186); A = federal + cantonal + communal tax + personal tax + AHV/IV/EO 5.3% + ALV 1.1% up to CHF 148,200, NBU and church tax not in A; B = BVG 3.5% x CHF 64,260 (BVG Art. 16, BSV 2026 figures). Read 2026-12-09."
+  },
+  {
+   "place": "ch-zumikon",
+   "gross": 153393.48,
+   "A": 30465.0,
+   "B": 2249.1,
+   "source": "The stored, sourced $180,000 figures: ESTV Steuerrechner (swisstaxcalculator.estv.admin.ch) tax year 2026, commune Zumikon ZH, single, age 27, no church, gross CHF 153,393.48 ($180,000 x 0.852186); A = federal + cantonal + communal tax + personal tax + AHV/IV/EO 5.3% + ALV 1.1% up to CHF 148,200, NBU and church tax not in A; B = BVG 3.5% x CHF 64,260 (BVG Art. 16, BSV 2026 figures). Read 2026-12-09."
+  },
+  {
+   "place": "ch-zurich",
+   "gross": 153393.48,
+   "A": 34894.0,
+   "B": 2249.1,
+   "source": "The stored, sourced $180,000 figures: ESTV Steuerrechner (swisstaxcalculator.estv.admin.ch) tax year 2026, commune Zurich ZH, single, age 27, no church, gross CHF 153,393.48 ($180,000 x 0.852186); A = federal + cantonal + communal tax + personal tax + AHV/IV/EO 5.3% + ALV 1.1% up to CHF 148,200, NBU and church tax not in A; B = BVG 3.5% x CHF 64,260 (BVG Art. 16, BSV 2026 figures). Read 2026-12-09."
+  },
+  {
+   "place": "ch-bern",
+   "gross": 100000,
+   "A": 23035.0,
+   "B": 2249.1,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Bern BE, single, age 27, no church, gross CHF 100,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Pay above the BVG maximum coordinated salary. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-cologny",
+   "gross": 100000,
+   "A": 20564.0,
+   "B": 2249.1,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Cologny GE, single, age 27, no church, gross CHF 100,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Pay above the BVG maximum coordinated salary. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-geneva",
+   "gross": 100000,
+   "A": 22191.0,
+   "B": 2249.1,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Geneve GE, single, age 27, no church, gross CHF 100,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Pay above the BVG maximum coordinated salary. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-genthod",
+   "gross": 100000,
+   "A": 20564.0,
+   "B": 2249.1,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Genthod GE, single, age 27, no church, gross CHF 100,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Pay above the BVG maximum coordinated salary. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-kusnacht",
+   "gross": 100000,
+   "A": 16289.0,
+   "B": 2249.1,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Kusnacht ZH, single, age 27, no church, gross CHF 100,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Pay above the BVG maximum coordinated salary. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-lausanne",
+   "gross": 100000,
+   "A": 23409.0,
+   "B": 2249.1,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Lausanne VD, single, age 27, no church, gross CHF 100,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Pay above the BVG maximum coordinated salary. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-lutry",
+   "gross": 100000,
+   "A": 21755.0,
+   "B": 2249.1,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Lutry VD, single, age 27, no church, gross CHF 100,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Pay above the BVG maximum coordinated salary. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-saint-sulpice",
+   "gross": 100000,
+   "A": 21823.0,
+   "B": 2249.1,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune St-Sulpice VD, single, age 27, no church, gross CHF 100,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Pay above the BVG maximum coordinated salary. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-vandoeuvres",
+   "gross": 100000,
+   "A": 20723.0,
+   "B": 2249.1,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Vandoeuvres GE, single, age 27, no church, gross CHF 100,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Pay above the BVG maximum coordinated salary. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-zollikon",
+   "gross": 100000,
+   "A": 16433.0,
+   "B": 2249.1,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Zollikon ZH, single, age 27, no church, gross CHF 100,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Pay above the BVG maximum coordinated salary. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-zumikon",
+   "gross": 100000,
+   "A": 16192.0,
+   "B": 2249.1,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Zumikon ZH, single, age 27, no church, gross CHF 100,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Pay above the BVG maximum coordinated salary. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-zurich",
+   "gross": 100000,
+   "A": 18506.0,
+   "B": 2249.1,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Zurich ZH, single, age 27, no church, gross CHF 100,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Pay above the BVG maximum coordinated salary. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-basel",
+   "gross": 30000,
+   "A": 1988.0,
+   "B": 132.3,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Basel BS, single, age 27, no church, gross CHF 30,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Low pay: the calculator's deductions for modest income (Bern Art. 40 Abs. 6 StG, Vaud Art. 42 LI and the tenant's rent deduction) apply; BVG minimum coordinated salary CHF 3,780. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-bern",
+   "gross": 30000,
+   "A": 3994.0,
+   "B": 132.3,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Bern BE, single, age 27, no church, gross CHF 30,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Low pay: the calculator's deductions for modest income (Bern Art. 40 Abs. 6 StG, Vaud Art. 42 LI and the tenant's rent deduction) apply; BVG minimum coordinated salary CHF 3,780. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-geneva",
+   "gross": 30000,
+   "A": 2494.0,
+   "B": 132.3,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Geneve GE, single, age 27, no church, gross CHF 30,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Low pay: the calculator's deductions for modest income (Bern Art. 40 Abs. 6 StG, Vaud Art. 42 LI and the tenant's rent deduction) apply; BVG minimum coordinated salary CHF 3,780. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-lausanne",
+   "gross": 30000,
+   "A": 2119.0,
+   "B": 132.3,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Lausanne VD, single, age 27, no church, gross CHF 30,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Low pay: the calculator's deductions for modest income (Bern Art. 40 Abs. 6 StG, Vaud Art. 42 LI and the tenant's rent deduction) apply; BVG minimum coordinated salary CHF 3,780. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-zurich",
+   "gross": 30000,
+   "A": 3057.0,
+   "B": 132.3,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Zurich ZH, single, age 27, no church, gross CHF 30,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Low pay: the calculator's deductions for modest income (Bern Art. 40 Abs. 6 StG, Vaud Art. 42 LI and the tenant's rent deduction) apply; BVG minimum coordinated salary CHF 3,780. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-basel",
+   "gross": 60000,
+   "A": 9893.0,
+   "B": 1173.9,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Basel BS, single, age 27, no church, gross CHF 60,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Mid pay, BVG coordinated salary below the maximum. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-bern",
+   "gross": 60000,
+   "A": 11606.0,
+   "B": 1173.9,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Bern BE, single, age 27, no church, gross CHF 60,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Mid pay, BVG coordinated salary below the maximum. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-geneva",
+   "gross": 60000,
+   "A": 9866.0,
+   "B": 1173.9,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Geneve GE, single, age 27, no church, gross CHF 60,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Mid pay, BVG coordinated salary below the maximum. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-lausanne",
+   "gross": 60000,
+   "A": 10997.0,
+   "B": 1173.9,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Lausanne VD, single, age 27, no church, gross CHF 60,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Mid pay, BVG coordinated salary below the maximum. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-zurich",
+   "gross": 60000,
+   "A": 8587.0,
+   "B": 1173.9,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Zurich ZH, single, age 27, no church, gross CHF 60,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Mid pay, BVG coordinated salary below the maximum. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-basel",
+   "gross": 250000,
+   "A": 72290.0,
+   "B": 2249.1,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Basel BS, single, age 27, no church, gross CHF 250,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. High pay: federal tariff top bands, ALV ceiling reached. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-bern",
+   "gross": 250000,
+   "A": 80815.0,
+   "B": 2249.1,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Bern BE, single, age 27, no church, gross CHF 250,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. High pay: federal tariff top bands, ALV ceiling reached. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-geneva",
+   "gross": 250000,
+   "A": 80555.0,
+   "B": 2249.1,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Geneve GE, single, age 27, no church, gross CHF 250,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. High pay: federal tariff top bands, ALV ceiling reached. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-lausanne",
+   "gross": 250000,
+   "A": 85225.0,
+   "B": 2249.1,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Lausanne VD, single, age 27, no church, gross CHF 250,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. High pay: federal tariff top bands, ALV ceiling reached. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-zurich",
+   "gross": 250000,
+   "A": 71284.0,
+   "B": 2249.1,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Zurich ZH, single, age 27, no church, gross CHF 250,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. High pay: federal tariff top bands, ALV ceiling reached. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-bern",
+   "gross": 1000000,
+   "A": 407931.0,
+   "B": 2249.1,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Bern BE, single, age 27, no church, gross CHF 1,000,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Very high pay: ALV ceiling, federal tariff above CHF 794,000 is flat 11.5%. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-geneva",
+   "gross": 1000000,
+   "A": 418706.0,
+   "B": 2249.1,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Geneve GE, single, age 27, no church, gross CHF 1,000,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Very high pay: ALV ceiling, federal tariff above CHF 794,000 is flat 11.5%. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-zurich",
+   "gross": 1000000,
+   "A": 388721.0,
+   "B": 2249.1,
+   "source": "ESTV Steuerrechner (official federal calculator, swisstaxcalculator.estv.admin.ch, API_calculateDetailedTaxes) tax year 2026, commune Zurich ZH, single, age 27, no church, gross CHF 1,000,000; A = federal + cantonal + communal tax + personal tax + AHV/IV/EO + ALV from the same result, read 2026-12-19. Very high pay: ALV ceiling, federal tariff above CHF 794,000 is flat 11.5%. B = BVG employee half of the legal minimum (BVG Art. 16 and 8, BSV 2026 figures)."
+  },
+  {
+   "place": "ch-zurich",
+   "gross": 2000,
+   "A": 24.0,
+   "B": 0.0,
+   "source": "AHV Merkblatt 2.01 (ahv-iv.ch): pay of CHF 2,500 a year or less from one employer carries AHV/IV/EO (and ALV) only on request of the insured person, taken here as not requested; taxable income is nil (federal, Zurich), leaving Zurich's cantonal personal tax of CHF 24 (Weisung ZStB 173.1 Rz 57; ESTV Steuerrechner shows the same CHF 24 and, unlike the law, also charges AHV/ALV). BVG entry threshold CHF 22,680 not reached, so B = 0."
+  }
+ ]
+}

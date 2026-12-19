@@ -1,0 +1,24 @@
+{
+ "country": "Romania",
+ "currency": "RON",
+ "year": "2026",
+ "note": "Calendar tax year 2026. Employee aged 27, single, no dependants, whole year, pay spread evenly over twelve months. The personal deduction (Codul fiscal art. 77) is encoded for a taxpayer with no dependants and over 26 (no supplementary deduction): 20% of the gross minimum wage when monthly gross is at most the minimum wage, 0.5 percentage point less for every started RON 50 above it, nothing above the minimum wage plus RON 2,000; it is capped by the monthly taxable income. The minimum wage in force is RON 4,050 for January to June 2026 and RON 4,325 from July (HG 146/2026), so the year is two six-month periods. CAS (pension contribution) is 25% of the whole wage with no cap, of which 4.75% is routed by law into the employee's own Pillar II private pension account (mandatory for insured people up to age 35): that 4.75% is B and the other 20.25% goes to A. CASS (health) is 10% of the whole wage with no cap and is its own layer. Income tax is 10% of gross less CAS and CASS, in A. There is no municipal income tax. The employer's 2.25% work-insurance contribution is excluded. Amounts are applied to the year as a whole and not rounded to whole lei.",
+ "years": {
+  "2026": {
+   "income_tax": {"rate": 0.10},
+   "minimum_wage": [{"monthly": 4050, "months": 6}, {"monthly": 4325, "months": 6}],
+   "personal_deduction": {"threshold_above_minimum": 2000, "base_rate": 0.20, "step": 50, "step_rate": 0.005},
+   "cas": {"rate": 0.25, "pillar_two_rate": 0.0475},
+   "cass": {"rate": 0.10},
+   "sources": {
+    "income_tax": "https://static.anaf.ro/static/10/Anaf/legislatie/Cod_fiscal_norme_2023.htm",
+    "personal_deduction": "https://static.anaf.ro/static/10/Anaf/legislatie/Cod_fiscal_norme_2023.htm",
+    "minimum_wage": "https://mmuncii.gov.ro/wp-content/uploads/2025/12/HG_Salariul_minim_2026.pdf",
+    "cas": "https://www.cnpp.ro/precizari-legea-bass-2026/",
+    "pillar_two": "https://www.cnpp.ro/precizari-legea-bass-2026/",
+    "cass": "https://static.anaf.ro/static/10/Anaf/legislatie/Cod_fiscal_norme_2023.htm"
+   }
+  }
+ },
+ "places": {}
+}

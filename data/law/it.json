@@ -1,0 +1,88 @@
+{
+ "country": "Italy",
+ "currency": "EUR",
+ "year": "2026",
+ "note": "Tax year 2026 (1 January to 31 December). The person: single, age 27, private-sector employee on an open-ended contract for the whole year, first insured with INPS after 1995, no family members, no deductible expenses. A is the INPS employee pension contribution (IVS, with the extra 1% above the first pensionable band), IRPEF after the employee tax credits, the regional surcharge of the person's region and the municipal surcharge of the person's comune, all on the income after INPS. Surcharge rates are the MEF register's 2026 records (rates not re-adopted stay in force year to year, L. 296/2006 art. 1 c. 169). B is 0: no statute sets an employee pension contribution beyond INPS (complementary pension is voluntary; the employee minimum on auto-enrolment is set by the collective agreement, not by law). There is no income-based health payment: the SSN is funded from general taxation (the health share of the IVS rate is not named). The regional exemptions and credits that depend on family members or on special status do not apply to this person.",
+ "years": {
+  "2026": {
+   "irpef_bands": [[28000, 0.23], [50000, 0.33], [null, 0.43]],
+   "inps": {
+    "ivs_rate": 0.0919,
+    "additional_rate": 0.01,
+    "additional_from": 56224,
+    "ceiling": 122295
+   },
+   "employee_credit": {
+    "full": 1955,
+    "full_up_to": 15000,
+    "middle_base": 1910,
+    "middle_extra": 1190,
+    "middle_up_to": 28000,
+    "middle_span": 13000,
+    "top_base": 1910,
+    "top_up_to": 50000,
+    "top_span": 22000
+   },
+   "further_credit": {"amount": 1000, "from": 20000, "flat_up_to": 32000, "zero_at": 40000},
+   "cuneo_sum": {"bands": [[8500, 0.071], [15000, 0.053], [20000, 0.048]]},
+   "integrative_treatment": {"amount": 1200, "income_up_to": 15000, "margin": 75},
+   "regional": {
+    "lombardia": {"bands": [[15000, 0.0123], [28000, 0.0158], [50000, 0.0172], [null, 0.0173]], "name": "Lombardia"},
+    "lazio": {"bands": [[15000, 0.0173], [null, 0.0333]], "name": "Lazio"},
+    "toscana": {"bands": [[15000, 0.0142], [28000, 0.0143], [50000, 0.0332], [null, 0.0333]], "name": "Toscana"},
+    "piemonte": {"bands": [[15000, 0.0162], [28000, 0.0268], [50000, 0.0331], [null, 0.0333]], "name": "Piemonte"},
+    "veneto": {"bands": [[null, 0.0123]], "name": "Veneto"}
+   },
+   "sources": {
+    "income_tax": "https://www.agenziaentrate.gov.it/portale/imposta-sul-reddito-delle-persone-fisiche-irpef-/aliquote-e-calcolo-dell-irpef",
+    "inps": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.01.circolare-numero-6-del-30-01-2026_15151.html",
+    "inps_ceiling": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.lavoratori-dipendenti-limite-minimo-di-retribuzione-giornaliera-2026.html",
+    "employee_credit": "https://agenziaentrate.gov.it/portale/documents/20143/8410823/Circolare%20lavoro%20dipendente%20LB2025%20DD%20IRPEF%20n.%204%20del%2016%20maggio%202025.pdf/36979eaa-9fc5-a4ec-a7aa-136497c53f91",
+    "low_pay": "https://imposta.net/taglio-cuneo-fiscale",
+    "regional": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/sceltaregione.htm"
+   }
+  }
+ },
+ "places": {
+  "it-arcore": {
+   "region": "lombardia",
+   "municipal": {"name": "Arcore", "bands": [[null, 0.008]], "exemption": 14999.99,
+    "source": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_addcomirpef/risultato.htm?anno=9999&pr=MB&cc=A376&r=1"}
+  },
+  "it-basiglio": {
+   "region": "lombardia",
+   "municipal": {"name": "Basiglio", "bands": [[null, 0.008]], "exemption": 20000,
+    "source": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_addcomirpef/risultato.htm?anno=9999&pr=MI&cc=A699&r=1"}
+  },
+  "it-florence": {
+   "region": "toscana",
+   "municipal": {"name": "Firenze", "bands": [[null, 0.002]], "exemption": 25000,
+    "source": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_addcomirpef/risultato.htm?anno=9999&pr=FI&cc=D612&r=1"}
+  },
+  "it-livorno": {
+   "region": "toscana",
+   "municipal": {"name": "Livorno", "bands": [[null, 0.008]], "exemption": 0,
+    "source": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_addcomirpef/risultato.htm?anno=9999&pr=LI&cc=E625&r=1"}
+  },
+  "it-milan": {
+   "region": "lombardia",
+   "municipal": {"name": "Milano", "bands": [[null, 0.008]], "exemption": 23000,
+    "source": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_addcomirpef/risultato.htm?anno=9999&pr=MI&cc=F205&r=1"}
+  },
+  "it-rome": {
+   "region": "lazio",
+   "municipal": {"name": "Roma", "bands": [[null, 0.009]], "exemption": 14000,
+    "source": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_addcomirpef/risultato.htm?anno=9999&pr=RM&cc=H501&r=1"}
+  },
+  "it-turin": {
+   "region": "piemonte",
+   "municipal": {"name": "Torino", "bands": [[15000, 0.008], [28000, 0.008], [50000, 0.011], [null, 0.012]], "exemption": 11790,
+    "source": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_addcomirpef/risultato.htm?anno=9999&pr=TO&cc=L219&r=1"}
+  },
+  "it-venice": {
+   "region": "veneto",
+   "municipal": {"name": "Venezia", "bands": [[null, 0.008]], "exemption": 10000,
+    "source": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_addcomirpef/risultato.htm?anno=9999&pr=VE&cc=L736&r=1"}
+  }
+ }
+}

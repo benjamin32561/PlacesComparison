@@ -1,0 +1,26 @@
+{
+ "country": "Netherlands",
+ "currency": "EUR",
+ "year": "2026",
+ "note": "Calendar year 2026, box 1 for an employee under the AOW age (66 or younger). The first bracket (35.75%) is income tax 8.10% plus the national-insurance premium (premie volksverzekeringen) 27.65%; both are charged to the employee, so both are A. The general tax credit (algemene heffingskorting) and the labour credit (arbeidskorting) reduce the tax, never below zero. Dutch income tax has no municipal or regional part. B is 0: a pension scheme is compulsory only in sectors with a declared-mandatory industry fund (the stored cells assume an employer outside those sectors). The income-related Zvw health contribution (6.10% in the stored note) is paid by the employer for an employee; the employee's own basic-premium is a flat insurer premium, so health stays a data cell. The 30% ruling is not used by any stored figure.",
+ "years": {
+  "2026": {
+   "box1_bands": [[38883, 0.3575], [78426, 0.3756], [null, 0.495]],
+   "general_credit": {"max": 3115, "phase_out_from": 29736, "phase_out_rate": 0.06398, "zero_from": 78426},
+   "labour_credit": {
+    "bands": [
+     {"upto": 11965, "base": 0, "rate": 0.08324, "from": 0},
+     {"upto": 25845, "base": 996, "rate": 0.31009, "from": 11965},
+     {"upto": 45592, "base": 5300, "rate": 0.0195, "from": 25845},
+     {"upto": 132920, "base": 5685, "rate": -0.0651, "from": 45592}
+    ]
+   },
+   "sources": {
+    "box1": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/heffingskortingen_boxen_tarieven/boxen_en_tarieven/box_1/",
+    "general_credit": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/heffingskortingen_boxen_tarieven/heffingskortingen/algemene_heffingskorting/tabel-algemene-heffingskorting-2026",
+    "labour_credit": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/heffingskortingen_boxen_tarieven/heffingskortingen/arbeidskorting/tabel-arbeidskorting-2026"
+   }
+  }
+ },
+ "places": {}
+}

@@ -1,0 +1,13 @@
+{
+ "note": "Cases the Austrian income-law module must reproduce, in EUR, each with where the expected amounts come from. The stored tax cell A_usd includes the employee's health-insurance share (3.87%, EUR 3,754.67 at the stored pay); here A is the stored A less that share and health is its own layer.",
+ "cases": [
+  {"place": "at-hinterbruhl", "gross": 165669.66, "A": 61525.71, "B": 0, "health": 3754.67,
+   "source": "The stored, sourced $180,000 figures read 2026-12-10 (BMF Steuertarif 2026, EStG §33 and §67, sozialversicherung.at 2026 values): stored A EUR 65,280.38 includes health, so A = 65,280.38 - 3,754.67 = 61,525.71 (Lower Austria housing levy 0.50%); health = 3.87% x (6,930 x 12 + 13,860) = 3,754.67, the stored healthcare cell."},
+  {"place": "at-perchtoldsdorf", "gross": 165669.66, "A": 61525.71, "B": 0, "health": 3754.67,
+   "source": "As Hinterbrühl: stored A EUR 65,280.38 less the health share EUR 3,754.67 (Lower Austria, housing levy 0.50%)."},
+  {"place": "at-vienna", "gross": 165669.66, "A": 61629.66, "B": 0, "health": 3754.67,
+   "source": "The stored, sourced $180,000 figures read 2026-12-09: stored A EUR 65,384.33 (Vienna housing levy 0.75%, SV pages: 1.5% in total, 0.75% for the employee, from 2026-01-01) less the health share EUR 3,754.67 = 61,629.66."},
+  {"place": "at-hinterbruhl", "gross": 24000.0, "A": 2263.19, "B": 0, "health": 928.80,
+   "source": "Hand computation from the statute values on 2026-12-19 (no scriptable official calculator was reachable; the BMF Brutto-Netto-Rechner is a script-only page): 14 pays of EUR 1,714.29; unemployment 0% (monthly pay up to EUR 2,225, AMPFG §2a); regular SV base 20,571.43: KV 796.11 + PV 2,108.57 + Arbeiterkammer 102.86 + housing 102.86 = 3,110.40; special-pay SV (3.87% + 10.25%) x 3,428.57 = 484.11; taxable regular pay 20,571.43 - 3,110.40 - 132 = 17,329.03, tariff tax (17,329.03 - 13,539) x 20% = 758.01, less the EUR 496 transport credit and the EUR 804 surcharge (income below 19,761) = -541.99, refunded in full as SV-Rückerstattung (55% of the SV 3,594.51 and the cap EUR 1,300 are above it); 13th/14th: (3,428.57 - 484.11 - 620) x 6% = 139.47. A = 139.47 + PV 2,460.00 + 102.86 + 102.86 - 541.99 = 2,263.20 on cent-rounded steps (2,263.19 unrounded); health = 3.87% x 24,000 = 928.80."}
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "country": "Switzerland",
+ "currency": "CHF",
+ "year": "2026",
+ "note": "Calendar tax year 2026; single, age 27, no children, no church, employee for the whole year, one employer, own household (tenant), no commuting or other special deductions. A is the direct federal tax plus the cantonal tax plus the communal tax (the canton's simple tax times the canton's and the commune's multipliers) plus a cantonal personal (head) tax where the canton has one (Zurich CHF 24, Geneva CHF 25), plus the employee's AHV/IV/EO (5.3%) and ALV (1.1% up to the CHF 148,200 insured-pay ceiling; no ALV above it since 1 Jan 2023). Church tax and NBU (non-occupational accident premium) are not in A, as in the stored figures. B is the employee half of the BVG (second pillar) legal minimum: age credit 7% (ages 25-34) of the coordinated salary (pay minus CHF 26,460, between CHF 3,780 and CHF 64,260, owed only above the CHF 22,680 entry threshold), half paid by the employee. There is no income-based health payment (the KVG premium is a flat bill), so health is not a layer. Taxable income follows the ESTV Steuerrechner's standard assumptions for an employee: BVG contribution estimated at 3.5% of pay above the coordination deduction (minimum coordinated salary CHF 3,780, no upper limit), NBU 0.4% of pay up to CHF 148,200, health premium CHF 4,560 a year, and, in Vaud, a rent of 25% of net pay (at most CHF 11,100). Each amount the calculator prints is rounded to whole francs, and so is each line here (B is not rounded). Not modelled: the AHV/IV/EO pay-on-request rule is modelled as 'not requested' (no AHV/ALV on pay of CHF 2,500 or less); church tax; pillar 3a; commuting and meal deductions; Bern's and Zurich's other optional deductions.",
+ "years": {
+  "2026": {
+   "social": {
+    "ahv_iv_eo_rate": 0.053,
+    "minor_wage_limit": 2500,
+    "alv_rate": 0.011,
+    "alv_ceiling": 148200,
+    "nbu_rate_assumed": 0.004,
+    "nbu_ceiling": 148200,
+    "health_premium_assumed": 4560,
+    "bvg": {
+     "entry_threshold": 22680,
+     "coordination_deduction": 26460,
+     "min_coordinated": 3780,
+     "max_coordinated": 64260,
+     "employee_rate": 0.035,
+     "tax_estimate_rate": 0.035
+    }
+   },
+   "federal": {
+    "round_to": 100,
+    "minimum_collected": 25,
+    "scale": [[0, 0, 0], [15200, 0, 0.77], [33200, 138.60, 0.88], [43500, 229.20, 2.64], [58000, 612.00, 2.97], [76200, 1152.50, 5.94], [82100, 1502.95, 6.60], [108900, 3271.75, 8.80], [141500, 6140.55, 11.00], [185100, 10936.55, 13.20], [793900, 91298.15, 0], [794000, 91310.00, 11.50]],
+    "professional": {"rate": 0.03, "min": 2000, "max": 4000},
+    "insurance": {"with_pillar2": 1800, "without_pillar2": 2700}
+   },
+   "cantons": {
+    "BS": {
+     "name": "Basel-Stadt",
+     "round_to": 100,
+     "bands": [[212500, 0.21], [316300, 0.2725], [null, 0.2825]],
+     "canton_multiplier": 1.0,
+     "professional": {"flat": 4200},
+     "insurance": {"with_pillar2": 4200, "without_pillar2": 4200},
+     "fixed_deductions": [19500]
+    },
+    "BE": {
+     "name": "Bern",
+     "round_to": 100,
+     "bands": [[3300, 0.0195], [6600, 0.029], [16400, 0.036], [32500, 0.0415], [59400, 0.0445], [86300, 0.05], [113200, 0.056], [140100, 0.0575], [167000, 0.059], [193900, 0.0605], [231600, 0.0615], [318500, 0.063], [470600, 0.064], [null, 0.065]],
+     "canton_multiplier": 2.975,
+     "professional": {"rate": 0.03, "min": 2000, "max": 4000},
+     "insurance": {"with_pillar2": 2450, "without_pillar2": 3600},
+     "fixed_deductions": [5300, 2400],
+     "moderate_income": {"deduction": 1100, "limit": 16700, "step": 2000, "reduction_per_step": 150}
+    },
+    "GE": {
+     "name": "Geneve",
+     "round_to": 0,
+     "bands": [[18700, 0], [22530, 0.073], [24784, 0.082], [27036, 0.091], [29290, 0.1], [34922, 0.109], [39428, 0.113], [43935, 0.123], [48441, 0.128], [77730, 0.132], [127297, 0.142], [171231, 0.15], [193762, 0.156], [277125, 0.158], [295150, 0.16], [415688, 0.168], [651131, 0.176], [null, 0.18]],
+     "canton_centimes": 1.475,
+     "canton_rebate": 0.12,
+     "home_care_centime": 0.01,
+     "personal_tax": 25,
+     "professional": {"rate": 0.03, "min": 641, "max": 1817},
+     "insurance": {"premium_deduction_cap": 17520}
+    },
+    "VD": {
+     "name": "Vaud",
+     "round_to": 100,
+     "bands": [[1600, 0.01], [3400, 0.02], [5100, 0.03], [8300, 0.04], [11900, 0.05], [15100, 0.06], [23600, 0.07], [40500, 0.08], [57200, 0.09], [74400, 0.1], [91200, 0.11], [108100, 0.12], [135000, 0.125], [162000, 0.13], [192500, 0.135], [223000, 0.14], [256000, 0.145], [291700, 0.15], [null, 0.155]],
+     "coefficient": 1.55,
+     "base_reduction": 0.05,
+     "max_total_rate": 0.30,
+     "professional": {"rate": 0.03, "min": 2000, "max": 4000},
+     "insurance": {"cap": 5000},
+     "modest_income": {"deduction": 17000, "limit": 17099, "step": 200, "reduction_per_step": 100},
+     "rent": {"assumed_share_of_net_pay": 0.25, "assumed_max": 11100, "excess_threshold": 0.20, "max_deduction": 6800}
+    },
+    "ZH": {
+     "name": "Zurich",
+     "round_to": 100,
+     "bands": [[7000, 0], [12000, 0.02], [16800, 0.03], [24800, 0.04], [34500, 0.05], [45700, 0.06], [58800, 0.07], [76400, 0.08], [110400, 0.09], [144100, 0.1], [197400, 0.11], [266700, 0.12], [null, 0.13]],
+     "canton_multiplier": 0.95,
+     "personal_tax": 24,
+     "professional": {"rate": 0.03, "min": 2000, "max": 4000},
+     "insurance": {"with_pillar2": 2900, "without_pillar2": 4350}
+    }
+   },
+   "sources": {
+    "estv_calculator": "https://swisstaxcalculator.estv.admin.ch/",
+    "federal_tariff": "https://www.estv.admin.ch/dam/de/sd-web/vFK3ntWLQ4s4/2-215-D-2025-d.pdf",
+    "federal_statute": "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de",
+    "federal_tariff_statute": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/579/20260101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2025-579-20260101-de-pdf-a-1.pdf",
+    "federal_deductions": "https://www.estv.admin.ch/de/abzuege-ansaetze-tarife-direkte-bundessteuer",
+    "federal_professional_flat": "https://www.estv.admin.ch/dam/de/sd-web/oQ0wWcDmCJTS/2a-2026-de.pdf",
+    "ahv_iv_eo": "https://www.ahv-iv.ch/Portals/0/Documents/Merkblaetter/Gruppe_2/2.01_d.pdf",
+    "alv": "https://www.ahv-iv.ch/Portals/0/Documents/Merkblaetter/Gruppe_2/2.08_d.pdf",
+    "social_rates_table": "https://www.epa.admin.ch/dam/de/sd-web/CtDDI6rw-V4N/Lohntabelle%202026.pdf",
+    "bvg": "https://www.fedlex.admin.ch/eli/cc/1983/797_797_797/de",
+    "bvg_figures": "https://www.bsv.admin.ch/dam/de/sd-web/GZplHByBJoFc/Internet_Masszahlenarticles_25_26_d.pdf",
+    "bvg_figures_cantonal_page": "https://www.arbeitgeber-zh.ch/fileadmin/user_upload/www.vzh.ch/files/Sozialversicherungsrecht/Sozialversicherungsbeitraege_2026.pdf",
+    "BS": "https://www.gesetzessammlung.bs.ch/api/de/versions/6834/pdf_file",
+    "BS_tariff_page": "https://media.bs.ch/original_file/d8cf2817b481307cd7943afa4f80b99a8878297a/einkommenssteuertarife-2019-2026.pdf",
+    "BS_deductions": "https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1661/pdf_file",
+    "BE": "https://www.belex.sites.be.ch/app/de/texts_of_law/661.11",
+    "BE_multipliers": "https://www.sv.fin.be.ch/de/start/themen/steuern-berechnen/steueranlagen.html",
+    "BE_commune": "https://www.bern.ch/themen/arbeit-und-steuern/steuern/steuererklaerung-natuerliche-personen",
+    "GE": "https://silgeneve.ch/legis/?rsg_D3_08.htm=",
+    "GE_centimes": "https://silgeneve.ch/legis/data/rsg_D3_07.htm",
+    "GE_rebate_and_ge_sheet": "https://www.estv2.admin.ch/stp/kb/ge-fr.pdf",
+    "GE_multiples": "https://www.estv2.admin.ch/stp/ds/e-steuersatz-steuerfuss-fr.pdf",
+    "GE_scale_page": "https://www.ge.ch/taux-donnees-fiscales/bareme-icc-parts-privilegiees-centimes-additionnels",
+    "VD": "https://www.vd.ch/fileadmin/user_upload/organisation/dfin/aci/fichiers_pdf/Bar%C3%A8mes_Revenu_2026.pdf",
+    "ZH": "https://www.estv2.admin.ch/stp/kb/zh-de.pdf",
+    "VD_tariff": "https://www.vd.ch/fileadmin/user_upload/organisation/dfin/aci/fichiers_pdf/Bar%C3%A8mes_Revenu_2026.pdf",
+    "VD_annual_law": "https://elaws.ch/it/legge/vd/642.00.011024.2/loi-sur-l-impot-2026",
+    "VD_sheet": "https://www.estv2.admin.ch/stp/kb/vd-fr.pdf",
+    "VD_deductions": "https://www.vd.ch/fileadmin/user_upload/organisation/dfin/aci/fichiers_pdf/Tableau_des_d%C3%A9ductions_2026.pdf",
+    "VD_statute": "https://verbaipsa.org/ch-vd/li/",
+    "VD_communal_law": "https://elaws.ch/fr/loi/vd/650.11/loi-sur-les-impots-communaux-licom",
+    "ZH_sheet": "https://www.estv2.admin.ch/stp/kb/zh-de.pdf",
+    "ZH_rates": "https://www.zh.ch/de/steuern-finanzen/steuern/treuhaender/steuerbuch/steuerbuch-definition/zstb-2-1.html",
+    "ZH_personal_tax": "https://www.zh.ch/de/steuern-finanzen/steuern/treuhaender/steuerbuch/steuerbuch-definition/zstb-173-1.html",
+    "ZH_deductions": "https://www.zh.ch/de/steuern-finanzen/steuern/treuhaender/steuerbuch/steuerbuch-definition/zstb-34-1.html"
+   }
+  }
+ },
+ "places": {
+  "ch-basel": {"canton": "BS", "commune": "Basel", "bfs": 2701, "commune_multiplier": 0.0},
+  "ch-bern": {"canton": "BE", "commune": "Bern", "bfs": 351, "commune_multiplier": 1.54},
+  "ch-cologny": {"canton": "GE", "commune": "Cologny", "bfs": 6617, "commune_multiplier": 0.25},
+  "ch-geneva": {"canton": "GE", "commune": "Geneve", "bfs": 6621, "commune_multiplier": 0.4549},
+  "ch-genthod": {"canton": "GE", "commune": "Genthod", "bfs": 6622, "commune_multiplier": 0.25},
+  "ch-kusnacht": {"canton": "ZH", "commune": "Kusnacht ZH", "bfs": 154, "commune_multiplier": 0.73},
+  "ch-lausanne": {"canton": "VD", "commune": "Lausanne", "bfs": 5586, "commune_multiplier": 0.785},
+  "ch-lutry": {"canton": "VD", "commune": "Lutry", "bfs": 5606, "commune_multiplier": 0.54},
+  "ch-saint-sulpice": {"canton": "VD", "commune": "St-Sulpice VD", "bfs": 5648, "commune_multiplier": 0.55},
+  "ch-vandoeuvres": {"canton": "GE", "commune": "Vandoeuvres", "bfs": 6642, "commune_multiplier": 0.27},
+  "ch-zollikon": {"canton": "ZH", "commune": "Zollikon", "bfs": 161, "commune_multiplier": 0.76},
+  "ch-zumikon": {"canton": "ZH", "commune": "Zumikon", "bfs": 160, "commune_multiplier": 0.71},
+  "ch-zurich": {"canton": "ZH", "commune": "Zurich", "bfs": 261, "commune_multiplier": 1.19}
+ }
+}

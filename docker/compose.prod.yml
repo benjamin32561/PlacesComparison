@@ -1,0 +1,12 @@
+# Production: the images as built (data and docs are copied in at build time; rebuild after a data change).
+
+services:
+  api:
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ..
+      dockerfile: docker/web.Dockerfile
+      target: prod
+    restart: unless-stopped

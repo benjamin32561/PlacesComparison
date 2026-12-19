@@ -1,0 +1,46 @@
+{
+ "country": "Austria",
+ "currency": "EUR",
+ "year": "2026",
+ "note": "Calendar year 2026. Single salaried employee (Angestellter), age 27, no children, no commuting allowance, paid 14 equal salaries a year (12 regular pays plus the 13th and 14th, the stored cells' assumption). A is wage tax (Lohnsteuer: EStG §33 tariff on the regular pays, the 13th/14th pays under §67(1)) plus the employee's social insurance other than health (pension 10.25%, unemployment 2.95% or the low-income step, Arbeiterkammer levy 0.50%, housing levy) minus the SV-Rückerstattung when the wage tax would be negative. health is the employee's health-insurance share, 3.87% (the stored healthcare cell shows it separately, already inside the stored A). B is 0: the 1.53% Betriebliche Vorsorge (Abfertigung neu) is paid by the employer. Social insurance runs up to EUR 6,930 a month and EUR 13,860 a year for the special pays; the Arbeiterkammer and housing levies are not charged on the special pays. Pay up to the Geringfügigkeitsgrenze (EUR 551.10 a month) carries no employee social insurance. The housing levy (Wohnbauförderungsbeitrag) depends on the employer's province: 0.50% for the employee in Lower Austria and most provinces, 0.75% in Vienna (assumption: the job is in the same province as the place). Wage tax on the regular pays: pay less its social insurance less the EUR 132 allowance, taxed at the tariff, less the EUR 496 transport credit (Verkehrsabsetzbetrag) and, for low income, its EUR 804 surcharge; the 13th/14th, after their social insurance, are taxed at 0% on the first EUR 620 and then 6%, 27%, 35.75% up to EUR 83,333, unless a sixth of the regular annual pay is at most EUR 2,615 (then they are taxed with the regular pay); whatever exceeds EUR 83,333 is taxed at the tariff with the regular pay. The surcharge's income test uses the regular pay's taxable income.",
+ "years": {
+  "2026": {
+   "bands": [[13539, 0.0], [21992, 0.20], [36458, 0.30], [70365, 0.40], [104859, 0.48], [1000000, 0.50], [null, 0.55]],
+   "working_expense_allowance": 132,
+   "transport_credit": 496,
+   "transport_credit_surcharge": {"amount": 804, "full_until": 19761, "zero_from": 30259},
+   "sv_refund": {"rate": 0.55, "maximum": 496, "bonus": 804},
+   "special_pays": {
+    "count": 2,
+    "regular_pays": 12,
+    "fixed_rate_bands": [[620, 0.0], [25000, 0.06], [50000, 0.27], [83333, 0.3575]],
+    "fixed_rate_limit": 83333,
+    "sixth_exemption_threshold": 2615
+   },
+   "social_insurance": {
+    "health_rate": 0.0387,
+    "pension_rate": 0.1025,
+    "unemployment_rate": 0.0295,
+    "unemployment_low_income_steps": [[2225, 0.0], [2427, 0.01], [2630, 0.02]],
+    "chamber_rate": 0.005,
+    "default_housing_levy_rate": 0.005,
+    "monthly_ceiling": 6930,
+    "special_pay_ceiling": 13860,
+    "marginal_limit_monthly": 551.10
+   },
+   "sources": {
+    "income_tax": "https://www.bmf.gv.at/themen/steuern/arbeitnehmerveranlagung/steuertarif-steuerabsetzbetraege/steuertarif-steuerabsetzbetraege.html",
+    "tariff_and_credits": "https://www.jusline.at/gesetz/estg/paragraf/33",
+    "special_pays": "https://www.jusline.at/gesetz/estg/paragraf/67",
+    "working_expense_allowance": "https://www.jusline.at/gesetz/estg/paragraf/16",
+    "social_insurance": "https://www.sozialversicherung.at/cdscontent/load?contentid=10008.806858",
+    "unemployment_low_income": "https://www.jusline.at/gesetz/ampfg/paragraf/2a"
+   }
+  }
+ },
+ "places": {
+  "at-hinterbruhl": {"housing_levy_rate": 0.005},
+  "at-perchtoldsdorf": {"housing_levy_rate": 0.005},
+  "at-vienna": {"housing_levy_rate": 0.0075}
+ }
+}

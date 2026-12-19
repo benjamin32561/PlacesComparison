@@ -1,0 +1,24 @@
+.DS_Store
+Thumbs.db
+*.tmp
+.env
+.env.*
+secrets/
+__pycache__/
+*.pyc
+node_modules/
+
+# Scrape dumps (HTML/PDFs/probes; some embed third-party keys)
+data/till/_*
+data/crime/_raw/
+
+# Web app build output and caches
+web/dist/
+web/*.tsbuildinfo
+.pytest_cache/
+
+# research working files (applied values and evidence live in data/domains and _fill-log.jsonl)
+research/patches/
+research/dl_*/
+research/scripts_*/
+research/__pycache__/

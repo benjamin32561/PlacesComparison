@@ -1,0 +1,24 @@
+{
+ "country": "Norway",
+ "currency": "NOK",
+ "year": "2026",
+ "note": "Income year 2026, single employee aged 27 (class 1, wage earner aged 17 to 69), resident all year, outside the northern 'tiltakssone'. Tax on ordinary income is 22% in total: state (fellesskatt) 8.25% + municipality 11.35% + county 2.40% (the 2026 municipal and county rates are the national maxima, which Asker and Bærum, like Oslo, apply). The base is gross pay less the minimum deduction (minstefradrag, 46% capped) less the personal allowance. Bracket tax (trinnskatt) and national insurance contribution (trygdeavgift, 7.6%) are charged on personal income, i.e. gross pay. Trygdeavgift is the employee's national-insurance contribution (it funds health care, sickness benefit and pensions but the law names no separate health share), so it stays in A and health is not a layer. B is 0: the statutory occupational pension (OTP, 2%) is paid by the employer. Oslo, Asker and Bærum (Stabekk/Jar) apply the same rates.",
+ "years": {
+  "2026": {
+   "ordinary_income_rate": {"state": 0.0825, "municipality": 0.1135, "county": 0.024},
+   "personal_allowance": 114540,
+   "minimum_deduction": {"rate": 0.46, "max": 95700},
+   "bracket_tax": [[226100, 0.0], [318300, 0.017], [725050, 0.04], [980100, 0.137], [1467200, 0.168], [null, 0.178]],
+   "national_insurance": {"rate": 0.076, "lower_limit": 99650, "phase_in_rate": 0.25},
+   "sources": {
+    "ordinary_income": "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/skatter-og-avgifter/skatte-og-avgiftssatser/skattesatser-2026/id3121978",
+    "municipal_county": "https://www.regjeringen.no/no/dokumenter/nou-2026-15/id3194640/?ch=23",
+    "personal_allowance": "https://www.skatteetaten.no/satser/personfradrag/?year=2026",
+    "minimum_deduction": "https://www.skatteetaten.no/satser/minstefradrag/?year=2026",
+    "bracket_tax": "https://www.skatteetaten.no/satser/trinnskatt/?year=2026",
+    "national_insurance": "https://www.skatteetaten.no/satser/trygdeavgift/?year=2026"
+   }
+  }
+ },
+ "places": {}
+}

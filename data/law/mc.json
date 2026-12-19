@@ -1,0 +1,28 @@
+{
+ "country": "Monaco",
+ "currency": "EUR",
+ "year": "2026",
+ "note": "Calendar year 2026, a resident employee who is not a French national (as the stored note assumes): no personal income tax (Ordinance of 1869; French nationals are the exception under the 1963 Convention and are not modelled). Employee contributions in A: CAR basic pension 6.85% up to the CAR monthly ceiling, and unemployment insurance 2.40% up to 4 times the French social-security ceiling. The CCSS health contribution (13.45%) is employer-only, so there is no health layer. B is the employee's 40% share of the CMRC complementary pension (tranche A to its ceiling, tranche B from there to 8 times it), including the part that buys no points, as the stored B does. Pay is taken as even over 12 months and the contributions are monthly; the CAR and CMRC ceilings change on 1 October, so 9 months use the ceilings in force before it and 3 months the ones from 1 October 2026. The employer's occupational-accident premium and employer shares are not the employee's bill.",
+ "years": {
+  "2026": {
+   "months": 12,
+   "periods": [
+    {"months": 9, "car_ceiling": 6112, "cmrc_ceiling": 3971},
+    {"months": 3, "car_ceiling": 6276, "cmrc_ceiling": 4067}
+   ],
+   "car_employee_rate": 0.0685,
+   "unemployment": {"employee_rate": 0.024, "monthly_ceiling": 16020},
+   "cmrc": {
+    "tranche_a_rate": 0.1002, "tranche_b_rate": 0.2429, "employee_share": 0.40, "tranche_b_upper_ceilings": 8
+   },
+   "sources": {
+    "income_tax": "https://monservicepublic.gouv.mc/en/themes/tax/information/general-information/tax-in-monaco",
+    "car": "https://www.en.caisses-sociales.mc/home/employer/employer/professional-employer-organisation/contributions",
+    "unemployment": "https://www.en.caisses-sociales.mc/home/employer/employer/professional-employer-organisation/contributions",
+    "cmrc": "https://www.caisses-sociales.mc/content/download/3439/file/CSM-Lettre-Information-Employeurs-2026.pdf",
+    "ceilings_before_october": "http://web.archive.org/web/20251215011100/https://www.caisses-sociales.mc/content/download/3439/file/Lettre_information_aux_employeurs_octobre_2025.pdf"
+   }
+  }
+ },
+ "places": {}
+}

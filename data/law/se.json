@@ -1,0 +1,38 @@
+{
+ "country": "Sweden",
+ "currency": "SEK",
+ "year": "2026",
+ "note": "Income year 2026 (calendar year), single employee aged 27 (under 66 on 1 January), no church membership (no church fee), employed all year, not a seaman. Fastställd förvärvsinkomst (gross pay) is rounded down to whole hundreds. Basic allowance (grundavdrag) from the price base amount; municipal + regional tax on taxable income; state tax 20% above the bracket limit; burial fee on taxable income; the public-service fee 1% of taxable income up to its cap. The general pension fee (7% of pay up to a ceiling) is paid and then given back in full as a tax credit, limited to state + municipal tax, so it nets to zero except at very low pay. The job tax credit (skattereduktion för arbetsinkomst, 'jobbskatteavdrag') and the earned-income credit (skattereduktion för förvärvsinkomst) reduce municipal tax only. B is 0: no statute forces an employee contribution into a personal fund (occupational pension is by collective agreement; the premium pension is financed inside the general pension fee, which is refunded). Health care is financed by tax, so health is not a layer. Rates per place are Skatteverket's 2026 file (skattesatser-kommuner-2026); fractions. The synthetic place se-skv433-table34 reproduces Skatteverket's own worked examples (SKV 433 bilaga 3: combined rate 34% of which 1.16 percentage points burial fee, so municipal+regional 32.84%) and, like the withholding tables, drops the öre after each step ('whole_kronor'); real places keep the öre.",
+ "years": {
+  "2026": {
+   "price_base_amount": 59200,
+   "income_base_amount": 83400,
+   "grundavdrag": {"floor": 0.423, "rise_from": 0.99, "rise_rate": 0.2, "flat_from": 2.72, "flat": 0.77, "fall_from": 3.11, "fall_rate": 0.1, "min_from": 7.88, "min": 0.293},
+   "state_tax": {"rate": 0.2, "from": 643000},
+   "pension_fee": {"rate": 0.07, "ceiling_ibb": 8.07, "min_pbb": 0.423},
+   "public_service": {"rate": 0.01, "ceiling_ibb": 1.42},
+   "job_credit": [
+    {"upto_pbb": 0.91, "base_pbb": 0, "rate": 1, "from_pbb": 0},
+    {"upto_pbb": 3.24, "base_pbb": 0.91, "rate": 0.3874, "from_pbb": 0.91},
+    {"upto_pbb": 8.08, "base_pbb": 1.813, "rate": 0.251, "from_pbb": 3.24},
+    {"upto_pbb": null, "base_pbb": 3.027, "rate": 0, "from_pbb": 8.08}
+   ],
+   "earned_income_credit": {"from": 40000, "rate": 0.0075, "max": 1500},
+   "sources": {
+    "technical_description": "https://skatteverket.se/download/18.1522bf3f19aea8075ba55c/1766385913260/teknisk-beskrivning-skv-433-2026-utgava-36.pdf",
+    "examples": "https://www.skatteverket.se/download/18.1522bf3f19aea8075ba55f/1765284831853/bilaga-3-exempel-till-skv-433-2026.pdf",
+    "municipal_rates": "https://skatteverket.se/download/18.1522bf3f19aea8075ba428/1765291540367/skattesatser-kommuner-2026.txt",
+    "amounts": "https://www.skatteverket.se/privat/skatter/beloppochprocent/2026"
+   }
+  }
+ },
+ "places": {
+  "se-stockholm": {"municipal_rate": 0.1822, "regional_rate": 0.1233, "burial_rate": 0.0007},
+  "se-danderyd": {"municipal_rate": 0.1825, "regional_rate": 0.1233, "burial_rate": 0.00292},
+  "se-djursholm": {"municipal_rate": 0.1825, "regional_rate": 0.1233, "burial_rate": 0.00292},
+  "se-gothenburg": {"municipal_rate": 0.2112, "regional_rate": 0.1148, "burial_rate": 0.00292},
+  "se-hovas": {"municipal_rate": 0.2112, "regional_rate": 0.1148, "burial_rate": 0.00292},
+  "se-saro": {"municipal_rate": 0.2118, "regional_rate": 0.114, "burial_rate": 0.00292},
+  "se-skv433-table34": {"municipal_rate": 0.3284, "regional_rate": 0.0, "burial_rate": 0.0116, "whole_kronor": true}
+ }
+}

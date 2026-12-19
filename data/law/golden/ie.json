@@ -1,0 +1,15 @@
+{
+ "note": "Cases the Irish income-law module must reproduce, in EUR, each with where the expected amounts come from. All seven Irish places carry the same stored figures (no local income tax), so ie-dublin stands for them all.",
+ "cases": [
+  {"place": "ie-dublin", "gross": 165669.66, "A": 68772.3, "B": 1200.0,
+   "source": "The stored, sourced $180,000 figures, identical for ie-dublin, ie-cork, ie-malahide, ie-foxrock, ie-killiney, ie-douglas and ie-carrigaline (Revenue tax rates and bands 2026, USC rates 2026, PRSI Class A rates from gov.ie, Rent Tax Credit; gov.ie auto-enrolment guide), read 2026-12-10. No health layer: USC and PRSI are in A."},
+  {"place": "ie-dublin", "gross": 50000, "A": 9351.57, "B": 750.0,
+   "source": "Revenue's published USC example for EUR 50,000 in 2026 (EUR 1,032.82, https://www.revenue.ie/en/jobs-and-pensions/usc/calculating-usc.aspx); income tax by hand from the Revenue bands and credits (20% x 44,000 + 40% x 6,000 = 11,200, minus 2,000 + 2,000 + 1,000 = 6,200); PRSI by hand from the gov.ie rates (50,000 x (9/12 x 4.20% + 3/12 x 4.35%) = 2,118.75); B = 1.5% x 50,000. Revenue publishes no complete A for this pay, so only the USC part is an official worked figure."},
+  {"place": "ie-dublin", "gross": 25000, "A": 1379.2, "B": 375.0,
+   "source": "Revenue's published USC example for EUR 25,000 in 2026 (EUR 319.82; Jacob's example is self-employed, but the standard USC bands are the same, https://www.revenue.ie/en/jobs-and-pensions/usc/calculating-usc.aspx). Income tax by hand: 5,000 - 2,000 - 2,000 = 1,000, wiped out by the EUR 1,000 Rent Tax Credit = 0. PRSI by hand: weekly pay 480.77 is above EUR 424, so no credit, 25,000 x 4.2375% = 1,059.375. B = 1.5% x 25,000 (pay is above the EUR 20,000 enrolment floor)."},
+  {"place": "ie-dublin", "gross": 19604, "A": 635.2, "B": 0.0,
+   "source": "A weekly pay of EUR 377 (x 52) is the PRSI worked example in the gov.ie PRSI contribution rates guide (credit 12 - 24.99/6 = 7.83, PRSI 8.00 a week to 30 September 2026; https://assets.gov.ie/static/documents/cb168977/PRSI_C20260116_Contribution_Rates_and_User_Guide_-_SW_14_-_English_Version_-_January_2026_.pdf-web.pdf) and Citizens Information's (8.57 a week from 1 October 2026 at 4.35%). Here the same method is applied without cent rounding over 52 weeks: 52 x (9/12 x 7.999 + 3/12 x 8.5645) = 423.2995. USC by hand from the official bands: 0.5% x 12,012 + 2% x 7,592 = 211.90. Income tax: 3,920.80 - 2,000 - 2,000 < 0 = 0. B = 0: pay is under the EUR 20,000 auto-enrolment floor. The official figures are cent-rounded weekly amounts, so this annual golden is the official method, not an official annual total."},
+  {"place": "ie-dublin", "gross": 12000, "A": 0.0, "B": 0.0,
+   "source": "Revenue: income of EUR 13,000 or less in 2026 pays no USC (https://www.revenue.ie/en/jobs-and-pensions/usc/calculating-usc.aspx); gov.ie: no employee PRSI at EUR 352 a week or less (12,000 / 52 = 230.77); income tax 2,400 is covered by the EUR 2,000 personal credit and the employee credit (20% of pay is 2,400, capped at 2,000). B = 0: pay is under the EUR 20,000 auto-enrolment floor."}
+ ]
+}

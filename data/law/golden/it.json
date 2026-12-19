@@ -1,0 +1,21 @@
+{
+ "note": "Cases the Italian income-law module must reproduce, in EUR, each with where the expected amounts come from. No official calculator or worked example for a low salary was reachable: the Agenzia delle Entrate publishes the credits as formulas (circular 4/E of 16 May 2025), not as worked numbers.",
+ "cases": [
+   {"place": "it-arcore", "gross": 165669.66, "A": 74014.42, "B": 0.0,
+    "source": "The stored, sourced $180,000 figure (INPS circulars 11/2024 and 6/2026; TUIR art. 11 as amended by L. 199/2025; MEF regional and municipal surcharge registers, 2026 records), read 2026-12-09 and re-read 2026-12-19 for the municipal register."},
+   {"place": "it-basiglio", "gross": 165669.66, "A": 74014.42, "B": 0.0,
+    "source": "The stored, sourced $180,000 figure (INPS circulars 11/2024 and 6/2026; TUIR art. 11 as amended by L. 199/2025; MEF regional and municipal surcharge registers, 2026 records), read 2026-12-09 and re-read 2026-12-19 for the municipal register."},
+   {"place": "it-florence", "gross": 165669.66, "A": 75113.12, "B": 0.0,
+    "source": "The stored, sourced $180,000 figure (INPS circulars 11/2024 and 6/2026; TUIR art. 11 as amended by L. 199/2025; MEF regional and municipal surcharge registers, 2026 records), read 2026-12-09 and re-read 2026-12-19 for the municipal register."},
+   {"place": "it-livorno", "gross": 165669.66, "A": 76035.74, "B": 0.0,
+    "source": "The stored, sourced $180,000 figure (INPS circulars 11/2024 and 6/2026; TUIR art. 11 as amended by L. 199/2025; MEF regional and municipal surcharge registers, 2026 records), read 2026-12-09 and re-read 2026-12-19 for the municipal register."},
+   {"place": "it-milan", "gross": 165669.66, "A": 74014.42, "B": 0.0,
+    "source": "The stored, sourced $180,000 figure (INPS circulars 11/2024 and 6/2026; TUIR art. 11 as amended by L. 199/2025; MEF regional and municipal surcharge registers, 2026 records), read 2026-12-09 and re-read 2026-12-19 for the municipal register."},
+   {"place": "it-rome", "gross": 165669.66, "A": 76485.21, "B": 0.0,
+    "source": "The stored, sourced $180,000 figure (INPS circulars 11/2024 and 6/2026; TUIR art. 11 as amended by L. 199/2025; MEF regional and municipal surcharge registers, 2026 records), read 2026-12-09 and re-read 2026-12-19 for the municipal register."},
+   {"place": "it-turin", "gross": 165669.66, "A": 76707.12, "B": 0.0,
+    "source": "The stored, sourced $180,000 figure (INPS circulars 11/2024 and 6/2026; TUIR art. 11 as amended by L. 199/2025; MEF regional and municipal surcharge registers, 2026 records), read 2026-12-09 and re-read 2026-12-19 for the municipal register."},
+   {"place": "it-venice", "gross": 165669.66, "A": 73342.27, "B": 0.0,
+    "source": "The stored, sourced $180,000 figure (INPS circulars 11/2024 and 6/2026; TUIR art. 11 as amended by L. 199/2025; MEF regional and municipal surcharge registers, 2026 records), read 2026-12-09 and re-read 2026-12-19 for the municipal register."}
+ ]
+}

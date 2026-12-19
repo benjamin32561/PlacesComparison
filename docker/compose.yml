@@ -1,0 +1,25 @@
+# The Places stack: the read API and the web app. Use it with an overlay:
+#   docker compose -f docker/compose.yml -f docker/compose.dev.yml up --build       (mounts the working tree)
+#   docker compose -f docker/compose.yml -f docker/compose.prod.yml up --build -d   (images as built)
+# Then open http://localhost:5180 (WEB_PORT changes the host port). The API is reachable only through the web app's /api.
+
+name: places
+
+services:
+  api:
+    build:
+      context: ..
+      dockerfile: docker/api.Dockerfile
+    image: places-api
+    expose:
+      - "8710"
+
+  web:
+    image: places-web
+    environment:
+      VITE_API_PROXY: http://api:8710
+      VITE_HOST: 0.0.0.0
+    depends_on:
+      - api
+    ports:
+      - "${WEB_PORT:-5180}:5180"

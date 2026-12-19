@@ -1,0 +1,18 @@
+{
+ "country": "Hungary",
+ "currency": "HUF",
+ "year": "2026",
+ "note": "Calendar tax year 2026. Resident employee aged 27, single, no children. A is the 15% personal income tax on the whole wage (no allowance applies at 27: the under-25 relief has ended and the others need children, marriage or disability) plus the employee's pension contribution (10%) and labour-market contribution (1.5%); the employee's social security contribution is 18.5% in all, split by law into pension 10%, health 7% (4% in kind + 3% cash) and labour market 1.5%, with no ceiling. health is the 7% health share. There is no municipal income tax. The employer's 13% social contribution tax is excluded. B is zero: Hungary has no mandatory individual pension account (private fund membership is voluntary), so the module has no B lines. Amounts are applied to the year as a whole.",
+ "years": {
+  "2026": {
+   "income_tax": {"rate": 0.15},
+   "contribution": {"pension": 0.10, "health": 0.07, "labour_market": 0.015},
+   "sources": {
+    "income_tax": "https://nav.gov.hu/ugyfeliranytu/adokulcsok_jarulekmertekek/Adotablak",
+    "contribution": "https://nav.gov.hu/ugyfeliranytu/adokulcsok_jarulekmertekek/fizetendo_jar",
+    "statute": "https://njt.jog.gov.hu/jogszabaly/2019-122-00-00"
+   }
+  }
+ },
+ "places": {}
+}

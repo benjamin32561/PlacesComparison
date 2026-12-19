@@ -1,0 +1,29 @@
+{
+ "country": "Israel",
+ "currency": "ILS",
+ "year": "2026",
+ "note": "Calendar tax year 2026. Resident single employee with 2.25 credit points (a resident man; no children). A is income tax (brackets as widened for 2026, minus the credit points and the 35% pension credit of section 45A) plus the employee's Bituach Leumi (national insurance) contribution; there is no municipal income tax. The 3% surtax (mas yesef, section 121B) applies above ILS 721,560. Health is the employee's health-insurance tax (mas briut) to Bituach Leumi, set as a share of pay: it is its own layer, not inside A (the stored tax cell still includes it in A; see the golden file). B is the mandatory-pension employee contribution: 6% of pay up to the national average wage (the extension order applies to the lower of pay and the average wage). Employer contributions, severance and keren hishtalmut are excluded. Monthly amounts in the table apply to the year as twelve months.",
+ "years": {
+  "2026": {
+   "bands": [[84120, 0.10], [120720, 0.14], [228000, 0.20], [301200, 0.31], [560280, 0.35], [null, 0.47]],
+   "surtax": {"threshold": 721560, "rate": 0.03},
+   "credit_points": 2.25,
+   "credit_point_value_monthly": 242,
+   "pension_credit": {"rate": 0.35, "max_share_of_pay": 0.07, "qualifying_pay_monthly": 9700},
+   "national_insurance": {"reduced_ceiling_monthly": 7703, "max_monthly": 51910, "reduced_rate": 0.0104, "full_rate": 0.07},
+   "health": {"reduced_ceiling_monthly": 7703, "max_monthly": 51910, "reduced_rate": 0.0323, "full_rate": 0.0517},
+   "pension": {"employee_rate": 0.06, "average_wage_monthly": 13769},
+   "sources": {
+    "income_tax": "https://www.kolzchut.org.il/he/%D7%9E%D7%93%D7%A8%D7%92%D7%95%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+    "surtax": "https://www.kolzchut.org.il/he/%D7%9E%D7%93%D7%A8%D7%92%D7%95%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+    "credit_points": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+    "pension_credit": "https://www.kolzchut.org.il/he/%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%91%D7%92%D7%99%D7%9F_%D7%94%D7%A4%D7%A8%D7%A9%D7%95%D7%AA_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99",
+    "national_insurance": "https://www.btl.gov.il/Insurance/Rates/Pages/%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D%20%D7%A9%D7%9B%D7%99%D7%A8%D7%99%D7%9D.aspx",
+    "health": "https://www.btl.gov.il/Insurance/Rates/Pages/%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D%20%D7%A9%D7%9B%D7%99%D7%A8%D7%99%D7%9D.aspx",
+    "pension": "https://www.gov.il/BlobFolder/guide/labor-wage/he/workers-rights_working-conditions_pension_Pension2016.pdf",
+    "average_wage": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf"
+   }
+  }
+ },
+ "places": {}
+}

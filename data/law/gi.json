@@ -1,0 +1,35 @@
+{
+ "country": "Gibraltar",
+ "currency": "GBP",
+ "year": "2026",
+ "note": "Year of assessment 1 July 2026 to 30 June 2027 (the rates the Income Tax Office and the Department of Social Security publish for it). The person: single, age 27, ordinarily resident employee for the whole year, no children, no mortgage, no medical insurance deduction, in an employer that has to enrol its staff in the workplace pension. Income tax is the lower of the Gross Income Based System (GIBS: banded rates on the gross assessable income, with the employee's pension contribution deductible up to GBP 1,500) and the Allowances Based System (ABS: banded rates on the income after the allowances, topped up to GBP 4,343, less the general tax credit of GBP 300 or 2% of the tax). An income of GBP 11,450 or less is not taxed. Employee social insurance is 10% of pay between the weekly minimum and maximum; it pays the pensions and the health-scheme contribution together and the health share is not printed, so 'health' is not a layer. B is the employee's 2% into the workplace pension under the Private Sector Pensions Act 2019, which applies from an annual pay of GBP 10,000.",
+ "years": {
+  "2026": {
+   "no_tax_up_to": 11450,
+   "gibs": {
+    "threshold": 25000,
+    "low_bands": [[10000, 0.06], [17000, 0.20], [null, 0.28]],
+    "high_bands": [[17000, 0.16], [25000, 0.19], [40000, 0.25], [105000, 0.28], [null, 0.25]],
+    "pension_deduction_max": 1500
+   },
+   "abs": {
+    "bands": [[4000, 0.14], [16000, 0.17], [null, 0.39]],
+    "personal_allowance": 3455,
+    "social_insurance_allowance": 335,
+    "minimum_allowance": 4343,
+    "low_income_allowance": [[17500, 1300], [18500, 920], [19500, 500]],
+    "credit_amount": 300,
+    "credit_rate": 0.02
+   },
+   "social_insurance": {"rate": 0.10, "weekly_minimum": 14.33, "annual_maximum": 2121.21, "weeks": 52},
+   "pension": {"employee_rate": 0.02, "pay_from": 10000},
+   "sources": {
+    "income_tax": "https://www.gibraltar.gov.gi/income-tax-office",
+    "allowances": "https://www.gibraltar.gov.gi/income-tax-office/individuals-and-employees/paye",
+    "social_insurance": "https://www.gibraltarlaws.gov.gi/uploads/legislations/social-security/1955-14/2025=120.pdf",
+    "pension": "https://www.gibraltarlaws.gov.gi/legislations/private-sector-pensions-act-2019-4689/download"
+   }
+  }
+ },
+ "places": {}
+}

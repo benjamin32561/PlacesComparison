@@ -1,0 +1,2837 @@
+{
+ "project": "PlacesComparison",
+ "as_of": "2026-10-28",
+ "note": "Membership for the one board: 177 cities and 106 suburbs. parent_id is a suburb's nearest city; basis says how the row was chosen.",
+ "places": [
+  {
+   "id": "il-tel-aviv",
+   "name": "Tel Aviv",
+   "kind": "city",
+   "role": "baseline",
+   "parent_id": null,
+   "country": "Israel",
+   "region": "Baseline",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "il-ramat-gan",
+   "name": "Ramat Gan",
+   "kind": "city",
+   "role": "baseline",
+   "parent_id": null,
+   "country": "Israel",
+   "region": "Baseline",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "il-herzliya",
+   "name": "Herzliya",
+   "kind": "city",
+   "role": "baseline",
+   "parent_id": null,
+   "country": "Israel",
+   "region": "Baseline",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "il-savyon",
+   "name": "Savyon",
+   "kind": "suburb",
+   "role": "baseline",
+   "parent_id": "il-tel-aviv",
+   "country": "Israel",
+   "region": "Baseline",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "il-rishpon",
+   "name": "Rishpon",
+   "kind": "suburb",
+   "role": "baseline",
+   "parent_id": "il-tel-aviv",
+   "country": "Israel",
+   "region": "Baseline",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "il-neve-monosson",
+   "name": "Neve Monosson",
+   "kind": "suburb",
+   "role": "baseline",
+   "parent_id": "il-ramat-gan",
+   "country": "Israel",
+   "region": "Baseline",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "il-kfar-shmaryahu",
+   "name": "Kfar Shmaryahu",
+   "kind": "suburb",
+   "role": "baseline",
+   "parent_id": "il-herzliya",
+   "country": "Israel",
+   "region": "Baseline",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "il-gaash",
+   "name": "Ga'ash",
+   "kind": "suburb",
+   "role": "baseline",
+   "parent_id": "il-herzliya",
+   "country": "Israel",
+   "region": "Baseline",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "il-shefayim",
+   "name": "Shefayim",
+   "kind": "suburb",
+   "role": "baseline",
+   "parent_id": "il-herzliya",
+   "country": "Israel",
+   "region": "Baseline",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-palo-alto",
+   "name": "Palo Alto",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "us-mountain-view",
+   "name": "Mountain View",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "us-san-jose",
+   "name": "San Jose",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "us-seattle",
+   "name": "Seattle",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "us-nyc-manhattan",
+   "name": "Manhattan",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "us-brooklyn",
+   "name": "Brooklyn",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "us-boston",
+   "name": "Boston / Cambridge",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "us-austin",
+   "name": "Austin",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "us-san-diego",
+   "name": "San Diego",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "us-denver",
+   "name": "Denver",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "us-washington-dc",
+   "name": "Washington, DC",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "us-pittsburgh",
+   "name": "Pittsburgh",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "us-portland",
+   "name": "Portland, Oregon",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "us-miami",
+   "name": "Miami",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "us-philadelphia",
+   "name": "Philadelphia",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "us-dallas",
+   "name": "Dallas",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "us-atherton",
+   "name": "Atherton",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-palo-alto",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-portola-valley",
+   "name": "Portola Valley",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-palo-alto",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-los-altos-hills",
+   "name": "Los Altos Hills",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-mountain-view",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-saratoga",
+   "name": "Saratoga",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-san-jose",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-monte-sereno",
+   "name": "Monte Sereno",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-san-jose",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-mercer-island",
+   "name": "Mercer Island",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-seattle",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-sammamish",
+   "name": "Sammamish",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-seattle",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-scarsdale",
+   "name": "Scarsdale",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-nyc-manhattan",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-short-hills",
+   "name": "Short Hills",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-nyc-manhattan",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-tenafly",
+   "name": "Tenafly",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-nyc-manhattan",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-great-neck",
+   "name": "Great Neck",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-brooklyn",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-roslyn",
+   "name": "Roslyn",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-brooklyn",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-wellesley",
+   "name": "Wellesley",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-boston",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-lexington-ma",
+   "name": "Lexington",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-boston",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-westlake-hills",
+   "name": "Westlake Hills",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-austin",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-lakeway",
+   "name": "Lakeway",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-austin",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-rancho-santa-fe",
+   "name": "Rancho Santa Fe",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-san-diego",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-fairbanks-ranch",
+   "name": "Fairbanks Ranch",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-san-diego",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-cherry-hills",
+   "name": "Cherry Hills Village",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-denver",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-highlands-ranch",
+   "name": "Highlands Ranch",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-denver",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-mclean",
+   "name": "McLean",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-washington-dc",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-potomac",
+   "name": "Potomac",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-washington-dc",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-great-falls",
+   "name": "Great Falls",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-washington-dc",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-fox-chapel",
+   "name": "Fox Chapel",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-pittsburgh",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-upper-st-clair",
+   "name": "Upper St. Clair",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-pittsburgh",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-lake-oswego",
+   "name": "Lake Oswego",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-portland",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-west-linn",
+   "name": "West Linn",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-portland",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-pinecrest",
+   "name": "Pinecrest",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-miami",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-palmetto-bay",
+   "name": "Palmetto Bay",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-miami",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-cherry-hill",
+   "name": "Cherry Hill",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-philadelphia",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-highland-park-tx",
+   "name": "Highland Park",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-dallas",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-university-park-tx",
+   "name": "University Park",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "us-dallas",
+   "country": "United States",
+   "region": "United States",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "us-queens",
+   "name": "Queens",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-bronx",
+   "name": "The Bronx",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-staten-island",
+   "name": "Staten Island",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-nassau",
+   "name": "Nassau County",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-suffolk",
+   "name": "Suffolk County",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-westchester",
+   "name": "Westchester County",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-rockland",
+   "name": "Rockland County",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-orange-ny",
+   "name": "Orange County, New York",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-northern-nj",
+   "name": "Northern New Jersey",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-metrowest-nj",
+   "name": "MetroWest, New Jersey",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-middlesex-monmouth",
+   "name": "Middlesex and Monmouth, New Jersey",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-lakewood",
+   "name": "Lakewood / Ocean County",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-los-angeles",
+   "name": "Los Angeles",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-chicago",
+   "name": "Chicago",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-san-francisco",
+   "name": "San Francisco",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-oakland",
+   "name": "Oakland",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-atlanta",
+   "name": "Atlanta",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-phoenix",
+   "name": "Phoenix",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-baltimore",
+   "name": "Baltimore",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-cleveland",
+   "name": "Cleveland",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-detroit",
+   "name": "Detroit",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-las-vegas",
+   "name": "Las Vegas",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-houston",
+   "name": "Houston",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-orlando",
+   "name": "Orlando",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-minneapolis",
+   "name": "Minneapolis",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-albany",
+   "name": "Albany",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-hartford",
+   "name": "Hartford",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-charlotte",
+   "name": "Charlotte",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-cincinnati",
+   "name": "Cincinnati",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-tampa",
+   "name": "Tampa",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-sarasota",
+   "name": "Sarasota–Manatee",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-sacramento",
+   "name": "Sacramento",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-jacksonville",
+   "name": "Jacksonville",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-tucson",
+   "name": "Tucson",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-milwaukee",
+   "name": "Milwaukee",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-columbus",
+   "name": "Columbus",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-new-haven",
+   "name": "New Haven",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-springfield-ma",
+   "name": "Springfield, Massachusetts",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-worcester",
+   "name": "Worcester",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-providence",
+   "name": "Providence",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-san-antonio",
+   "name": "San Antonio",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-salt-lake-city",
+   "name": "Salt Lake City",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-portland-me",
+   "name": "Portland, Maine",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-broward",
+   "name": "Broward County",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-south-palm-beach",
+   "name": "South Palm Beach",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-west-palm-beach",
+   "name": "West Palm Beach",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-fairfield-county",
+   "name": "Southern Fairfield County",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "us-stamford",
+   "name": "Stamford",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United States",
+   "region": "United States",
+   "basis": "Sheskin and Dashefsky, US Jewish population, 2024"
+  },
+  {
+   "id": "ca-toronto",
+   "name": "Toronto",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Canada",
+   "region": "Canada",
+   "basis": "Brym, 2021 Census of Canada, standard Jewish definition, metro at least 1,000"
+  },
+  {
+   "id": "ca-montreal",
+   "name": "Montreal",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Canada",
+   "region": "Canada",
+   "basis": "Brym, 2021 Census of Canada, standard Jewish definition, metro at least 1,000"
+  },
+  {
+   "id": "ca-vancouver",
+   "name": "Vancouver",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Canada",
+   "region": "Canada",
+   "basis": "Brym, 2021 Census of Canada, standard Jewish definition, metro at least 1,000"
+  },
+  {
+   "id": "ca-ottawa",
+   "name": "Ottawa–Gatineau",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Canada",
+   "region": "Canada",
+   "basis": "Brym, 2021 Census of Canada, standard Jewish definition, metro at least 1,000"
+  },
+  {
+   "id": "ca-winnipeg",
+   "name": "Winnipeg",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Canada",
+   "region": "Canada",
+   "basis": "Brym, 2021 Census of Canada, standard Jewish definition, metro at least 1,000"
+  },
+  {
+   "id": "ca-calgary",
+   "name": "Calgary",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Canada",
+   "region": "Canada",
+   "basis": "Brym, 2021 Census of Canada, standard Jewish definition, metro at least 1,000"
+  },
+  {
+   "id": "ca-edmonton",
+   "name": "Edmonton",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Canada",
+   "region": "Canada",
+   "basis": "Brym, 2021 Census of Canada, standard Jewish definition, metro at least 1,000"
+  },
+  {
+   "id": "ca-hamilton",
+   "name": "Hamilton",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Canada",
+   "region": "Canada",
+   "basis": "Brym, 2021 Census of Canada, standard Jewish definition, metro at least 1,000"
+  },
+  {
+   "id": "ca-victoria",
+   "name": "Victoria",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Canada",
+   "region": "Canada",
+   "basis": "Brym, 2021 Census of Canada, standard Jewish definition, metro at least 1,000"
+  },
+  {
+   "id": "ca-london",
+   "name": "London, Ontario",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Canada",
+   "region": "Canada",
+   "basis": "Brym, 2021 Census of Canada, standard Jewish definition, metro at least 1,000"
+  },
+  {
+   "id": "ca-halifax",
+   "name": "Halifax",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Canada",
+   "region": "Canada",
+   "basis": "Brym, 2021 Census of Canada, standard Jewish definition, metro at least 1,000"
+  },
+  {
+   "id": "ca-barrie",
+   "name": "Barrie",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Canada",
+   "region": "Canada",
+   "basis": "Brym, 2021 Census of Canada, standard Jewish definition, metro at least 1,000"
+  },
+  {
+   "id": "ca-kitchener",
+   "name": "Kitchener–Waterloo–Cambridge",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Canada",
+   "region": "Canada",
+   "basis": "Brym, 2021 Census of Canada, standard Jewish definition, metro at least 1,000"
+  },
+  {
+   "id": "ca-st-catharines",
+   "name": "St. Catharines–Niagara",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Canada",
+   "region": "Canada",
+   "basis": "Brym, 2021 Census of Canada, standard Jewish definition, metro at least 1,000"
+  },
+  {
+   "id": "ca-oshawa",
+   "name": "Oshawa",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Canada",
+   "region": "Canada",
+   "basis": "Brym, 2021 Census of Canada, standard Jewish definition, metro at least 1,000"
+  },
+  {
+   "id": "ca-kingston",
+   "name": "Kingston",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Canada",
+   "region": "Canada",
+   "basis": "Brym, 2021 Census of Canada, standard Jewish definition, metro at least 1,000"
+  },
+  {
+   "id": "uk-london",
+   "name": "London",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United Kingdom",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "uk-cambridge",
+   "name": "Cambridge",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United Kingdom",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "ie-dublin",
+   "name": "Dublin",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Ireland",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "ie-cork",
+   "name": "Cork",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Ireland",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "nl-amsterdam",
+   "name": "Amsterdam",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Netherlands",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "nl-eindhoven",
+   "name": "Eindhoven",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Netherlands",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "fr-paris",
+   "name": "Paris",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "France",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "fr-nice",
+   "name": "Nice",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "France",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "de-berlin",
+   "name": "Berlin",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Germany",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "de-munich",
+   "name": "Munich",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Germany",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "de-stuttgart",
+   "name": "Stuttgart",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Germany",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "ch-zurich",
+   "name": "Zurich",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Switzerland",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "ch-geneva",
+   "name": "Geneva",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Switzerland",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "ch-lausanne",
+   "name": "Lausanne",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Switzerland",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "se-stockholm",
+   "name": "Stockholm",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Sweden",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "se-gothenburg",
+   "name": "Gothenburg",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Sweden",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "dk-copenhagen",
+   "name": "Copenhagen",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Denmark",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "no-oslo",
+   "name": "Oslo",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Norway",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "fi-helsinki",
+   "name": "Helsinki",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Finland",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "es-barcelona",
+   "name": "Barcelona",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Spain",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "es-madrid",
+   "name": "Madrid",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Spain",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "pt-lisbon",
+   "name": "Lisbon",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Portugal",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "pt-porto",
+   "name": "Porto",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Portugal",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "pl-warsaw",
+   "name": "Warsaw",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Poland",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "pl-krakow",
+   "name": "Kraków",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Poland",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "cz-prague",
+   "name": "Prague",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Czechia",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "at-vienna",
+   "name": "Vienna",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Austria",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "it-milan",
+   "name": "Milan",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Italy",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "lu-luxembourg",
+   "name": "Luxembourg City",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Luxembourg",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "ee-tallinn",
+   "name": "Tallinn",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Estonia",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "be-brussels",
+   "name": "Brussels",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Belgium",
+   "region": "Europe",
+   "basis": "places-comparison city"
+  },
+  {
+   "id": "uk-virginia-water",
+   "name": "Virginia Water",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "uk-london",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "uk-esher",
+   "name": "Esher",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "uk-london",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "uk-gerrards-cross",
+   "name": "Gerrards Cross",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "uk-london",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "uk-histon",
+   "name": "Histon",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "uk-cambridge",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "uk-great-shelford",
+   "name": "Great Shelford",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "uk-cambridge",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "ie-malahide",
+   "name": "Malahide",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "ie-dublin",
+   "country": "Ireland",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "ie-foxrock",
+   "name": "Foxrock",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "ie-dublin",
+   "country": "Ireland",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "ie-killiney",
+   "name": "Killiney",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "ie-dublin",
+   "country": "Ireland",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "ie-douglas",
+   "name": "Douglas",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "ie-cork",
+   "country": "Ireland",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "ie-carrigaline",
+   "name": "Carrigaline",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "ie-cork",
+   "country": "Ireland",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "nl-wassenaar",
+   "name": "Wassenaar",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "nl-amsterdam",
+   "country": "Netherlands",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "nl-blaricum",
+   "name": "Blaricum",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "nl-amsterdam",
+   "country": "Netherlands",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "nl-laren",
+   "name": "Laren",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "nl-amsterdam",
+   "country": "Netherlands",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "nl-waalre",
+   "name": "Waalre",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "nl-eindhoven",
+   "country": "Netherlands",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "nl-nuenen",
+   "name": "Nuenen",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "nl-eindhoven",
+   "country": "Netherlands",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "fr-le-vesinet",
+   "name": "Le Vésinet",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "fr-paris",
+   "country": "France",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "fr-louveciennes",
+   "name": "Louveciennes",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "fr-paris",
+   "country": "France",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "fr-ville-davray",
+   "name": "Ville-d'Avray",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "fr-paris",
+   "country": "France",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "fr-sarcelles",
+   "name": "Sarcelles",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "fr-paris",
+   "country": "France",
+   "region": "Europe",
+   "basis": "Jewish suburb of Paris; not in the PlacesComparison suburb column"
+  },
+  {
+   "id": "fr-valbonne",
+   "name": "Valbonne",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "fr-nice",
+   "country": "France",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "fr-mougins",
+   "name": "Mougins",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "fr-nice",
+   "country": "France",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "fr-opio",
+   "name": "Opio",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "fr-nice",
+   "country": "France",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "de-kleinmachnow",
+   "name": "Kleinmachnow",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "de-berlin",
+   "country": "Germany",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "de-stahnsdorf",
+   "name": "Stahnsdorf",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "de-berlin",
+   "country": "Germany",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "de-grunwald",
+   "name": "Grünwald",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "de-munich",
+   "country": "Germany",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "de-pullach",
+   "name": "Pullach",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "de-munich",
+   "country": "Germany",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "de-gerlingen",
+   "name": "Gerlingen",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "de-stuttgart",
+   "country": "Germany",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "ch-zollikon",
+   "name": "Zollikon",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "ch-zurich",
+   "country": "Switzerland",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "ch-kusnacht",
+   "name": "Küsnacht",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "ch-zurich",
+   "country": "Switzerland",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "ch-zumikon",
+   "name": "Zumikon",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "ch-zurich",
+   "country": "Switzerland",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "ch-cologny",
+   "name": "Cologny",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "ch-geneva",
+   "country": "Switzerland",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "ch-vandoeuvres",
+   "name": "Vandoeuvres",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "ch-geneva",
+   "country": "Switzerland",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "ch-genthod",
+   "name": "Genthod",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "ch-geneva",
+   "country": "Switzerland",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "ch-lutry",
+   "name": "Lutry",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "ch-lausanne",
+   "country": "Switzerland",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "ch-saint-sulpice",
+   "name": "Saint-Sulpice",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "ch-lausanne",
+   "country": "Switzerland",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "se-djursholm",
+   "name": "Djursholm",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "se-stockholm",
+   "country": "Sweden",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "se-danderyd",
+   "name": "Danderyd",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "se-stockholm",
+   "country": "Sweden",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "se-hovas",
+   "name": "Hovås",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "se-gothenburg",
+   "country": "Sweden",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "se-saro",
+   "name": "Särö",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "se-gothenburg",
+   "country": "Sweden",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "dk-charlottenlund",
+   "name": "Charlottenlund",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "dk-copenhagen",
+   "country": "Denmark",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "dk-vedbaek",
+   "name": "Vedbæk",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "dk-copenhagen",
+   "country": "Denmark",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "dk-holte",
+   "name": "Holte",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "dk-copenhagen",
+   "country": "Denmark",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "no-asker",
+   "name": "Asker",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "no-oslo",
+   "country": "Norway",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "no-stabekk",
+   "name": "Stabekk / Jar",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "no-oslo",
+   "country": "Norway",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "fi-kauniainen",
+   "name": "Kauniainen",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "fi-helsinki",
+   "country": "Finland",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "fi-westend",
+   "name": "Westend",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "fi-helsinki",
+   "country": "Finland",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "es-valldoreix",
+   "name": "Valldoreix",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "es-barcelona",
+   "country": "Spain",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "es-alella",
+   "name": "Alella",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "es-barcelona",
+   "country": "Spain",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "es-la-moraleja",
+   "name": "La Moraleja",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "es-madrid",
+   "country": "Spain",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "pt-birre",
+   "name": "Birre",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "pt-lisbon",
+   "country": "Portugal",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "pt-quinta-da-marinha",
+   "name": "Quinta da Marinha",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "pt-lisbon",
+   "country": "Portugal",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "pt-gulpilhares",
+   "name": "Gulpilhares",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "pt-porto",
+   "country": "Portugal",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "pt-valadares",
+   "name": "Valadares",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "pt-porto",
+   "country": "Portugal",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "pl-konstancin",
+   "name": "Konstancin-Jeziorna",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "pl-warsaw",
+   "country": "Poland",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "pl-zabierzow",
+   "name": "Zabierzów",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "pl-krakow",
+   "country": "Poland",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "pl-modlnica",
+   "name": "Modlnica",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "pl-krakow",
+   "country": "Poland",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "cz-nebusice",
+   "name": "Nebušice",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "cz-prague",
+   "country": "Czechia",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "cz-horomerice",
+   "name": "Horoměřice",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "cz-prague",
+   "country": "Czechia",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "at-perchtoldsdorf",
+   "name": "Perchtoldsdorf",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "at-vienna",
+   "country": "Austria",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "at-hinterbruhl",
+   "name": "Hinterbrühl",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "at-vienna",
+   "country": "Austria",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "it-basiglio",
+   "name": "Basiglio",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "it-milan",
+   "country": "Italy",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "it-arcore",
+   "name": "Arcore",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "it-milan",
+   "country": "Italy",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "lu-niederanven",
+   "name": "Niederanven",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "lu-luxembourg",
+   "country": "Luxembourg",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "lu-sandweiler",
+   "name": "Sandweiler",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "lu-luxembourg",
+   "country": "Luxembourg",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "ee-viimsi",
+   "name": "Viimsi",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "ee-tallinn",
+   "country": "Estonia",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "ee-pringi",
+   "name": "Pringi",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "ee-tallinn",
+   "country": "Estonia",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "be-lasne",
+   "name": "Lasne",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "be-brussels",
+   "country": "Belgium",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "be-rhode-saint-genese",
+   "name": "Rhode-Saint-Genèse",
+   "kind": "suburb",
+   "role": "move",
+   "parent_id": "be-brussels",
+   "country": "Belgium",
+   "region": "Europe",
+   "basis": "named house suburb in the scope (docs/scope.md)"
+  },
+  {
+   "id": "uk-manchester",
+   "name": "Manchester",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United Kingdom",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "uk-leeds",
+   "name": "Leeds",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United Kingdom",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "uk-glasgow",
+   "name": "Glasgow",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United Kingdom",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "uk-gateshead",
+   "name": "Gateshead",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United Kingdom",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "uk-liverpool",
+   "name": "Liverpool",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United Kingdom",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "uk-birmingham",
+   "name": "Birmingham",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United Kingdom",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "uk-brighton",
+   "name": "Brighton",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United Kingdom",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "uk-bournemouth",
+   "name": "Bournemouth",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United Kingdom",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "uk-oxford",
+   "name": "Oxford",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United Kingdom",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "uk-bristol",
+   "name": "Bristol",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United Kingdom",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "uk-cardiff",
+   "name": "Cardiff",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United Kingdom",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "uk-edinburgh",
+   "name": "Edinburgh",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United Kingdom",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "uk-newcastle",
+   "name": "Newcastle",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United Kingdom",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "uk-nottingham",
+   "name": "Nottingham",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "United Kingdom",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "fr-marseille",
+   "name": "Marseille",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "France",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "fr-lyon",
+   "name": "Lyon",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "France",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "fr-strasbourg",
+   "name": "Strasbourg",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "France",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "fr-toulouse",
+   "name": "Toulouse",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "France",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "fr-bordeaux",
+   "name": "Bordeaux",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "France",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "fr-grenoble",
+   "name": "Grenoble",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "France",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "fr-montpellier",
+   "name": "Montpellier",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "France",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "fr-lille",
+   "name": "Lille",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "France",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "fr-nancy",
+   "name": "Nancy",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "France",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "fr-metz",
+   "name": "Metz",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "France",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "fr-aix",
+   "name": "Aix-en-Provence",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "France",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "fr-cannes",
+   "name": "Cannes",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "France",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "de-frankfurt",
+   "name": "Frankfurt",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Germany",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "de-dusseldorf",
+   "name": "Düsseldorf",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Germany",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "de-cologne",
+   "name": "Cologne",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Germany",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "de-hamburg",
+   "name": "Hamburg",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Germany",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "de-hanover",
+   "name": "Hanover",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Germany",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "de-leipzig",
+   "name": "Leipzig",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Germany",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "nl-rotterdam",
+   "name": "Rotterdam",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Netherlands",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "nl-hague",
+   "name": "The Hague",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Netherlands",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "nl-utrecht",
+   "name": "Utrecht",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Netherlands",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "be-antwerp",
+   "name": "Antwerp",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Belgium",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "ch-basel",
+   "name": "Basel",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Switzerland",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "ch-bern",
+   "name": "Bern",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Switzerland",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "it-rome",
+   "name": "Rome",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Italy",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "it-florence",
+   "name": "Florence",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Italy",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "it-turin",
+   "name": "Turin",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Italy",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "it-venice",
+   "name": "Venice",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Italy",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "es-malaga",
+   "name": "Málaga",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Spain",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "es-valencia",
+   "name": "Valencia",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Spain",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "hu-budapest",
+   "name": "Budapest",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Hungary",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "ro-bucharest",
+   "name": "Bucharest",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Romania",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "lv-riga",
+   "name": "Riga",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Latvia",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "gr-athens",
+   "name": "Athens",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Greece",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "gr-thessaloniki",
+   "name": "Thessaloniki",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Greece",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "sk-bratislava",
+   "name": "Bratislava",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Slovakia",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "lt-vilnius",
+   "name": "Vilnius",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Lithuania",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "bg-sofia",
+   "name": "Sofia",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Bulgaria",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "hr-zagreb",
+   "name": "Zagreb",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Croatia",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "rs-belgrade",
+   "name": "Belgrade",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Serbia",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "md-chisinau",
+   "name": "Chișinău",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Moldova",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "mc-monaco",
+   "name": "Monaco",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Monaco",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "gi-gibraltar",
+   "name": "Gibraltar",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Gibraltar",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "pl-wroclaw",
+   "name": "Wrocław",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Poland",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "it-livorno",
+   "name": "Livorno",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Italy",
+   "region": "Europe",
+   "basis": "known community seat in the holiday research; suburb not named yet"
+  },
+  {
+   "id": "jp-tokyo",
+   "name": "Tokyo",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Japan",
+   "region": "Japan",
+   "basis": "largest Japanese seat in the DellaPergola country note; suburb not named yet"
+  },
+  {
+   "id": "jp-kobe",
+   "name": "Kobe",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Japan",
+   "region": "Japan",
+   "basis": "Jewish Community of Kansai, synagogue Ohel Shelomoh, Kitano, Kobe; suburb not named yet"
+  },
+  {
+   "id": "jp-osaka",
+   "name": "Osaka",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Japan",
+   "region": "Japan",
+   "basis": "named with Kobe by that community; holiday services are at the Kobe synagogue, not a separate Osaka building; suburb not named yet"
+  },
+  {
+   "id": "jp-kyoto",
+   "name": "Kyoto",
+   "kind": "city",
+   "role": "move",
+   "parent_id": null,
+   "country": "Japan",
+   "region": "Japan",
+   "basis": "Chabad Kyoto holds Rosh Hashanah, Yom Kippur, Sukkot, and Passover at a Kyoto address; suburb not named yet"
+  }
+ ]
+}

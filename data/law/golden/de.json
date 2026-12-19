@@ -1,0 +1,13 @@
+{
+ "note": "Cases the German income-law module must reproduce, in EUR, each with where the expected amounts come from. The stored tax cell A_usd includes the statutory health contribution (7.3% + 1.45% average Zusatzbeitrag = EUR 6,103.12); here A is the stored A less that amount and health is its own layer.",
+ "cases": [
+  {"place": "de-berlin", "gross": 165669.66, "A": 66004.79, "B": 0, "health": 6103.12,
+   "source": "The stored, sourced $180,000 figures read 2026-12-09 (EStG §32a, SolzG §4, DRV values 2026, BMG contribution rates): stored A EUR 72,107.91 includes the health contribution, so A = 72,107.91 - 6,103.12 = 66,004.79 (income tax 50,789 + Soli 2,793.39 + pension 9,430.20 + unemployment 1,318.20 + care 1,674.00). health = 7.3% + 1.45% of 69,750 = 6,103.125, which is the stored healthcare cell's public_annual (EUR 5,091.75, the general rate) plus its other_annual (EUR 1,011.38, the average Zusatzbeitrag); the module returns both parts as the one health layer, so the stored public_annual alone (5,091.75) is the health figure only if the Zusatzbeitrag stays elsewhere."},
+  {"place": "de-berlin", "gross": 12000.0, "A": 907.21, "B": 0, "health": 596.78,
+   "source": "DRV Übergangsbereich 2026 worked table (https://www.deutsche-rentenversicherung.de/DRV/DE/Experten/Arbeitgeber-und-Steuerberater/summa-summarum/Lexikon/U/uebergangsbereich.html): a monthly pay of EUR 1,000 has an employee-share base of EUR 568.36 and a total base of EUR 854.06. Employee shares x 12: pension 9.3% x 568.36 = 634.29, unemployment 1.3% x 568.36 = 88.66, care 1.8% x 568.36 + the childless 0.6% x 854.06 = 184.26 (A = 907.21, income tax 0: taxable income is below the EUR 12,348 basic allowance); health (7.3% + 1.45%) x 568.36 = 596.78."},
+  {"place": "de-berlin", "gross": 7236.0, "A": 260.50, "B": 0,
+   "source": "DRV Minijob FAQ (https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Allgemeine-Informationen/Wissenswertes-zur-Rente/FAQs/Minijobs/Minijobs.html): a Minijob paying EUR 603 a month (the 2026 limit) has an employee pension share of 3.6% = EUR 21.71 a month = 260.50 a year; no income tax for the employee (EStG §40a(2) flat tax by the employer), no health, care or unemployment contribution."},
+  {"place": "de-leipzig", "gross": 165669.66, "A": 66198.46, "B": 0, "health": 6103.12,
+   "source": "The stored, sourced $180,000 figures read 2026-12-09: stored A EUR 72,301.58 (care at the Saxon employee rate of 2.9% for the childless, SGB XI §58(3), EUR 2,022.75) less the health contribution EUR 6,103.12 = 66,198.46 (income tax 50,642 + Soli 2,785.31 + pension 9,430.20 + unemployment 1,318.20 + care 2,022.75)."}
+ ]
+}

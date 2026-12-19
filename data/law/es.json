@@ -1,0 +1,65 @@
+{
+ "country": "Spain",
+ "currency": "EUR",
+ "year": "2026",
+ "note": "Tax year 2026 (1 January to 31 December). The person: single, age 27, permanent (open-ended) employee of a company in the common-regime territory for the whole year, no children, no other income, not disabled. A is the employee's Social Security (common contingencies, unemployment, vocational training, the MEI intergenerational equity levy, and the solidarity surcharge on pay above the contribution cap) plus the state and the autonomous-community IRPF. The IRPF taxable base is the pay less Social Security less the €2,000 'other expenses' (art. 19.2 LIRPF), less the art. 20 reduction for low earnings; each scale (state, community) is applied to the base and the same scale applied to its personal allowance is subtracted. The 2026 'deduccion por obtencion de rendimientos del trabajo' (RDL 5/2026) comes off the tax. Pay is spread over twelve months for the contribution cap (prorated extra payments). B is 0: pension plans are voluntary (RDLeg 1/2002 art. 1.2). There is no separate health payment: the 4.70% common-contingencies rate also pays pensions and sick pay and is not named as a health share, so 'health' is not a layer (the stored healthcare cell stays data). The scales of the autonomous communities are the 2025 scales in the Agencia Tributaria manual for Cataluna, Madrid and Andalucia, which the Ministry of Finance's 'Tributacion autonomica, medidas 2026' leaves unchanged, and the 2026 scale of the Comunitat Valenciana (Ley 5/2026).",
+ "years": {
+  "2026": {
+   "social_security": {
+    "monthly_cap": 5101.20,
+    "common_contingencies": 0.047,
+    "unemployment": 0.0155,
+    "vocational_training": 0.001,
+    "mei": 0.0015,
+    "solidarity_monthly": [[5101.20, 0.0], [5611.32, 0.0019], [7651.80, 0.0021], [null, 0.0024]]
+   },
+   "other_expenses": 2000,
+   "work_reduction": {"full": 7302, "full_up_to": 14852, "first_rate": 1.75, "first_up_to": 17673.52, "second_base": 2364.34, "second_rate": 1.14, "second_up_to": 19747.50},
+   "low_pay_credit": {"amount": 590.89, "full_up_to": 17094, "taper_rate": 0.20},
+   "state": {
+    "allowance": 5550,
+    "bands": [[12450, 0.095], [20200, 0.12], [35200, 0.15], [60000, 0.185], [300000, 0.225], [null, 0.245]]
+   },
+   "regions": {
+    "cataluna": {
+     "name": "Cataluna",
+     "allowance": 5550,
+     "bands": [[12500, 0.095], [22000, 0.125], [33000, 0.16], [53000, 0.19], [90000, 0.215], [120000, 0.235], [175000, 0.245], [null, 0.255]]
+    },
+    "madrid": {
+     "name": "Comunidad de Madrid",
+     "allowance": 5956.65,
+     "bands": [[13362.22, 0.085], [19004.63, 0.107], [35425.68, 0.128], [57320.40, 0.174], [null, 0.205]]
+    },
+    "andalucia": {
+     "name": "Andalucia",
+     "allowance": 5790,
+     "bands": [[13000, 0.095], [21100, 0.12], [35200, 0.15], [60000, 0.185], [null, 0.225]]
+    },
+    "valencia": {
+     "name": "Comunitat Valenciana",
+     "allowance": 6105,
+     "bands": [[12000, 0.088], [22000, 0.117], [32000, 0.146], [42000, 0.17], [52000, 0.194], [62000, 0.219], [72000, 0.244], [100000, 0.261], [150000, 0.2735], [200000, 0.2835], [null, 0.2935]]
+    }
+   },
+   "sources": {
+    "social_security": "https://boe.es/diario_boe/txt.php?id=BOE-A-2026-7296",
+    "state_scale": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-ayuda-presentacion/irpf-2025/8-cumplimentacion-irpf/8_4-cuota-integra/8_4_3-gravamen-base-liquidable-general/8_4_3_2-cuota-integra-autonomica.html",
+    "allowance": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-ayuda-presentacion/irpf-2024/8-cumplimentacion-irpf/8_3-adecuacion-impuesto-circunstancias-personales-familiares/8_3_2-minimo-contribuyente.html",
+    "work_reduction": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-ayuda-presentacion/irpf-2024/7-cumplimentacion-irpf/7_1-rendimientos-trabajo-personal/7_1_6-reduccion-obtencion-rendimientos-trabajo.html",
+    "low_pay_credit": "https://www.hacienda.gob.es/gl-ES/Prensa/Noticias/Paginas/2026/20260217-NP-CM-SMI-DEDUCCION-2026.aspx",
+    "regional": "https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf",
+    "valencia": "https://hisenda.gva.es/documents/168162620/169398267/Ley+13_1997+a+31+de+marzo+de+2026.pdf/595d4420-7366-3582-eef7-36708b38d6a9"
+   }
+  }
+ },
+ "places": {
+  "es-alella": {"region": "cataluna"},
+  "es-barcelona": {"region": "cataluna"},
+  "es-valldoreix": {"region": "cataluna"},
+  "es-madrid": {"region": "madrid"},
+  "es-la-moraleja": {"region": "madrid"},
+  "es-malaga": {"region": "andalucia"},
+  "es-valencia": {"region": "valencia"}
+ }
+}

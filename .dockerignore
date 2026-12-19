@@ -1,0 +1,22 @@
+# Build context for docker/*.Dockerfile (context = the repo root). Allow-list: only what the API and the web app read.
+*
+!api/places_api/**
+!data/places.json
+!data/fx/policy.json
+!data/tax/basket.json
+!data/tax/basket_d_rules.json
+!data/tax/basket_d_rules_merged.json
+!data/population/*.json
+!data/geo/places-geo.json
+!data/domains/*.json
+!docs/**
+!README.md
+!PRODUCT.md
+!DESIGN.md
+!web/package.json
+!web/package-lock.json
+!web/index.html
+!web/tsconfig.json
+!web/vite.config.ts
+!web/src/**
+**/__pycache__

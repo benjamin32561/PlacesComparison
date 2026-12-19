@@ -1,0 +1,33 @@
+{
+ "country": "Luxembourg",
+ "currency": "EUR",
+ "year": "2026",
+ "note": "Calendar year 2026. Single resident salaried employee, tax class 1, age 27, no children, paid 12 equal monthly pays; home and job in the same commune (so no commuting deduction under LIR art. 105bis) and no communal wage tax (communes levy none). A is income tax (LIR art. 118 tariff on the taxable income rounded down to EUR 50, art. 126(2), tax rounded down to the euro and under EUR 12 treated as nil, art. 124; plus the employment-fund contribution) minus the employee tax credits CIS and CI-CO2 (art. 154quater, refundable) plus the employee's pension (8.50%) and dependency-insurance (1.40%) contributions. health is the employee's health insurance: 2.80% sickness care plus 0.25% cash-benefit surcharge = 3.05%. B is 0: the pension contribution goes to the state pool (CNAP). Taxable income = gross minus the EUR 540 employee expense allowance (art. 107), the EUR 480 special-expense allowance (art. 113) and the pension and health contributions (art. 110 no. 1; the dependency contribution is not deductible). Pension and health run up to the contribution ceiling (five times the social minimum wage); the dependency contribution has no ceiling and is charged on pay above a quarter of the social minimum wage (CCSS). The index adjustment on 1 June 2026 raises the ceiling and the abatement: the year is therefore five months at the January values and seven at the June values. Employment-fund contribution: 7% of the tax on adjusted taxable income up to EUR 150,000 and 9% of the tax on the part above (bill 6497 of the 2013 budget, art. 6 of the 1976 law). Not modelled: the minimum contribution base (the full-time social minimum wage, prorated to the hours worked), the dependency abatement's proration for fewer than 150 hours a month, a commuting deduction, a change of pay during the year.",
+ "years": {
+  "2026": {
+   "tariff_class_1": [[13230, 0.0], [15435, 0.08], [17640, 0.09], [19845, 0.10], [22050, 0.11], [24255, 0.12], [26550, 0.14], [28845, 0.16], [31140, 0.18], [33435, 0.20], [35730, 0.22], [38025, 0.24], [40320, 0.26], [42615, 0.28], [44910, 0.30], [47205, 0.32], [49500, 0.34], [51795, 0.36], [54090, 0.38], [117450, 0.39], [176160, 0.40], [234870, 0.41], [null, 0.42]],
+   "rounding_step": 50,
+   "minimum_tax": 12,
+   "employee_expense_allowance": 540,
+   "special_expense_allowance": 480,
+   "employment_fund": {"rate": 0.07, "high_rate": 0.09, "threshold_class_1": 150000},
+   "credit_cis": {"minimum": 936, "ramp_end": 11265, "ramp_start_amount": 300, "ramp_rate": 0.029, "flat_amount": 600, "flat_end": 40000, "fall_end": 79999, "fall_rate": 0.015},
+   "credit_co2": {"minimum": 936, "flat_amount": 216, "flat_end": 40000, "fall_end": 79999, "fall_rate": 0.0054},
+   "social": {"pension_rate": 0.085, "health_rate": 0.0305, "dependency_rate": 0.014},
+   "periods": [
+    {"months": 5, "ceiling": 13518.68, "dependency_abatement": 675.93},
+    {"months": 7, "ceiling": 13856.63, "dependency_abatement": 692.83}
+   ],
+   "sources": {
+    "tariff": "https://impotsdirects.public.lu/dam-assets/fr/legislation/LIR/texte-coordonn-en-vigueur-au-1er-janvier-2026-ver-08052026.pdf",
+    "employment_fund": "https://impotsdirects.public.lu/fr/az/f/fond_empl.html",
+    "employment_fund_split": "https://impotsdirects.public.lu/dam-assets/fr/archive/newsletter/2012/nl_08112012/Projet_de_loi_n___6497.pdf",
+    "credits": "https://impotsdirects.public.lu/dam-assets/fr/legislation/LIR/texte-coordonn-en-vigueur-au-1er-janvier-2026-ver-08052026.pdf",
+    "contribution_rates": "https://ccss.public.lu/dam-assets/publications/2026/ccss-20260116-avis-80-99-fr-de.pdf",
+    "ceilings": "https://ccss.public.lu/fr/parametres-sociaux.html",
+    "ceilings_from_june": "https://ccss.public.lu/dam-assets/publications/2026/ccss-20260814-avis-80-99.pdf"
+   }
+  }
+ },
+ "places": {}
+}

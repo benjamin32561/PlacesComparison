@@ -1,0 +1,73 @@
+{
+ "country": "Japan",
+ "currency": "JPY",
+ "year": "2026",
+ "note": "Calendar year 2026 income, single resident employee aged 27 (no long-term-care premium before 40), no dependants, twelve equal monthly salaries and no bonus, an employee of a company insured with Kyokai Kenpo (the national health insurance association) in the place's prefecture. National income tax with the employment income deduction and basic deduction in force for 2026 (the FY2026 tax reform, effective 1 December 2026, raised the minimum employment income deduction to JPY 740,000 and the basic deduction to JPY 1,040,000 up to JPY 4.89M of income), plus the 2.1% special reconstruction income tax. Resident tax (jumin-zei) is charged in 2027 (FY2027) on the 2026 income: employment income deduction as for income tax, basic deduction JPY 430,000 (reduced above JPY 24M, nil above JPY 25M), 10% income levy (city + prefecture; 6%+4% in Tokyo's 23 wards, 8%+2% in the designated cities of Osaka, Kyoto and Kobe), the adjustment credit, and per-capita levies including the JPY 1,000 forest environment tax. Social insurance is charged on the standard monthly remuneration grade of the monthly pay: health insurance at the prefecture's Kyokai Kenpo rate (FY2025 rate for January and February, FY2026 rate from March), the child and child-rearing support levy 0.23% from April 2026 (half paid by the employee), employees' pension insurance 18.3% on at most JPY 650,000 (grades from JPY 88,000), and employment insurance 5.5/1000 until March and 5/1000 from April. The employee half of each premium is rounded by the 50-sen rule (50 sen or less down, more up); from April the health rate and the support levy rate are added, halved and rounded once (MHLW and Children and Families Agency Q&A, 12 February 2026, question 6). The support levy is paid with the health premium but funds child-rearing, not care: it stays in A (as in the stored note) and the health layer holds the health insurance premium only. Person-specific items not encoded: dependants and spouse deductions, life insurance and other deductions, bonuses, the Yokohama-style low-income adjustment of the income levy, the income-tax tax-credit schemes (housing loan, furusato nozei), and the long-term-care premium from age 40.",
+ "years": {
+  "2026": {
+   "employment_income": {
+    "zero_below": 741000,
+    "flat_deduction_below": 2191000,
+    "flat_deduction": 740000,
+    "special_incomes": [[2191000, 1451000], [2193000, 1453000], [2196000, 1456000]],
+    "rounded_bands_until": 6600000,
+    "rounded_bands": [[3600000, 2.8, -80000], [6600000, 3.2, -440000]],
+    "linear_until": 8500000,
+    "linear": [0.9, -1100000],
+    "cap_deduction": 1950000
+   },
+   "income_tax": {
+    "bands": [[1950000, 0.05], [3300000, 0.10], [6950000, 0.20], [9000000, 0.23], [18000000, 0.33], [40000000, 0.40], [null, 0.45]],
+    "reconstruction_rate": 0.021,
+    "basic_deduction": [[4890000, 1040000], [6550000, 670000], [23500000, 620000], [24000000, 480000], [24500000, 320000], [25000000, 160000], [null, 0]],
+    "high_income_minimum": {"threshold": 330000000, "rate": 0.225}
+   },
+   "resident_tax": {
+    "basic_deduction": [[24000000, 430000], [24500000, 290000], [25000000, 150000], [null, 0]],
+    "non_taxable_income_limit": 450000,
+    "adjustment_credit": {"basic_deduction_difference": 50000, "income_limit": 25000000, "low_band_ceiling": 2000000, "credit_rate": 0.05, "minimum_difference": 50000},
+    "forest_environment_tax": 1000
+   },
+   "social_insurance": {
+    "months": 12,
+    "health_rate_change_month": 3,
+    "support_levy_rate": 0.0023,
+    "support_levy_from_month": 4,
+    "pension_rate": 0.183,
+    "pension_standard_min": 88000,
+    "pension_standard_max": 650000,
+    "employment_insurance": [[3, 0.0055], [12, 0.005]],
+    "grades": [
+    [58000, 0], [68000, 63000], [78000, 73000], [88000, 83000], [98000, 93000], [104000, 101000],
+    [110000, 107000], [118000, 114000], [126000, 122000], [134000, 130000], [142000, 138000], [150000, 146000],
+    [160000, 155000], [170000, 165000], [180000, 175000], [190000, 185000], [200000, 195000], [220000, 210000],
+    [240000, 230000], [260000, 250000], [280000, 270000], [300000, 290000], [320000, 310000], [340000, 330000],
+    [360000, 350000], [380000, 370000], [410000, 395000], [440000, 425000], [470000, 455000], [500000, 485000],
+    [530000, 515000], [560000, 545000], [590000, 575000], [620000, 605000], [650000, 635000], [680000, 665000],
+    [710000, 695000], [750000, 730000], [790000, 770000], [830000, 810000], [880000, 855000], [930000, 905000],
+    [980000, 955000], [1030000, 1005000], [1090000, 1055000], [1150000, 1115000], [1210000, 1175000], [1270000, 1235000],
+    [1330000, 1295000], [1390000, 1355000]
+    ]
+   },
+   "sources": {
+    "employment_income": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1410.htm",
+    "basic_deduction": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1199.htm",
+    "income_tax": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2260.htm",
+    "high_income_minimum": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2270.htm",
+    "resident_tax": "https://www.tax.metro.tokyo.lg.jp/kazei/life/kojin_ju",
+    "resident_tax_2026_reform": "https://www.city.sendai.jp/shiminze-kikaku/kurashi/tetsuzuki/zekin/kojin/kaisei/r8.html",
+    "adjustment_credit": "https://www.city.amagasaki.hyogo.jp/kurashi/zei/siminzei/siminzei_kojin/1003443/1003453.html",
+    "health_insurance": "https://www.kyoukaikenpo.or.jp/assets/r8ippan3.xlsx",
+    "pension_insurance": "https://www.kyoukaikenpo.or.jp/assets/r8ippan3.xlsx",
+    "support_levy": "https://www.kyoukaikenpo.or.jp/assets/r8ippan3.xlsx",
+    "employment_insurance": "https://www.mhlw.go.jp/content/001692566.pdf"
+   }
+  }
+ },
+ "places": {
+  "jp-tokyo": {"prefecture": "Tokyo", "health_rate": [0.0991, 0.0985], "municipal_rate": 0.06, "prefectural_rate": 0.04, "municipal_per_capita": 3000, "prefectural_per_capita": 1000, "per_capita_source": "https://www.tax.metro.tokyo.lg.jp/kazei/life/kojin_ju"},
+  "jp-osaka": {"prefecture": "Osaka", "health_rate": [0.1024, 0.1013], "municipal_rate": 0.08, "prefectural_rate": 0.02, "municipal_per_capita": 3000, "prefectural_per_capita": 1300, "per_capita_source": "https://www.pref.osaka.lg.jp/o050040/zei/alacarte/kojnfmin.html"},
+  "jp-kyoto": {"prefecture": "Kyoto", "health_rate": [0.1003, 0.0989], "municipal_rate": 0.08, "prefectural_rate": 0.02, "municipal_per_capita": 3000, "prefectural_per_capita": 1600, "per_capita_source": "https://www.pref.kyoto.jp/reiki/reiki_honbun/a300RG00002246.html"},
+  "jp-kobe": {"prefecture": "Hyogo", "health_rate": [0.1016, 0.1012], "municipal_rate": 0.08, "prefectural_rate": 0.02, "municipal_per_capita": 3400, "prefectural_per_capita": 1800, "per_capita_source": "https://www.city.kobe.lg.jp/a83576/kurashi/tax/shikenminze/keisan/index.html"}
+ }
+}

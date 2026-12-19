@@ -1,0 +1,9 @@
+{
+ "note": "Cases the Hungarian income-law module must reproduce, in HUF, each with where the expected amounts come from. A here is the income tax plus the employee's pension and labour-market contributions WITHOUT the 7% health share, which is its own layer (the stored tax cell A_usd includes it).",
+ "cases": [
+  {"place": "hu-budapest", "gross": 61210800.0, "A": 16220862.0, "B": 0.0, "health": 4284756.0,
+   "source": "The stored, sourced $180,000 figures (gross HUF 61,210,800 = $180,000 x 340.06; Szja tv. 8 and 4, Tbj. 25 and 26, NAV rates), read 2026-12-19. Stored A HUF 20,505,618 includes the health share (HUF 4,284,756, 'already inside A; shown here, never added'), so golden A = 20,505,618 - 4,284,756 = 16,220,862 (income tax 9,181,620 + pension 6,121,080 + labour market 918,162); golden health is the stored HUF 4,284,756 (7%). B = 0 as stored."},
+  {"place": "hu-budapest", "gross": 10000000.0, "A": 2650000.0, "B": 0.0, "health": 700000.0,
+   "source": "Hand computation from the NAV rates (https://nav.gov.hu/ugyfeliranytu/adokulcsok_jarulekmertekek/Adotablak and fizetendo_jar), not an official calculator (none was reachable): income tax 15% = 1,500,000; pension 10% = 1,000,000; labour market 1.5% = 150,000; A = 2,650,000; health 7% = 700,000."}
+ ]
+}

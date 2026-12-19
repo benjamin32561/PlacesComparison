@@ -1,0 +1,19 @@
+{
+ "note": "Cases the Polish income-law module must reproduce, in PLN, each with where the expected amounts come from. A here is PIT plus the employee's ZUS contributions WITHOUT the 9% health contribution, which is its own layer (the stored tax cell A_usd includes it).",
+ "cases": [
+  {"place": "pl-warsaw", "gross": 736542.0, "A": 244577.72, "B": 14730.84, "health": 61800.84,
+   "source": "The stored, sourced $180,000 figures (gross PLN 736,542 = $180,000 x 4.0919; podatki.gov.pl scale, ZUS rates and cap, Dz.U. 2026 poz. 1474/592/1461/192 as cited in the stored notes), read 2026-12-19. Stored A PLN 306,378.56 includes the 9% health contribution (PLN 61,800.84, 'already inside A; shown here, never added'), so golden A = 306,378.56 - 61,800.84 = 244,577.72 and golden health = the stored public_annual PLN 61,800.84. B = stored PPK 2% = PLN 14,730.84. The stored PIT (PLN 194,711.68) is left unrounded to the zloty, as stored."},
+  {"place": "pl-krakow", "gross": 736542.0, "A": 244577.72, "B": 14730.84, "health": 61800.84,
+   "source": "Stored figures as for pl-warsaw (national law, same stored A, B and health), read 2026-12-19."},
+  {"place": "pl-konstancin", "gross": 736542.0, "A": 244577.72, "B": 14730.84, "health": 61800.84,
+   "source": "Stored figures as for pl-warsaw (national law, same stored A, B and health), read 2026-12-19."},
+  {"place": "pl-modlnica", "gross": 736542.0, "A": 244577.72, "B": 14730.84, "health": 61800.84,
+   "source": "Stored figures as for pl-warsaw (national law, same stored A, B and health), read 2026-12-19."},
+  {"place": "pl-wroclaw", "gross": 736542.0, "A": 244577.72, "B": 14730.84, "health": 61800.84,
+   "source": "Stored figures as for pl-warsaw (national law, same stored A, B and health), read 2026-12-19."},
+  {"place": "pl-zabierzow", "gross": 736542.0, "A": 244577.72, "B": 14730.84, "health": 61800.84,
+   "source": "Stored figures as for pl-warsaw (national law, same stored A, B and health), read 2026-12-19."},
+  {"place": "pl-warsaw", "gross": 120000.0, "A": 25133.76, "B": 2400.0, "health": 9319.32,
+   "source": "Hand computation from the statutes, not an official calculator (none was reachable): pension 9.76% = 11,712.00, disability 1.5% = 1,800.00, sickness 2.45% = 2,940.00 (social 16,452.00, under the PLN 282,600 cap); health 9% x (120,000 - 16,452) = 9,319.32; PIT base = 120,000 + 1.5% PPK employer payment 1,800 - 16,452 - work costs 3,000 = 102,348, tax 12% = 12,281.76 - 3,600 = 8,681.76; A = 8,681.76 + 16,452.00; B = 2% PPK = 2,400.00."}
+ ]
+}

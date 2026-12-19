@@ -1,0 +1,24 @@
+{
+ "country": "Greece",
+ "currency": "EUR",
+ "year": "2026",
+ "note": "Tax year 2026 (1 January to 31 December). The person: single, age 27 (the 26-30 scale), no children, private-sector employee (KPK 101) for the whole year, paid in 14 statutory payments (twelve salaries, the Christmas bonus, and the Easter bonus and holiday allowance at half a salary each), first insured work in Greece started in 2026 (so the 3% supplementary contribution goes to the individual TEKA account, which is B). Employee contributions are 13.37% of the insurable pay up to 14 times the monthly ceiling: 6.67% main pension, 1.65% sickness care in kind and 0.40% sickness cash benefit (the health layer, 2.05%), 1.65% unemployment/other (DYPA), and 3% TEKA (B). The taxable income is the pay less all employee contributions; the scale is the 2026 scale of law 5246/2025 for taxpayers aged 26 to 30 with no children; the art. 16 tax reduction (EUR 777, falling by EUR 20 per EUR 1,000 of income above EUR 12,000, never more than the tax) comes off. No municipal income tax; the solidarity levy was abolished for employees. A is the income tax plus the EFKA contributions other than the health share and TEKA. If the person had Greek insurance before 2022 the 3% would go to e-EFKA's pay-as-you-go supplementary branch (A, not B): set teka to false.",
+ "years": {
+  "2026": {
+   "ceiling_monthly": 7761.94,
+   "payments": 14,
+   "efka": {"main_pension": 0.0667, "health_in_kind": 0.0165, "health_cash": 0.0040, "unemployment": 0.0165},
+   "teka": {"applies": true, "rate": 0.03},
+   "income_tax_bands": [[10000, 0.09], [20000, 0.09], [30000, 0.26], [40000, 0.34], [60000, 0.39], [null, 0.44]],
+   "tax_reduction": {"amount": 777, "from": 12000, "per_thousand": 20},
+   "sources": {
+    "income_tax": "https://www.taxheaven.gr/news/75344/klimakes-forologias-2026",
+    "tax_scale_law": "https://www.hellenicparliament.gr/UserFiles/67715b2c-ec81-4f0c-ad6a-476a34d732bd/13387960.pdf",
+    "efka": "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrapha/egkyklios-42026",
+    "efka_rates": "https://www.myrtakis.gr/ypoxreotiki-asfalisi-misthoton-kladoi-efka/",
+    "teka": "https://teka.gov.gr/eisfores"
+   }
+  }
+ },
+ "places": {}
+}

@@ -1,0 +1,21 @@
+{
+ "country": "Moldova",
+ "currency": "MDL",
+ "year": "2026",
+ "note": "Calendar year 2026. Resident employee aged 27, private-sector employer, employed all year, no dependants. Income tax is a flat 12% (Fiscal Code art. 15 a) on the salary minus the employee's mandatory health insurance premium (art. 35^2(1)); the MDL 29,700 personal exemption (art. 33(1)) is granted only if the annual taxable income is below MDL 360,000, so it falls away at the project's salary. The health premium is 9% of the salary, paid by the employee, with no ceiling (Law LP321/2025 art. 4(1)). The 24% state social insurance contribution is the employer's alone; the employee pays none, so there is no employee pension contribution and B is 0 (the state pension is pay-as-you-go). No municipal income tax. A is the income tax; health is the 9% premium (never part of A). The stored tax cell A_usd includes the premium. The module tests the MDL 360,000 limit on salary minus the premium.",
+ "years": {
+  "2026": {
+   "income_tax_rate": 0.12,
+   "personal_exemption": 29700,
+   "exemption_income_limit": 360000,
+   "health_premium_rate": 0.09,
+   "sources": {
+    "income_tax": "https://assets.kpmg.com/content/dam/kpmgsites/md/pdf/2026/Tax-Card-MD-2026-RO.pdf",
+    "tax_code": "https://legis.md/cautare/getResults?doc_id=157050&lang=ro",
+    "health_premium": "https://www.legis.md/cautare/downloadpdf/156542",
+    "social_insurance": "https://cnas.gov.md/sites/default/files/2026-10/Particularitati2026.pdf"
+   }
+  }
+ },
+ "places": {}
+}

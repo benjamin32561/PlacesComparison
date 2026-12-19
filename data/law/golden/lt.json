@@ -1,0 +1,15 @@
+{
+ "note": "Cases the Lithuanian income-law module must reproduce, in EUR, each with where the expected amounts come from. Amounts are the module's layers: A (income tax + VSD) and health (PSD).",
+ "cases": [
+  {"place": "lt-vilnius", "gross": 165669.66, "A": 56510.26, "health": 11563.74,
+   "source": "The stored, sourced $180,000 figures for lt-vilnius (VMI rates and thresholds, Sodra rates; read 2026-12-10): stored A EUR 68,074.00 includes the compulsory health insurance, so A = 68,074.00 - 11,563.74 = 56,510.26 (income tax 39,141.39 + VSD 17,368.87) and health = the stored public_annual_usd in EUR, 11,563.74. The NPD is zero at this pay (VMI formula, zero from EUR 32,129.88)."},
+  {"place": "lt-vilnius", "gross": 42000, "A": 13658.4, "health": 2931.6,
+   "source": "VMI's own example under article 6 (resident with only employment income of EUR 42,000 in 2026, below 36 average wages, so taxed at 20%; https://www.vmi.lt/evmi/documents/20142/737112/GPMkomentaras546.pdf/f667453a-84b3-abd2-6237-9f3b90f9c975): income tax 20% x 42,000 = 8,400, the NPD being zero at this pay (VMI NPD page: 8,964 - 0.49 x (42,000 - 13,836) < 0). VSD 12.52% x 42,000 = 5,258.40 and PSD 6.98% x 42,000 = 2,931.60 are hand arithmetic from the Sodra rates (Sodra pages return 403 to this client). A = 8,400 + 5,258.40."},
+  {"place": "lt-vilnius", "gross": 24000, "A": 7008.07, "health": 1675.2,
+   "source": "Hand arithmetic from VMI's annual NPD formula (https://www.vmi.lt/evmi/npd-pnpd-taikymas-20-str.-1: annual NPD = 8,964 - 0.49 x (income - 13,836) above 13,836): NPD = 8,964 - 0.49 x 10,164 = 3,983.64; income tax 20% x (24,000 - 3,983.64) = 4,003.272; VSD 12.52% x 24,000 = 3,004.80; A = 7,008.072; PSD 6.98% x 24,000 = 1,675.20. VMI publishes no complete worked example in this range; its stated zero point (32,129.88) is reproduced by the formula."},
+  {"place": "lt-vilnius", "gross": 190000, "A": 64295.97, "health": 13262.0,
+   "source": "VMI's own example under article 6 (resident with EUR 190,000 of employment income in 2026: 20% on 83,237.40, 25% on 55,491.60 up to 138,729, 32% on the 51,271 above; https://www.vmi.lt/evmi/documents/20142/737112/GPMkomentaras546.pdf/f667453a-84b3-abd2-6237-9f3b90f9c975): income tax 16,647.48 + 13,872.90 + 16,406.72 = 46,927.10, NPD zero. VSD 12.52% x the 138,729 ceiling = 17,368.87 and PSD 6.98% x 190,000 = 13,262 are hand arithmetic from the Sodra rates. A = 46,927.10 + 17,368.87."},
+  {"place": "lt-vilnius", "gross": 920, "A": 115.18, "health": 64.22,
+   "source": "Hand arithmetic at a pay far below the NPD (EUR 920 a year): the NPD (8,964) exceeds pay, so income tax is 0; VSD 12.52% x 920 = 115.18 and PSD 6.98% x 920 = 64.22 are charged in full, an employee having no minimum base or floor in the pages read (the PSD minimum EUR 80.48 a month is for self-employed and people insured on another basis). VMI publishes no example at this pay."}
+ ]
+}

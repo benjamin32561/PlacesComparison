@@ -1,0 +1,17 @@
+{
+ "note": "Cases the Japanese income-law module must reproduce, in JPY, each with where the expected amounts come from. A here is income tax, reconstruction surtax, resident tax, employees' pension, employment insurance and the child and child-rearing support levy; health is the Kyokai Kenpo health insurance employee half WITHOUT the support levy (the stored tax cell A_usd includes the health premium and the levy; the stored healthcare cell holds the premium without the levy). B has no case: the law forces no individual account.",
+ "cases": [
+  {"place": "jp-tokyo", "gross": 28938600.0, "A": 10883496.0, "health": 822327.0,
+   "source": "The stored, sourced $180,000 figures (gross JPY 28,938,600 = JPY 2,411,550 x 12, read 2026-12-10): stored A JPY 11,705,823 less health. A + health reproduces the stored A exactly. The health/levy split differs from the stored health cell (JPY 822,322.5) by JPY 4.5: from April the health and levy rates are added, halved and rounded once (MHLW and Children and Families Agency Q&A of 12 February 2026, question 6), the levy alone is rounded to JPY 1,598 a month, and the rest is health; the stored cell used the unrounded JPY 1,598.5."},
+  {"place": "jp-osaka", "gross": 28938600.0, "A": 10871696.0, "health": 846375.0,
+   "source": "The stored, sourced $180,000 figures (read 2026-12-10): stored A JPY 11,718,071 less health JPY 846,375 (stored health cell JPY 846,370.5; same split convention as Tokyo). A + health reproduces the stored A exactly."},
+  {"place": "jp-kyoto", "gross": 28938600.0, "A": 10882096.0, "health": 826775.0,
+   "source": "The stored, sourced $180,000 figures (read 2026-12-10): stored A JPY 11,708,871 less health JPY 826,775 (stored health cell JPY 826,770.5; same split convention as Tokyo). A + health reproduces the stored A exactly."},
+  {"place": "jp-kobe", "gross": 28938600.0, "A": 10873496.0, "health": 844564.0,
+   "source": "The stored, sourced $180,000 figures (read 2026-12-10): stored A JPY 11,718,060 less health JPY 844,564 (stored health cell JPY 844,559.5; same split convention as Tokyo). A + health reproduces the stored A exactly."},
+  {"place": "jp-tokyo", "gross": 4800000.0, "A": 789819.0, "health": 242559.0,
+   "source": "JPY 400,000 a month, built line by line from the official tables, not from the module: Kyokai Kenpo Tokyo premium tables r7ippan3.xlsx and r8ippan3.xlsx (grade of JPY 410,000: health half 4,360 to 4,434 by FY2025/FY2026 rates and the 50-sen rule, support levy 471, pension 37,515), employment insurance 5.5/1000 to March and 5/1000 after (MHLW), NTA salary income table (JPY 4.8M: 1,200,000 x 3.2 - 440,000 = 3,400,000), NTA No.1199 basic deduction JPY 1,040,000, NTA No.2260 rate table (tax 81,900 + 2.1% = 83,600), resident tax at 6% + 4% on 2,248,000 less the JPY 2,500 adjustment credit plus JPY 5,000 per-capita levies."},
+  {"place": "jp-tokyo", "gross": 1000000.0, "A": 102660.0, "health": 52060.0,
+   "source": "JPY 1,000,000 a year (JPY 83,333 a month, grade of JPY 88,000), built from the official Kyokai Kenpo Tokyo tables (health half 4,360 in January-February at the FY2025 rate 9.91%, 4,334 from March; support levy half 101.2 = 101; pension half 8,052), employment insurance 5.5/1000 and 5/1000 (MHLW), NTA No.1410 salary income JPY 260,000 (1,000,000 - 740,000) under the JPY 1,040,000 basic deduction: no income tax; JPY 260,000 is under the JPY 450,000 resident-tax limit: no resident tax."}
+ ]
+}

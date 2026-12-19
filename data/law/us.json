@@ -1,0 +1,1883 @@
+{
+ "country": "United States",
+ "currency": "USD",
+ "year": "2026",
+ "note": "Tax year 2026, single employee aged 27 with wages only, standard deductions, no children. A = federal income tax + Social Security + state income tax + city/county/school-district income taxes + state employee payroll programs (paid leave, disability, unemployment withholding, WA Cares); not Medicare. health = employee Medicare 1.45% plus 0.9% above $200,000 (set by law as a share of pay). B = 0: no US statute forces an employee payment into the employee's own named fund (401(k) and state auto-IRAs are optional or opt-out). Renter relief of the stored figures is included where the statute has no binding income test (MA rent deduction, NJ tenant property-tax deduction, WI renter's school property tax credit): the rent is in the place's parameters (HUD FY2026 fair market rents for NJ, as the stored notes say). Refundable credits and benefits are out of scope. What is not encoded is listed in the module docstring.",
+ "years": {
+  "2026": {
+   "federal": {
+    "standard_deduction": 16100,
+    "brackets": [
+     [
+      12400,
+      0.1
+     ],
+     [
+      50400,
+      0.12
+     ],
+     [
+      105700,
+      0.22
+     ],
+     [
+      201775,
+      0.24
+     ],
+     [
+      256225,
+      0.32
+     ],
+     [
+      640600,
+      0.35
+     ],
+     [
+      null,
+      0.37
+     ]
+    ],
+    "social_security": {
+     "rate": 0.062,
+     "wage_base": 184500
+    },
+    "medicare": {
+     "rate": 0.0145,
+     "additional_rate": 0.009,
+     "additional_threshold": 200000
+    }
+   },
+   "states": {
+    "TX": {
+     "name": "Texas",
+     "method": "none",
+     "note": "No individual income tax on wages. Not re-read (the Texas Constitution bars a personal income tax)."
+    },
+    "NV": {
+     "name": "Nevada",
+     "method": "none",
+     "note": "No individual income tax on wages. Not re-read."
+    },
+    "FL": {
+     "name": "Florida",
+     "method": "none",
+     "note": "No individual income tax on wages.",
+     "source": "http://www.leg.state.fl.us/statutes/index.cfm?submenu=3#A7S05"
+    },
+    "NY": {
+     "name": "New York State",
+     "method": "ny",
+     "standard_deduction": 8000,
+     "rows": [
+      [
+       0,
+       0,
+       0.039
+      ],
+      [
+       8500,
+       332,
+       0.044
+      ],
+      [
+       11700,
+       473,
+       0.0515
+      ],
+      [
+       13900,
+       586,
+       0.054
+      ],
+      [
+       80650,
+       4191,
+       0.059
+      ],
+      [
+       215400,
+       12141,
+       0.0685
+      ],
+      [
+       1077550,
+       71198,
+       0.0965
+      ],
+      [
+       5000000,
+       449714,
+       0.103
+      ],
+      [
+       25000000,
+       2509714,
+       0.109
+      ]
+     ],
+     "recapture": [
+      [
+       215400,
+       107650,
+       0,
+       567
+      ],
+      [
+       1077550,
+       215400,
+       567,
+       2047
+      ],
+      [
+       5000000,
+       1077550,
+       2614,
+       30172
+      ],
+      [
+       null,
+       5000000,
+       32786,
+       32500
+      ]
+     ],
+     "recapture_width": 50000,
+     "household_credit": [
+      [
+       5000,
+       75
+      ],
+      [
+       6000,
+       60
+      ],
+      [
+       7000,
+       50
+      ],
+      [
+       20000,
+       45
+      ],
+      [
+       25000,
+       40
+      ],
+      [
+       28000,
+       20
+      ],
+      [
+       null,
+       0
+      ]
+     ],
+     "source": "https://www.tax.ny.gov/pdf/current_forms/it/it2105i.pdf",
+     "payroll": [
+      {
+       "label": "New York State Disability Insurance (employee)",
+       "rate": 0.005,
+       "wage_base": null,
+       "source": "https://www.wcb.ny.gov/content/main/DisabilityBenefits/employee-disability-benefits.jsp",
+       "annual_cap": 31.2
+      },
+      {
+       "label": "New York Paid Family Leave (employee)",
+       "rate": 0.00432,
+       "wage_base": null,
+       "source": "https://www.wcb.ny.gov/content/main/PressRe/paid-family-leave-2026.jsp",
+       "annual_cap": 411.91
+      }
+     ],
+     "note": "Single: the standard deduction is $8,000 (Tax Law s.601(c)); the schedule rows are the DTF's printed 2026 rates (IT-2105-I); above $107,650 of NYAGI the benefit of the lower rates is recaptured (s.601(d-5)) over $50,000 with the statute's rounded amounts ($567, $2,047...), which is 35 cents under DTF worksheet 7's 5.90% shortcut at $172,000 of taxable income. Household credit: Tax Law s.606(b)(2)(A). SDI 0.5% capped at $0.60 a week (WCL s.209) = $31.20 a year; PFL 0.432% to $411.91 a year. MCTMT is paid by the employer."
+    },
+    "CA": {
+     "name": "California",
+     "standard_deduction": 5900,
+     "brackets": [
+      [
+       11456,
+       0.01
+      ],
+      [
+       27157,
+       0.02
+      ],
+      [
+       42861,
+       0.04
+      ],
+      [
+       59498,
+       0.06
+      ],
+      [
+       75197,
+       0.08
+      ],
+      [
+       384109,
+       0.093
+      ],
+      [
+       460927,
+       0.103
+      ],
+      [
+       768213,
+       0.113
+      ],
+      [
+       null,
+       0.123
+      ]
+     ],
+     "surcharge": {
+      "threshold": 1000000,
+      "rate": 0.01
+     },
+     "credit": {
+      "amount": 158
+     },
+     "source": "https://www.ftb.ca.gov/forms/2026/2026-540-tax-rate-schedules.pdf",
+     "payroll": [
+      {
+       "label": "California State Disability Insurance (employee, no wage cap)",
+       "rate": 0.013,
+       "wage_base": null,
+       "source": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/"
+      }
+     ],
+     "note": "Schedule X (single) of 2026; standard deduction $5,900 and personal exemption credit $158 from FTB Tax News October 2026 (2026 indexing). Mental Health Services (Behavioral Health Services) 1% on taxable income over $1,000,000 (R&TC s.17043, not re-read). SDI 1.3% of all wages since 2024 (SB 951), no cap."
+    },
+    "GA": {
+     "name": "Georgia",
+     "standard_deduction": 15000,
+     "brackets": [
+      [
+       null,
+       0.0499
+      ]
+     ],
+     "source": "https://dor.georgia.gov/taxes/important-tax-updates",
+     "note": "2026 flat 4.99% and a $15,000 single standard deduction (HB 463)."
+    },
+    "NC": {
+     "name": "North Carolina",
+     "standard_deduction": 12750,
+     "brackets": [
+      [
+       null,
+       0.0399
+      ]
+     ],
+     "source": "https://www.ncdor.gov/taxes-forms/individual-income-tax/tax-rate-schedules",
+     "note": "3.99% for tax years after 2025 (S.L. 2023-134); standard deduction $12,750 single (NCDOR page, which names tax year 2025)."
+    },
+    "IL": {
+     "name": "Illinois",
+     "exemption_by_agi": [
+      [
+       250000,
+       2925
+      ],
+      [
+       null,
+       0
+      ]
+     ],
+     "brackets": [
+      [
+       null,
+       0.0495
+      ]
+     ],
+     "source": "https://tax.illinois.gov/research/taxrates/income.html",
+     "note": "4.95% of net income. The $2,925 2026 exemption allowance is allowed up to $250,000 of AGI (stored note; amount not re-read)."
+    },
+    "MI": {
+     "name": "Michigan",
+     "exemption": 5900,
+     "brackets": [
+      [
+       null,
+       0.0425
+      ]
+     ],
+     "source": "https://www.michigan.gov/treasury/reference/taxpayer-notices/2026/04/15/425-income-tax-rate-for-individuals-and-fiduciaries-in-2026-tax-year",
+     "note": "4.25% for 2026 (Treasury notice of 15 April 2026); personal exemption $5,900 (stored note; page behind a bot block, not re-read)."
+    },
+    "OH": {
+     "name": "Ohio",
+     "exemption_by_agi": [
+      [
+       40000,
+       2400
+      ],
+      [
+       80000,
+       2150
+      ],
+      [
+       499999,
+       1900
+      ],
+      [
+       null,
+       0
+      ]
+     ],
+     "brackets": [
+      [
+       26050,
+       0.0
+      ],
+      [
+       null,
+       0.0275
+      ]
+     ],
+     "lump": {
+      "above": 26050,
+      "amount": 332
+     },
+     "source": "https://tax.ohio.gov/individual/who-must-file/whats-new",
+     "note": "2026 brackets (HB 96): nothing up to $26,050, then $332 plus 2.75% of the excess; exemption by modified AGI from the IT 1040 booklet (draft). School-district income taxes do not apply to the places here."
+    },
+    "VA": {
+     "name": "Virginia",
+     "standard_deduction": 8750,
+     "exemption": 930,
+     "brackets": [
+      [
+       3000,
+       0.02
+      ],
+      [
+       5000,
+       0.03
+      ],
+      [
+       17000,
+       0.05
+      ],
+      [
+       null,
+       0.0575
+      ]
+     ],
+     "source": "https://www.tax.virginia.gov/individual-income-tax-rates",
+     "note": "Va. Code 58.1-320 rates; standard deduction $8,750 and personal exemption $930 (stored note, Virginia Tax; page not readable)."
+    },
+    "MD": {
+     "name": "Maryland",
+     "standard_deduction": {
+      "pct_of_agi": 0.15,
+      "min": 1800,
+      "max": 3400
+     },
+     "exemption_by_agi": [
+      [
+       100000,
+       3200
+      ],
+      [
+       125000,
+       1600
+      ],
+      [
+       150000,
+       800
+      ],
+      [
+       null,
+       0
+      ]
+     ],
+     "brackets": [
+      [
+       1000,
+       0.02
+      ],
+      [
+       2000,
+       0.03
+      ],
+      [
+       3000,
+       0.04
+      ],
+      [
+       100000,
+       0.0475
+      ],
+      [
+       125000,
+       0.05
+      ],
+      [
+       150000,
+       0.0525
+      ],
+      [
+       250000,
+       0.055
+      ],
+      [
+       500000,
+       0.0575
+      ],
+      [
+       1000000,
+       0.0625
+      ],
+      [
+       null,
+       0.065
+      ]
+     ],
+     "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/md/state-payroll/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+     "note": "Schedule I single rates for 2026 (new 6.25% and 6.5% bands from $500,000). Exemption $3,200 cut to $1,600, $800, $0 above $100,000, $125,000, $150,000 of FAGI (Tax-General s.10-211(c)). Standard deduction 15% of income between a floor and a cap (s.10-217); the $3,400 cap is the stored note's 2026 figure and the $1,800 floor is the 2025 figure, neither re-read. FAMLI contributions begin in 2027, so none in 2026."
+    },
+    "DC": {
+     "name": "District of Columbia",
+     "standard_deduction": 15000,
+     "brackets": [
+      [
+       10000,
+       0.04
+      ],
+      [
+       40000,
+       0.06
+      ],
+      [
+       60000,
+       0.065
+      ],
+      [
+       250000,
+       0.085
+      ],
+      [
+       500000,
+       0.0925
+      ],
+      [
+       1000000,
+       0.0975
+      ],
+      [
+       null,
+       0.1075
+      ]
+     ],
+     "source": "https://otr.cfo.dc.gov/page/dc-individual-and-fiduciary-income-tax-rates",
+     "note": "Rates of Title 47, Chapter 18. For tax years 2026 to 2029 the District sets its own standard deduction, $15,000 for a single filer (OTR notice of 23 Nov 2026), not the federal $16,100. DC Paid Family Leave is employer-funded."
+    },
+    "MA": {
+     "name": "Massachusetts",
+     "exemption": 4400,
+     "deductions": [
+      {
+       "type": "fica_capped",
+       "cap": 2000
+      },
+      {
+       "type": "rent_share",
+       "rate": 0.5,
+       "cap": 4000
+      }
+     ],
+     "brackets": [
+      [
+       null,
+       0.05
+      ]
+     ],
+     "surcharge": {
+      "threshold": 1107750,
+      "rate": 0.04
+     },
+     "source": "https://www.mass.gov/info-details/massachusetts-tax-rates",
+     "payroll": [
+      {
+       "label": "Massachusetts Paid Family and Medical Leave (employee share, 0.18% family + 0.28% medical)",
+       "rate": 0.0046,
+       "wage_base": "social_security",
+       "source": "https://www.mass.gov/info-details/paid-family-and-medical-leave-employer-contribution-rates-and-calculator"
+      }
+     ],
+     "note": "5% on Part B wages less the exemption $4,400, the Social Security/Medicare deduction (up to $2,000) and half the rent up to $4,000 (M.G.L. c.62 s.3(B)(a)(9)); 4% surtax over $1,107,750. mass.gov blocks automated reads: the PFML figures were read through a search excerpt of the official page, the tax figures are the stored note's."
+    },
+    "CT": {
+     "name": "Connecticut",
+     "method": "ct",
+     "exemption": {
+      "amount": 15000,
+      "start": 30000,
+      "step": 1000
+     },
+     "brackets": [
+      [
+       10000,
+       0.02
+      ],
+      [
+       50000,
+       0.045
+      ],
+      [
+       100000,
+       0.055
+      ],
+      [
+       200000,
+       0.06
+      ],
+      [
+       250000,
+       0.065
+      ],
+      [
+       500000,
+       0.069
+      ],
+      [
+       null,
+       0.0699
+      ]
+     ],
+     "addback": [
+      [
+       56500,
+       0
+      ],
+      [
+       61500,
+       25
+      ],
+      [
+       66500,
+       50
+      ],
+      [
+       71500,
+       75
+      ],
+      [
+       76500,
+       100
+      ],
+      [
+       81500,
+       125
+      ],
+      [
+       86500,
+       150
+      ],
+      [
+       91500,
+       175
+      ],
+      [
+       96500,
+       200
+      ],
+      [
+       101500,
+       225
+      ],
+      [
+       null,
+       250
+      ]
+     ],
+     "recapture": [
+      [
+       105000,
+       0
+      ],
+      [
+       110000,
+       25
+      ],
+      [
+       115000,
+       50
+      ],
+      [
+       120000,
+       75
+      ],
+      [
+       125000,
+       100
+      ],
+      [
+       130000,
+       125
+      ],
+      [
+       135000,
+       150
+      ],
+      [
+       140000,
+       175
+      ],
+      [
+       145000,
+       200
+      ],
+      [
+       150000,
+       225
+      ],
+      [
+       200000,
+       250
+      ],
+      [
+       205000,
+       340
+      ],
+      [
+       210000,
+       430
+      ],
+      [
+       215000,
+       520
+      ],
+      [
+       220000,
+       610
+      ],
+      [
+       225000,
+       700
+      ],
+      [
+       230000,
+       790
+      ],
+      [
+       235000,
+       880
+      ],
+      [
+       240000,
+       970
+      ],
+      [
+       245000,
+       1060
+      ],
+      [
+       250000,
+       1150
+      ],
+      [
+       255000,
+       1240
+      ],
+      [
+       260000,
+       1330
+      ],
+      [
+       265000,
+       1420
+      ],
+      [
+       270000,
+       1510
+      ],
+      [
+       275000,
+       1600
+      ],
+      [
+       280000,
+       1690
+      ],
+      [
+       285000,
+       1780
+      ],
+      [
+       290000,
+       1870
+      ],
+      [
+       295000,
+       1960
+      ],
+      [
+       300000,
+       2050
+      ],
+      [
+       305000,
+       2140
+      ],
+      [
+       310000,
+       2230
+      ],
+      [
+       315000,
+       2320
+      ],
+      [
+       320000,
+       2410
+      ],
+      [
+       325000,
+       2500
+      ],
+      [
+       330000,
+       2590
+      ],
+      [
+       335000,
+       2680
+      ],
+      [
+       340000,
+       2770
+      ],
+      [
+       345000,
+       2860
+      ],
+      [
+       500000,
+       2950
+      ],
+      [
+       505000,
+       3000
+      ],
+      [
+       510000,
+       3050
+      ],
+      [
+       515000,
+       3100
+      ],
+      [
+       520000,
+       3150
+      ],
+      [
+       525000,
+       3200
+      ],
+      [
+       530000,
+       3250
+      ],
+      [
+       535000,
+       3300
+      ],
+      [
+       540000,
+       3350
+      ],
+      [
+       null,
+       3400
+      ]
+     ],
+     "credit": [
+      [
+       15000,
+       0.75
+      ],
+      [
+       18800,
+       0.6
+      ],
+      [
+       19300,
+       0.55
+      ],
+      [
+       19800,
+       0.5
+      ],
+      [
+       20300,
+       0.45
+      ],
+      [
+       20800,
+       0.4
+      ],
+      [
+       21300,
+       0.35
+      ],
+      [
+       21800,
+       0.3
+      ],
+      [
+       22300,
+       0.25
+      ],
+      [
+       25000,
+       0.2
+      ],
+      [
+       25500,
+       0.15
+      ],
+      [
+       26000,
+       0.14
+      ],
+      [
+       26500,
+       0.13
+      ],
+      [
+       31300,
+       0.12
+      ],
+      [
+       31800,
+       0.11
+      ],
+      [
+       32300,
+       0.1
+      ],
+      [
+       32800,
+       0.09
+      ],
+      [
+       33300,
+       0.08
+      ],
+      [
+       60000,
+       0.07
+      ],
+      [
+       60500,
+       0.06
+      ],
+      [
+       61000,
+       0.05
+      ],
+      [
+       61500,
+       0.04
+      ],
+      [
+       62000,
+       0.03
+      ],
+      [
+       62500,
+       0.02
+      ],
+      [
+       63000,
+       0.01
+      ],
+      [
+       null,
+       0.0
+      ]
+     ],
+     "source": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-1.pdf",
+     "payroll": [
+      {
+       "label": "Connecticut Paid Leave (employee, 0.5%)",
+       "rate": 0.005,
+       "wage_base": "social_security",
+       "source": "https://www.ctpaidleave.org/remit-contributions"
+      }
+     ],
+     "note": "TPG-211 (2026 withholding calculation rules), single column (code F): exemption $15,000 less $1,000 per $1,000 of AGI over $30,000; Table B rates; Table C 2% phase-out add-back from $56,500; Table D recapture from $105,000; Table E personal credit as a share of tax, nil from $63,000. The share of tax forgiven below $15,000 of AGI is not printed in the readable table, and tax there is nil after the exemption anyway."
+    },
+    "NJ": {
+     "name": "New Jersey",
+     "exemption": 1000,
+     "no_tax_at_or_below": 10000,
+     "deductions": [
+      {
+       "type": "rent_share",
+       "rate": 0.18,
+       "cap": 15000
+      }
+     ],
+     "brackets": [
+      [
+       20000,
+       0.014
+      ],
+      [
+       35000,
+       0.0175
+      ],
+      [
+       40000,
+       0.035
+      ],
+      [
+       75000,
+       0.05525
+      ],
+      [
+       500000,
+       0.0637
+      ],
+      [
+       1000000,
+       0.0897
+      ],
+      [
+       null,
+       0.1075
+      ]
+     ],
+     "source": "https://www.nj.gov/treasury/taxation/pdf/current/1040i.pdf",
+     "payroll": [
+      {
+       "label": "New Jersey unemployment insurance and workforce funds (employee, 0.3825% + 0.0425%)",
+       "rate": 0.00425,
+       "wage_base": 44800,
+       "source": "https://www.nj.gov/labor/ea/employer-services/rate-info/"
+      },
+      {
+       "label": "New Jersey Temporary Disability Insurance (employee)",
+       "rate": 0.0019,
+       "wage_base": 171100,
+       "source": "https://www.nj.gov/labor/ea/employer-services/rate-info/"
+      },
+      {
+       "label": "New Jersey Family Leave Insurance (employee)",
+       "rate": 0.0023,
+       "wage_base": 171100,
+       "source": "https://www.nj.gov/labor/ea/employer-services/rate-info/"
+      }
+     ],
+     "note": "2026 NJ-1040 Table A (single); $1,000 exemption; the tenant's property-tax deduction is 18% of rent up to $15,000 (Worksheet H). Income up to the $10,000 filing threshold owes nothing. Employee payroll rates and wage bases are the NJ Department of Labor's 2026 table. The property-tax credit option is not encoded."
+    },
+    "CO": {
+     "name": "Colorado",
+     "base": "federal_taxable",
+     "brackets": [
+      [
+       null,
+       0.044
+      ]
+     ],
+     "source": "https://tax.colorado.gov/sites/default/files/documents/DR_0104EP_2026.pdf",
+     "payroll": [
+      {
+       "label": "Colorado FAMLI (employee share, 0.44% of 0.88%)",
+       "rate": 0.0044,
+       "wage_base": "social_security",
+       "source": "https://famli.colorado.gov/employers"
+      }
+     ],
+     "note": "4.4% of federal taxable income for 2026 (DR 0104EP, stored note; the page is behind a bot block). FAMLI premium 0.88% to the Social Security wage base, the employee pays half."
+    },
+    "AZ": {
+     "name": "Arizona",
+     "standard_deduction": "federal",
+     "brackets": [
+      [
+       null,
+       0.025
+      ]
+     ],
+     "source": "https://www.azleg.gov/ars/43/01011.htm",
+     "note": "Flat 2.5% (A.R.S. 43-1011); the Arizona standard deduction follows the federal one (43-1041; ADOR's own 2026 figure unreadable). Sources are the stored note's."
+    },
+    "UT": {
+     "name": "Utah",
+     "brackets": [
+      [
+       null,
+       0.0445
+      ]
+     ],
+     "taxpayer_credit": {
+      "rate": 0.06,
+      "deduction_basis": 16100,
+      "phaseout_start": 18696,
+      "phaseout_rate": 0.013
+     },
+     "source": "https://files.tax.utah.gov/tax/forms/drafts/tc-40inst.pdf",
+     "note": "4.45% of Utah taxable income (SB 60, 2026). Taxpayer tax credit 6% of the federal standard deduction ($16,100), reduced by $0.013 per dollar of income over $18,696 (single, 2026); no tax at or below the federal standard deduction."
+    },
+    "OR": {
+     "name": "Oregon",
+     "standard_deduction": 2900,
+     "federal_tax_subtraction": [
+      [
+       125000,
+       8750
+      ],
+      [
+       130000,
+       7000
+      ],
+      [
+       135000,
+       5250
+      ],
+      [
+       140000,
+       3500
+      ],
+      [
+       145000,
+       1750
+      ],
+      [
+       null,
+       0
+      ]
+     ],
+     "rows": [
+      [
+       0,
+       0,
+       0.0475
+      ],
+      [
+       4550,
+       216,
+       0.0675
+      ],
+      [
+       11400,
+       678,
+       0.0875
+      ],
+      [
+       125000,
+       10618,
+       0.099
+      ]
+     ],
+     "credit": {
+      "amount": 260,
+      "agi_max": 100000
+     },
+     "source": "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-estimate_101-026_2026.pdf",
+     "payroll": [
+      {
+       "label": "Paid Leave Oregon (employee 60% of 1%)",
+       "rate": 0.006,
+       "wage_base": "social_security",
+       "source": "https://paidleave.oregon.gov/"
+      },
+      {
+       "label": "Oregon statewide transit tax (employee, 0.1%)",
+       "rate": 0.001,
+       "wage_base": null,
+       "source": "https://www.oregon.gov/dor/programs/businesses/Pages/statewide-transit-tax.aspx"
+      }
+     ],
+     "note": "Chart S 2026 (Pub. OR-ESTIMATE), standard deduction $2,900, personal exemption credit $260 (not above $100,000 of AGI; stored note), federal-income-tax subtraction up to $8,750 stepping to $0 at $145,000 of AGI (2026 withholding formulas, 150-206-436). The two payroll programs are the stored note's rates (Paid Leave Oregon 0.6% to the Social Security wage base; transit 0.1%)."
+    },
+    "WA": {
+     "name": "Washington",
+     "method": "none",
+     "source": "https://dor.wa.gov/taxes-rates/other-taxes/capital-gains-tax",
+     "payroll": [
+      {
+       "label": "WA Cares Fund premium (0.58%, no wage cap)",
+       "rate": 0.0058,
+       "wage_base": null,
+       "source": "https://wacaresfund.wa.gov/employers/"
+      },
+      {
+       "label": "Washington Paid Family and Medical Leave (employee 71.43% of 1.13%)",
+       "rate": 0.0113,
+       "wage_base": "social_security",
+       "source": "https://paidleave.wa.gov/paid-leave-premiums/",
+       "share": 0.7143
+      }
+     ],
+     "note": "No individual income tax on wages (the new tax on income over $1 million starts in 2028). WA Cares 0.58% of all wages; PFML 2026 premium 1.13% to the Social Security wage base, employee share 71.43% (stored note; the PFML page is not readable)."
+    },
+    "WI": {
+     "name": "Wisconsin",
+     "exemption": 700,
+     "standard_deduction": {
+      "amount": 13960,
+      "sliding": {
+       "to_income": 20119,
+       "rate": 0.12,
+       "offset": 20120,
+       "zero_at": 136453
+      }
+     },
+     "brackets": [
+      [
+       15110,
+       0.035
+      ],
+      [
+       51950,
+       0.044
+      ],
+      [
+       332720,
+       0.053
+      ],
+      [
+       null,
+       0.0765
+      ]
+     ],
+     "renter_credit": {
+      "rate": 0.12,
+      "rent_share": 0.2,
+      "cap": 2500
+     },
+     "source": "https://www.revenue.wi.gov/TaxForms2026/2026-Form1-ES-Inst.pdf",
+     "note": "2026 Form 1-ES schedule A and sliding standard deduction ($13,960 less 12% of income over $20,120, nil from $136,453), $700 exemption. School property tax credit for renters: 12% of the property tax equivalent (20% of rent, capped at $2,500), so at most $300 (stored note)."
+    },
+    "MN": {
+     "name": "Minnesota",
+     "standard_deduction": 15300,
+     "brackets": [
+      [
+       33310,
+       0.0535
+      ],
+      [
+       109430,
+       0.068
+      ],
+      [
+       203150,
+       0.0785
+      ],
+      [
+       null,
+       0.0985
+      ]
+     ],
+     "source": "https://www.revenue.state.mn.us/minnesota-income-tax-rates-and-brackets",
+     "payroll": [
+      {
+       "label": "Minnesota Paid Leave (employee share, 0.44% of 0.88%)",
+       "rate": 0.0044,
+       "wage_base": "social_security",
+       "source": "https://paidleave.mn.gov/"
+      }
+     ],
+     "note": "2026 single brackets (Minnesota Revenue); standard deduction $15,300 (stored note, not re-read); Paid Leave premium 0.88% to the Social Security wage base, the employee pays at most half (Minn. Stat. 268B.14)."
+    },
+    "ME": {
+     "name": "Maine",
+     "exemption": 5300,
+     "standard_deduction": {
+      "amount": 15700,
+      "linear_phaseout": {
+       "start": 102250,
+       "width": 75000
+      }
+     },
+     "rows": [
+      [
+       0,
+       0,
+       0.058
+      ],
+      [
+       27400,
+       1589,
+       0.0675
+      ],
+      [
+       64850,
+       4117,
+       0.0715
+      ]
+     ],
+     "surcharge": {
+      "threshold": 1000000,
+      "rate": 0.02
+     },
+     "source": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
+     "payroll": [
+      {
+       "label": "Maine Paid Family and Medical Leave (employee 50% of 1.0%)",
+       "rate": 0.005,
+       "wage_base": "social_security",
+       "source": "https://www.maine.gov/paidleave/docs/2026/employers/faq/employerFAQenglish.pdf"
+      }
+     ],
+     "note": "2026 single schedule, $5,300 exemption and $15,700 standard deduction (Maine Revenue Services, rate schedules revised 20 May 2026); the standard deduction is reduced over $102,250 of AGI by the share of $75,000 above it (36 M.R.S. 5124-C(2)); 2% surcharge on taxable income over $1,000,000. PFML rate from the stored note."
+    },
+    "RI": {
+     "name": "Rhode Island",
+     "standard_deduction": {
+      "amount": 11200,
+      "step_phaseout": {
+       "start": 261000,
+       "step": 7450,
+       "factors": [
+        1,
+        0.8,
+        0.6,
+        0.4,
+        0.2,
+        0
+       ]
+      }
+     },
+     "exemption": {
+      "amount": 5250,
+      "step_phaseout": {
+       "start": 261000,
+       "step": 7450,
+       "factors": [
+        1,
+        0.8,
+        0.6,
+        0.4,
+        0.2,
+        0
+       ]
+      }
+     },
+     "rows": [
+      [
+       0,
+       0,
+       0.0375
+      ],
+      [
+       82050,
+       3076.88,
+       0.0475
+      ],
+      [
+       186450,
+       8035.88,
+       0.0599
+      ]
+     ],
+     "source": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2026-11/2026%20Tax%20Rate%20and%20Worksheets_d.pdf",
+     "payroll": [
+      {
+       "label": "Rhode Island Temporary Disability Insurance (employee, 1.1% of the first $100,000)",
+       "rate": 0.011,
+       "wage_base": 100000,
+       "source": "https://dlt.ri.gov/press-releases/2026-tax-rates-unemployment-insurance-and-temporary-disability-insurance"
+      }
+     ],
+     "note": "2026 uniform rate schedule, standard deduction $11,200, exemption $5,250, both stepped down 20% per $7,450 over $261,000 (RI Division of Taxation 2026 worksheets). TDI rate and $100,000 wage base are the stored note's (page behind a bot block)."
+    },
+    "PA": {
+     "name": "Pennsylvania",
+     "brackets": [
+      [
+       null,
+       0.0307
+      ]
+     ],
+     "source": "https://www.revenue.pa.gov/TaxTypes/PIT/Pages/default.aspx",
+     "payroll": [
+      {
+       "label": "Pennsylvania unemployment compensation withholding (employee, 0.07%)",
+       "rate": 0.0007,
+       "wage_base": null,
+       "source": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/yearly-tax-highlights"
+      }
+     ],
+     "note": "Flat 3.07% of compensation with no deduction or exemption; employee unemployment-compensation withholding 0.07% of gross wages with no cap (PA L&I yearly tax highlights)."
+    }
+   },
+   "local_taxes": {
+    "nyc": {
+     "rows": [
+      [
+       0,
+       0,
+       0.03078
+      ],
+      [
+       12000,
+       369,
+       0.03762
+      ],
+      [
+       25000,
+       858,
+       0.03819
+      ],
+      [
+       50000,
+       1813,
+       0.03876
+      ]
+     ],
+     "fixed_credit": 62.5,
+     "fixed_credit_agi_max": 250000,
+     "rate_reduction_agi_max": 500000,
+     "rate_reduction": {
+      "low_rate": 0.00171,
+      "from": 12000,
+      "base": 21,
+      "rate": 0.00228
+     },
+     "note": "NYC resident tax rates and school tax reduction credit (Tax Law s.606(ggg): fixed $62.50 up to $250,000 of income, rate reduction up to $500,000), as printed in IT-2105-I."
+    }
+   },
+   "sources": {
+    "federal_income_tax": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+    "social_security": "https://www.irs.gov/publications/p15",
+    "medicare": "https://www.irs.gov/taxtopics/tc560"
+   }
+  }
+ },
+ "places": {
+  "us-albany": {
+   "state": "NY"
+  },
+  "us-great-neck": {
+   "state": "NY"
+  },
+  "us-nassau": {
+   "state": "NY"
+  },
+  "us-orange-ny": {
+   "state": "NY"
+  },
+  "us-rockland": {
+   "state": "NY"
+  },
+  "us-roslyn": {
+   "state": "NY"
+  },
+  "us-scarsdale": {
+   "state": "NY"
+  },
+  "us-suffolk": {
+   "state": "NY"
+  },
+  "us-westchester": {
+   "state": "NY"
+  },
+  "us-bronx": {
+   "state": "NY",
+   "local": [
+    {
+     "type": "nyc",
+     "label": "New York City resident income tax",
+     "source": "https://www.tax.ny.gov/pdf/current_forms/it/it2105i.pdf"
+    }
+   ]
+  },
+  "us-brooklyn": {
+   "state": "NY",
+   "local": [
+    {
+     "type": "nyc",
+     "label": "New York City resident income tax",
+     "source": "https://www.tax.ny.gov/pdf/current_forms/it/it2105i.pdf"
+    }
+   ]
+  },
+  "us-nyc-manhattan": {
+   "state": "NY",
+   "local": [
+    {
+     "type": "nyc",
+     "label": "New York City resident income tax",
+     "source": "https://www.tax.ny.gov/pdf/current_forms/it/it2105i.pdf"
+    }
+   ]
+  },
+  "us-queens": {
+   "state": "NY",
+   "local": [
+    {
+     "type": "nyc",
+     "label": "New York City resident income tax",
+     "source": "https://www.tax.ny.gov/pdf/current_forms/it/it2105i.pdf"
+    }
+   ]
+  },
+  "us-staten-island": {
+   "state": "NY",
+   "local": [
+    {
+     "type": "nyc",
+     "label": "New York City resident income tax",
+     "source": "https://www.tax.ny.gov/pdf/current_forms/it/it2105i.pdf"
+    }
+   ]
+  },
+  "us-atherton": {
+   "state": "CA"
+  },
+  "us-fairbanks-ranch": {
+   "state": "CA"
+  },
+  "us-los-altos-hills": {
+   "state": "CA"
+  },
+  "us-los-angeles": {
+   "state": "CA"
+  },
+  "us-monte-sereno": {
+   "state": "CA"
+  },
+  "us-mountain-view": {
+   "state": "CA"
+  },
+  "us-oakland": {
+   "state": "CA"
+  },
+  "us-palo-alto": {
+   "state": "CA"
+  },
+  "us-portola-valley": {
+   "state": "CA"
+  },
+  "us-rancho-santa-fe": {
+   "state": "CA"
+  },
+  "us-sacramento": {
+   "state": "CA"
+  },
+  "us-san-diego": {
+   "state": "CA"
+  },
+  "us-san-francisco": {
+   "state": "CA"
+  },
+  "us-san-jose": {
+   "state": "CA"
+  },
+  "us-saratoga": {
+   "state": "CA"
+  },
+  "us-atlanta": {
+   "state": "GA"
+  },
+  "us-austin": {
+   "state": "TX"
+  },
+  "us-dallas": {
+   "state": "TX"
+  },
+  "us-highland-park-tx": {
+   "state": "TX"
+  },
+  "us-houston": {
+   "state": "TX"
+  },
+  "us-lakeway": {
+   "state": "TX"
+  },
+  "us-san-antonio": {
+   "state": "TX"
+  },
+  "us-university-park-tx": {
+   "state": "TX"
+  },
+  "us-westlake-hills": {
+   "state": "TX"
+  },
+  "us-broward": {
+   "state": "FL"
+  },
+  "us-jacksonville": {
+   "state": "FL"
+  },
+  "us-miami": {
+   "state": "FL"
+  },
+  "us-orlando": {
+   "state": "FL"
+  },
+  "us-palmetto-bay": {
+   "state": "FL"
+  },
+  "us-pinecrest": {
+   "state": "FL"
+  },
+  "us-sarasota": {
+   "state": "FL"
+  },
+  "us-south-palm-beach": {
+   "state": "FL"
+  },
+  "us-tampa": {
+   "state": "FL"
+  },
+  "us-west-palm-beach": {
+   "state": "FL"
+  },
+  "us-las-vegas": {
+   "state": "NV"
+  },
+  "us-washington-dc": {
+   "state": "DC"
+  },
+  "us-baltimore": {
+   "state": "MD",
+   "local": [
+    {
+     "type": "taxable_share",
+     "label": "Baltimore City income tax",
+     "rate": 0.032,
+     "source": "https://dls.maryland.gov/pubs/prod/NoPblTabPDF/2026CountyLocalTaxRates.pdf"
+    }
+   ]
+  },
+  "us-potomac": {
+   "state": "MD",
+   "local": [
+    {
+     "type": "taxable_share",
+     "label": "Montgomery County income tax",
+     "rate": 0.032,
+     "source": "https://dls.maryland.gov/pubs/prod/NoPblTabPDF/2026CountyLocalTaxRates.pdf"
+    }
+   ]
+  },
+  "us-boston": {
+   "state": "MA",
+   "rent_annual": 29711
+  },
+  "us-lexington-ma": {
+   "state": "MA",
+   "rent_annual": 8000
+  },
+  "us-springfield-ma": {
+   "state": "MA",
+   "rent_annual": 8000
+  },
+  "us-wellesley": {
+   "state": "MA",
+   "rent_annual": 8000
+  },
+  "us-worcester": {
+   "state": "MA",
+   "rent_annual": 8000
+  },
+  "us-charlotte": {
+   "state": "NC"
+  },
+  "us-cherry-hill": {
+   "state": "NJ",
+   "rent_annual": 23760
+  },
+  "us-lakewood": {
+   "state": "NJ",
+   "rent_annual": 19800
+  },
+  "us-metrowest-nj": {
+   "state": "NJ",
+   "rent_annual": 21864
+  },
+  "us-short-hills": {
+   "state": "NJ",
+   "rent_annual": 21864
+  },
+  "us-middlesex-monmouth": {
+   "state": "NJ",
+   "rent_annual": 23736
+  },
+  "us-northern-nj": {
+   "state": "NJ",
+   "rent_annual": 26160
+  },
+  "us-tenafly": {
+   "state": "NJ",
+   "rent_annual": 36480
+  },
+  "us-cherry-hills": {
+   "state": "CO"
+  },
+  "us-highlands-ranch": {
+   "state": "CO"
+  },
+  "us-denver": {
+   "state": "CO",
+   "local": [
+    {
+     "type": "monthly_fee",
+     "label": "Denver Occupational Privilege Tax (employee)",
+     "monthly": 5.75,
+     "min_monthly_pay": 500,
+     "source": "https://www.denvergov.org/Government/Departments/Treasury/Business-Taxes/Tax-Guides/Tax-Guide-Topic-61-Occupational-Privilege-Tax-OPT"
+    }
+   ]
+  },
+  "us-chicago": {
+   "state": "IL"
+  },
+  "us-cincinnati": {
+   "state": "OH",
+   "local": [
+    {
+     "type": "wage_tax",
+     "label": "Cincinnati municipal income tax (1.8%)",
+     "rate": 0.018,
+     "source": "https://api.thefinder.tax.ohio.gov/finder/api/v1/tax-rates/downloads/Muni/OHMuniRateTable.csv"
+    }
+   ]
+  },
+  "us-cleveland": {
+   "state": "OH",
+   "local": [
+    {
+     "type": "wage_tax",
+     "label": "Cleveland municipal income tax (2.5%)",
+     "rate": 0.025,
+     "source": "https://api.thefinder.tax.ohio.gov/finder/api/v1/tax-rates/downloads/Muni/OHMuniRateTable.csv"
+    }
+   ]
+  },
+  "us-columbus": {
+   "state": "OH",
+   "local": [
+    {
+     "type": "wage_tax",
+     "label": "Columbus municipal income tax (2.5%)",
+     "rate": 0.025,
+     "source": "https://api.thefinder.tax.ohio.gov/finder/api/v1/tax-rates/downloads/Muni/OHMuniRateTable.csv"
+    }
+   ]
+  },
+  "us-detroit": {
+   "state": "MI",
+   "local": [
+    {
+     "type": "wage_tax_exempt",
+     "label": "Detroit resident income tax (2.4%, $600 exemption)",
+     "rate": 0.024,
+     "exemption": 600,
+     "source": "https://detroitmi.gov/departments/office-chief-financial-officer/ocfo-divisions/office-treasury/income-tax/income-tax-information"
+    }
+   ]
+  },
+  "us-fairfield-county": {
+   "state": "CT"
+  },
+  "us-hartford": {
+   "state": "CT"
+  },
+  "us-new-haven": {
+   "state": "CT"
+  },
+  "us-stamford": {
+   "state": "CT"
+  },
+  "us-fox-chapel": {
+   "state": "PA",
+   "local": [
+    {
+     "type": "wage_tax",
+     "label": "Fox Chapel earned income tax (0.5% municipality + 0.5% school district)",
+     "rate": 0.01,
+     "source": "https://apps.dced.pa.gov/munstats-public/ReportInformation2.aspx?report=EitWithCollector_Dyn&type=O"
+    },
+    {
+     "type": "fixed_if_pay_over",
+     "label": "Local services tax",
+     "amount": 52,
+     "pay_from": 12000,
+     "source": "https://apps.dced.pa.gov/munstats-public/ReportInformation2.aspx?report=EitWithCollector_Dyn&type=O"
+    }
+   ]
+  },
+  "us-philadelphia": {
+   "state": "PA",
+   "local": [
+    {
+     "type": "wage_tax",
+     "label": "Philadelphia wage tax (3.74% to June, 3.735% from July 2026)",
+     "rate": 0.037375,
+     "source": "https://www.phila.gov/services/payments-assistance-taxes/taxes/income-taxes/earnings-tax-employees/"
+    }
+   ]
+  },
+  "us-pittsburgh": {
+   "state": "PA",
+   "local": [
+    {
+     "type": "wage_tax",
+     "label": "Pittsburgh earned income tax (1% city + 2% school district)",
+     "rate": 0.03,
+     "source": "https://apps.dced.pa.gov/munstats-public/ReportInformation2.aspx?report=EitWithCollector_Dyn&type=O"
+    },
+    {
+     "type": "fixed_if_pay_over",
+     "label": "Local services tax",
+     "amount": 52,
+     "pay_from": 12000,
+     "source": "https://apps.dced.pa.gov/munstats-public/ReportInformation2.aspx?report=EitWithCollector_Dyn&type=O"
+    }
+   ]
+  },
+  "us-upper-st-clair": {
+   "state": "PA",
+   "local": [
+    {
+     "type": "wage_tax",
+     "label": "Upper St. Clair earned income tax (0.8% municipality + 0.5% school district)",
+     "rate": 0.013,
+     "source": "https://apps.dced.pa.gov/munstats-public/ReportInformation2.aspx?report=EitWithCollector_Dyn&type=O"
+    },
+    {
+     "type": "fixed_if_pay_over",
+     "label": "Local services tax",
+     "amount": 52,
+     "pay_from": 12000,
+     "source": "https://apps.dced.pa.gov/munstats-public/ReportInformation2.aspx?report=EitWithCollector_Dyn&type=O"
+    }
+   ]
+  },
+  "us-great-falls": {
+   "state": "VA"
+  },
+  "us-mclean": {
+   "state": "VA"
+  },
+  "us-lake-oswego": {
+   "state": "OR",
+   "local": [
+    {
+     "type": "bands_over_taxable",
+     "label": "Metro Supportive Housing Services tax (1% over $128,000)",
+     "bands": [
+      [
+       128000,
+       0.0
+      ],
+      [
+       null,
+       0.01
+      ]
+     ],
+     "source": "https://www.oregonmetro.gov/tools-partners/guides-and-tools/supportive-housing-services"
+    }
+   ]
+  },
+  "us-west-linn": {
+   "state": "OR",
+   "local": [
+    {
+     "type": "bands_over_taxable",
+     "label": "Metro Supportive Housing Services tax (1% over $128,000)",
+     "bands": [
+      [
+       128000,
+       0.0
+      ],
+      [
+       null,
+       0.01
+      ]
+     ],
+     "source": "https://www.oregonmetro.gov/tools-partners/guides-and-tools/supportive-housing-services"
+    }
+   ]
+  },
+  "us-portland": {
+   "state": "OR",
+   "local": [
+    {
+     "type": "bands_over_taxable",
+     "label": "Metro Supportive Housing Services tax (1% over $128,000)",
+     "bands": [
+      [
+       128000,
+       0.0
+      ],
+      [
+       null,
+       0.01
+      ]
+     ],
+     "source": "https://www.oregonmetro.gov/tools-partners/guides-and-tools/supportive-housing-services"
+    },
+    {
+     "type": "bands_over_taxable",
+     "label": "Multnomah County Preschool for All tax (1.5% over $125,000, 3% over $250,000)",
+     "bands": [
+      [
+       125000,
+       0.0
+      ],
+      [
+       250000,
+       0.015
+      ],
+      [
+       null,
+       0.03
+      ]
+     ],
+     "source": "https://multco.us/preschool-all-tax"
+    },
+    {
+     "type": "flat_if_taxable_over",
+     "label": "Portland Arts Education Tax",
+     "amount": 50,
+     "over": 20000,
+     "source": "https://www.portland.gov/revenue/arts-tax"
+    }
+   ]
+  },
+  "us-mercer-island": {
+   "state": "WA"
+  },
+  "us-sammamish": {
+   "state": "WA"
+  },
+  "us-seattle": {
+   "state": "WA"
+  },
+  "us-milwaukee": {
+   "state": "WI",
+   "rent_annual": 12708
+  },
+  "us-minneapolis": {
+   "state": "MN"
+  },
+  "us-portland-me": {
+   "state": "ME"
+  },
+  "us-providence": {
+   "state": "RI"
+  },
+  "us-salt-lake-city": {
+   "state": "UT"
+  },
+  "us-phoenix": {
+   "state": "AZ"
+  },
+  "us-tucson": {
+   "state": "AZ"
+  }
+ }
+}

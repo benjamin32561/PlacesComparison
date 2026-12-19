@@ -1,0 +1,33 @@
+{
+ "country": "Denmark",
+ "currency": "DKK",
+ "year": "2026",
+ "note": "Income year 2026 (calendar year), single employee aged 27, full-time, not a member of the Folkekirke (so no church tax; the stored cells use that person). Order of the law: the employee's ATP share comes off first (it is not taxable income and not subject to AM-bidrag), then AM-bidrag 8% gives the personal income; the employment deduction and the job deduction (both on the AM-liable pay) give the taxable income. Municipal tax is charged on taxable income above the personal allowance; bundskat on personal income above it; mellemskat, topskat and toptopskat on personal income above their limits. The tax ceiling (skatteloft) of 44.57% on municipal + bund + mellem tax is applied by cutting the mellemskat rate, as the state-tax reduction does. B is the employee's third of the ATP contribution (DKK 99 a month for a full-time employee) into ATP Livslang Pension; the AM-bidrag ATP itself withholds out of it is not counted again. Health care is tax-funded: no income-based health payment, so health is not a layer.",
+ "years": {
+  "2026": {
+   "am_rate": 0.08,
+   "atp_employee_monthly": 99,
+   "personal_allowance": 54100,
+   "bund_rate": 0.1201,
+   "mellem": {"rate": 0.075, "from": 641200},
+   "top": {"rate": 0.075, "from": 777900},
+   "toptop": {"rate": 0.05, "from": 2592700},
+   "tax_ceiling": 0.4457,
+   "employment_deduction": {"rate": 0.1275, "max": 63300},
+   "job_deduction": {"rate": 0.045, "from": 235200, "max": 3100},
+   "sources": {
+    "state_tax": "https://skat.dk/hjaelp/bundskat-mellemskat-topskat-og-toptopskat",
+    "limits": "https://themis.dk/synopsis/docs/Oversigt_over_beloebsgraenser_2026_.html",
+    "personal_tax_act": "https://svmn.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/personskatteloven",
+    "municipal": "https://skm.dk/tal-og-metode/satser/statistik-i-kommunerne/kommuneskatteprocenter-og-grundskyldspromiller-top-20-2026",
+    "atp": "https://www.borger.dk/pension-og-efterloen/atp-livslang-pension-oversigt/atp-bidraget/atp-satser-for-privat-virksomhed"
+   }
+  }
+ },
+ "places": {
+  "dk-copenhagen": {"municipality": "København", "municipal_rate": 0.2339},
+  "dk-charlottenlund": {"municipality": "Gentofte", "municipal_rate": 0.2414},
+  "dk-holte": {"municipality": "Rudersdal", "municipal_rate": 0.2347},
+  "dk-vedbaek": {"municipality": "Rudersdal", "municipal_rate": 0.2347}
+ }
+}

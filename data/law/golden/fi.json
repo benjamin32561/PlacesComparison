@@ -1,0 +1,15 @@
+{
+ "note": "Cases the Finland income-law module must reproduce, in EUR, each with where the expected amounts come from.",
+ "cases": [
+  {"place": "fi-helsinki", "gross": 165669.66, "A": 54185.89, "B": 12093.89, "health": 3106.72,
+   "source": "The stored, sourced $180,000 figure (local_value A EUR 57,292.61, B 12,093.89; Verohallinto withholding decision 2026, Finlex 1012/2025 municipal rates, veronmaksajat.fi state scale 2026), read 2026-12-19. The stored A includes the two sickness-insurance contributions (medical-care 1.10% of taxable income 149,893.42 = 1,648.83; sickness allowance 0.88% of wages = 1,457.89), so golden A = 57,292.61 - 3,106.72 and golden health = 3,106.72. The stored healthcare cell says 3,280.26 (it takes the 1.10% on wages instead of taxable income); the law charges it on taxable income, so golden health follows the law."},
+  {"place": "fi-westend", "gross": 165669.66, "A": 54185.89, "B": 12093.89, "health": 3106.72,
+   "source": "The stored, sourced $180,000 figure (Espoo 5.30%, same as Helsinki; local_value A EUR 57,292.61), same split as fi-helsinki, read 2026-12-19."},
+  {"place": "fi-kauniainen", "gross": 165669.66, "A": 53286.53, "B": 12093.89, "health": 3106.72,
+   "source": "The stored, sourced $180,000 figure (Kauniainen 4.70%; local_value A EUR 56,393.25 less health 3,106.72), read 2026-12-19."},
+  {"place": "fi-helsinki", "gross": 40000, "A": 4695.36, "B": 2920, "health": 743.84,
+   "source": "Worked by hand from the Verohallinto 2026 decision and the 2026 state scale (no official calculator or worked example was reachable): TyEL 2,920, unemployment 356, sickness allowance 352; pure earned income 35,622; no basic deduction left; state tax 5,708.96 less credit 3,430 - 0.02 x 622 = 3,417.56 = 2,291.39; municipal 5.30% = 1,887.97; medical-care 1.10% = 391.84; Yle 160."},
+  {"place": "fi-helsinki", "gross": 17000, "A": 151.3, "B": 1241, "health": 0,
+   "source": "Worked by hand from the Verohallinto 2026 decision (no official example reachable): wages below 17,255 EUR carry no sickness-allowance contribution; the earned-income credit (3,060) wipes out state and municipal tax and the medical-care contribution; only unemployment insurance 151.30 (A) and TyEL 1,241 (B) remain."}
+ ]
+}

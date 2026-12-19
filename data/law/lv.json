@@ -1,0 +1,24 @@
+{
+ "country": "Latvia",
+ "currency": "EUR",
+ "year": "2026",
+ "note": "Calendar tax year 2026. Resident employee, age 27, no children, employed all year in twelve equal salaries, with the untaxed minimum claimed from the one employer. A = income tax + the employee's 10.5% state social insurance contribution without its 0.5-point health share + the solidarity tax the employee bears on pay above the EUR 105,300 contribution ceiling. health = the health share of the contribution (0.5% of pay up to the ceiling); the project's stored A includes it, so the golden A is the stored A minus it. The untaxed minimum for 2026 is EUR 550 a month (EUR 6,600 a year; Law on Personal Income Tax, transitional rule 197, confirmed by the VID page 'Neapliekamais minimums', updated 28.07.2026): it rises to EUR 570 only from 2027, although article 12 of the consolidated text already shows EUR 570. Income tax: 25.5% on taxable income up to the ceiling, 33% above it, and a 3% surcharge on taxable income above EUR 200,000. The employer's 23.59% contribution is excluded. B has no lines: the II-pillar 6% is a share of the contributions already paid, not an extra employee payment. Riga has no municipal income tax; no place needs parameters.",
+ "years": {
+  "2026": {
+   "social_ceiling": 105300,
+   "social_rate": 0.105,
+   "health_rate": 0.005,
+   "untaxed_minimum_monthly": 550,
+   "income_tax_rates": [0.255, 0.33],
+   "surcharge": {"threshold": 200000, "rate": 0.03},
+   "sources": {
+    "income_tax": "https://likumi.lv/ta/id/56880-par-iedzivotaju-ienakuma-nodokli",
+    "untaxed_minimum": "https://www.vid.gov.lv/lv/neapliekamais-minimums",
+    "social_insurance": "https://likumi.lv/ta/id/45466-par-valsts-socialo-apdrosinasanu",
+    "solidarity_tax": "https://likumi.lv/ta/id/278636-solidaritates-nodokla-likums",
+    "health_share": "https://likumi.lv/ta/id/45466-par-valsts-socialo-apdrosinasanu"
+   }
+  }
+ },
+ "places": {}
+}

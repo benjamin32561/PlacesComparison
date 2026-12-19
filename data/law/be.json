@@ -1,0 +1,47 @@
+{
+ "country": "Belgium",
+ "currency": "EUR",
+ "year": "2026",
+ "note": "Income year 2026 (exercice d'imposition 2027), the year the stored notes use. A single white-collar employee paid evenly over the year. Federal income tax on the 2026 scale with the tax-free amount raised for exercice 2027; 30% flat professional-expense allowance capped at 6,070; the federal tax is reduced by the regional autonomy factor and each region adds its surcharge on that reduced tax; the commune adds its percentage on federal plus regional tax (CIR art. 466). Employee social security (ONSS) 13.07% of gross pay with no ceiling, reduced by the social work bonus (bonus à l'emploi) at low pay; the special social security contribution is a fixed schedule on quarterly pay. A is income tax + ONSS (without its health-care share) + special social security contribution + municipal tax. health is the ONSS health-care insurance share, 3.55% of gross pay; the stored healthcare cell says it is already inside the stored A, so golden A is stored A minus it. B is 0: no statute makes an employee pay into a supplementary pension. The work bonus uses the table in force from 1 September 2026 for the whole year (the January to June table is not on the ONSS page read). The fiscal work bonus (a withholding-tax reduction), and the other low-income and family reductions, are not modelled.",
+ "years": {
+  "2026": {
+   "onss": {"pensions": 0.075, "health_care": 0.0355, "sickness_benefit": 0.0115, "unemployment": 0.0087},
+   "work_bonus": {
+    "months": 12,
+    "volet_a": {"base": 127.54, "full_until": 2937.93, "end": 3403.62, "slope": 0.2739},
+    "volet_b": {"base": 171.99, "full_until": 2300.62, "end": 2937.93, "slope": 0.2699}
+   },
+   "expenses": {"rate": 0.30, "maximum": 6070},
+   "federal_bands": [[16720, 0.25], [29510, 0.40], [51070, 0.45], [null, 0.50]],
+   "tax_free_amount": 11550,
+   "tax_free_rate": 0.25,
+   "autonomy_factor": 0.24957,
+   "regional_rates": {"flanders": 0.33257, "wallonia": 0.33257, "brussels": 0.32591},
+   "special_contribution_quarterly": [
+    {"from": 5836.14, "base": 0.0, "rate": 0.0422},
+    {"from": 6570.54, "base": 30.99, "rate": 0.011},
+    {"from": 11211.0, "base": 82.05, "rate": 0.0338},
+    {"from": 12300.0, "base": 118.83, "rate": 0.011},
+    {"from": 18116.46, "base": 182.82, "rate": 0.0}
+   ],
+   "sources": {
+    "onss": "https://www.socialsecurity.be/employer/instructions/dmfa/fr/latest/instructions/socialsecuritycontributions/contributions.html",
+    "work_bonus": "https://www.socialsecurity.be/employer/instructions/dmfa/fr/latest/instructions/deductions/workers_reductions/workbonus.html",
+    "special_contribution": "https://www.socialsecurity.be/employer/instructions/dmfa/fr/latest/instructions/special_contributions/other_specialcontributions/specialsocialsecuritycontribution.html",
+    "expenses": "https://fin.belgium.be/nl/particulieren/belastingaangifte/inkomsten/beroepsinkomen",
+    "income_tax": "https://www.wikifin.be/fr/impots-emploi-et-revenus/declaration-dimpots/comment-est-calcule-votre-impot",
+    "tax_free_amount": "https://www.wikifin.be/fr/impots-emploi-et-revenus/declaration-dimpots/comment-est-calcule-votre-impot",
+    "autonomy_factor": "https://news.belgium.be/fr/fixation-du-facteur-dautonomie-definitif-dans-le-cadre-de-la-loi-relative-au-financement-des",
+    "regional_surcharge": "https://fin.belgium.be/fr/particuliers/declaration-impot/revenus/taux-imposition",
+    "brussels_surcharge": "https://www.brupartners.brussels/sites/default/files/advices/a-2026-025-brupartners-fr.pdf",
+    "municipal_tax": "https://fin.belgium.be/sites/default/files/media/documents/taux-taxe-communale-2026.pdf"
+   }
+  }
+ },
+ "places": {
+  "be-antwerp": {"region": "flanders", "municipal_rate": 0.07},
+  "be-brussels": {"region": "brussels", "municipal_rate": 0.075},
+  "be-lasne": {"region": "wallonia", "municipal_rate": 0.058},
+  "be-rhode-saint-genese": {"region": "flanders", "municipal_rate": 0.06}
+ }
+}

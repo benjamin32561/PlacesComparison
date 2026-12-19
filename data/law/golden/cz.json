@@ -1,0 +1,13 @@
+{
+ "note": "Cases the Czech income-law module must reproduce, in CZK, each with where the expected amounts come from. A here is income tax plus employee social insurance WITHOUT the health insurance, which is its own layer (the stored tax cell A_usd includes it).",
+ "cases": [
+  {"place": "cz-prague", "gross": 4039920.0, "A": 924194.0, "B": 0.0, "health": 181800.0,
+   "source": "The stored, sourced $180,000 figures (gross CZK 4,039,920 = $180,000 x 22.444; zakon 586/1992 par. 16 and 35ba, 589/1992 par. 7, CSSZ 2026 figures, VZP rounding rule), read 2026-12-19. Stored A CZK 1,105,994 includes the employee health insurance of CZK 181,800 as the A note computes it (monthly: 13.5% of 336,660 = 45,449.10 rounded up to 45,450, a third = 15,150, times 12), so golden A = 1,105,994 - 181,800 = 924,194 (income tax 757,313 + social 166,881). Golden health is CZK 181,800, not the stored healthcare cell's CZK 181,796.40 (4.5% of gross with no monthly rounding): the law rounds the premium up each month."},
+  {"place": "cz-horomerice", "gross": 4039920.0, "A": 924194.0, "B": 0.0, "health": 181800.0,
+   "source": "Stored figures as for cz-prague (national law, no municipal income tax), read 2026-12-19."},
+  {"place": "cz-nebusice", "gross": 4039920.0, "A": 924194.0, "B": 0.0, "health": 181800.0,
+   "source": "Stored figures as for cz-prague (national law, no municipal income tax), read 2026-12-19."},
+  {"place": "cz-prague", "gross": 1200000.0, "A": 234360.0, "B": 0.0, "health": 54000.0,
+   "source": "Hand computation from the statutes, not an official calculator (none was reachable): CZK 100,000 a month, below the social cap: social 7.1% = 7,100 x 12 = 85,200; health 13.5% = 13,500, third 4,500 x 12 = 54,000; income tax 15% x 1,200,000 = 180,000 less the 30,840 credit = 149,160 (the 23% band starts at CZK 1,762,812); A = 149,160 + 85,200."}
+ ]
+}

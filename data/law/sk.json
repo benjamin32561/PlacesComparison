@@ -1,0 +1,25 @@
+{
+ "country": "Slovakia",
+ "currency": "EUR",
+ "year": "2026",
+ "note": "Calendar tax year 2026. Employee, resident, single, age 27, no children, whole year, pay spread evenly over twelve months. A is income tax plus employee social insurance (sickness 1.4%, old-age 4%, disability 3%, unemployment 1% = 9.4%) on pay up to the monthly maximum assessment base EUR 16,764. Income tax: the employee's social and health contributions are deducted from pay to give the tax base; the tax-free part of the base is 21 times the subsistence minimum (EUR 284.13 a month, in force on 1 January 2026) up to a base of 91.8 times it, and above that 51.6 times it less one third of the base, never below zero; the bands are 19% to 154.8 times, 25% to 212.4 times, 30% to 264 times and 35% above, all multiples of the subsistence minimum (the 30% and 35% bands are new for 2026). health is the 5% employee health insurance on the whole pay, no cap. There is no municipal income tax. B is zero: the second pillar is paid out of the old-age contribution already counted, the employee pays nothing extra, so the module has no B lines. Contributions are applied to the year as twelve equal months and not rounded to the cent; the low-income health minimum and deductible item are not modelled (the person earns well above them).",
+ "years": {
+  "2026": {
+   "subsistence_minimum_monthly": 284.13,
+   "bands_in_subsistence_minimums": [[154.8, 0.19], [212.4, 0.25], [264, 0.30], [null, 0.35]],
+   "tax_free": {"low_to": 91.8, "low_multiple": 21.0, "high_multiple": 51.6, "high_divisor": 3},
+   "social": {
+    "rates": {"sickness": 0.014, "old_age": 0.04, "disability": 0.03, "unemployment": 0.01},
+    "max_base_monthly": 16764
+   },
+   "health": {"employee_rate": 0.05},
+   "sources": {
+    "income_tax": "https://static.slov-lex.sk/static/SK/ZZ/2003/595/20260101.html",
+    "subsistence_minimum": "https://mpsvr.sk/sk/rodina-socialna-pomoc/hmotna-nudza/zivotne-minimum/vyska-zivotneho-minima-od-1-jula-2025.html",
+    "social": "https://socpoist.sk/socialne-poistenie/platenie-poistneho/tabulky-platenia-poistneho/tabulky-platenia-poistneho-od-1-6",
+    "health": "https://static.slov-lex.sk/static/SK/ZZ/2004/580/20260101.html"
+   }
+  }
+ },
+ "places": {}
+}

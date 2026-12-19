@@ -1,0 +1,11 @@
+{
+ "note": "Cases the Israeli income-law module must reproduce, in ILS, each with where the expected amounts come from. A here is income tax plus employee Bituach Leumi WITHOUT the health tax, which is its own layer (the stored tax cell A_usd includes it).",
+ "cases": [
+  {"place": "il-tel-aviv", "gross": 592020.0, "A": 189826.21, "B": 9913.68,
+   "source": "The stored, sourced $180,000 figures (gross ILS 592,020 = 49,335 a month), read 2026-12-09, with two changes: the health tax (ILS 28,814.18) is split out of the stored A of ILS 218,022.40, and the section 45A pension credit is 35% of ILS 8,148 (7% of the ILS 9,700 qualifying monthly pay, Kol Zchut / Tax Authority 2026 booklet), not 35% of the whole ILS 9,913.68 deposit, so income tax is ILS 153,894.00 (stored: 153,276.01). Bituach Leumi ILS 35,932.21 (BTL employee rates)."},
+  {"place": "il-savyon", "gross": 592020.0, "A": 189826.21, "B": 9913.68, "health": 28814.18,
+   "source": "Stored B (ILS 9,913.68) and health (ILS 28,814.18, BTL health-insurance rates) read 2026-12-10; A as for Tel Aviv: stored ILS 218,022.40 less health, plus ILS 617.99 for the capped pension credit."},
+  {"place": "il-tel-aviv", "gross": 180000.0, "A": 23097.01, "B": 9913.68, "health": 7512.74,
+   "source": "Kol Zchut worked example of a ILS 15,000/month employee (https://www.kolzchut.org.il/he/%D7%9E%D7%93%D7%A8%D7%92%D7%95%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94 and the pension-credit page): bracket tax on the annual bands ILS 25,392.00 (the page's monthly figure, 2,115.66 x 12 = 25,387.92, differs by ILS 4.08 through monthly rounding), less 2.25 credit points ILS 6,534 and the pension credit 35% x 8,148 = ILS 2,851.80 (the page's own example) = ILS 16,006.20; Bituach Leumi 1.04% x 92,436 + 7% x 87,564 = ILS 7,090.81; health 3.23% x 92,436 + 5.17% x 87,564 = ILS 7,512.74 (BTL rates). B = 6% x ILS 13,769 x 12 = ILS 9,913.68."}
+ ]
+}

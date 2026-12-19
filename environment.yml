@@ -1,0 +1,9 @@
+name: places
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - fastapi
+  - uvicorn
+  - pytest   # the two API guards (api/tests)
+  - httpx    # FastAPI TestClient

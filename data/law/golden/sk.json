@@ -1,0 +1,11 @@
+{
+ "note": "Cases the Slovak income-law module must reproduce, in EUR, each with where the expected amounts come from. A here is income tax plus employee social insurance WITHOUT the health insurance, which is its own layer (the stored tax cell A_usd includes it).",
+ "cases": [
+  {"place": "sk-bratislava", "gross": 165669.66, "A": 55800.60, "B": 0.0, "health": 8283.48,
+   "source": "The stored, sourced $180,000 figures (gross EUR 165,669.66 = $180,000 x 0.920387; zakon 595/2003, 580/2004, Socialna poistovna 2026 tables, MPSVR subsistence minimum EUR 284.13), read 2026-12-19. Stored A EUR 64,084.08 includes the 5% health insurance (EUR 8,283.48, 'already inside A; shown here, never added'), so golden A = 64,084.08 - 8,283.48 = 55,800.60 (social EUR 15,572.95 + income tax EUR 40,227.65); golden health is the stored public_annual EUR 8,283.48. B = 0 as stored."},
+  {"place": "sk-bratislava", "gross": 30000.0, "A": 6565.52, "B": 0.0, "health": 1500.0,
+   "source": "Hand computation from the statutes, not an official calculator (none was reachable): social 9.4% = 2,820.00 (monthly pay 2,500, under the 16,764 cap); health 5% = 1,500.00; base 30,000 - 2,820 - 1,500 = 25,680, below 91.8 x 284.13 = 26,083.13 so the tax-free part is 21 x 284.13 = 5,966.73; tax 19% x 19,713.27 = 3,745.52; A = 3,745.52 + 2,820.00."},
+  {"place": "sk-bratislava", "gross": 250000.0, "A": 86009.39, "B": 0.0, "health": 12500.0,
+   "source": "Hand computation from the statutes, above the social cap (monthly pay 20,833.33 against 16,764): social 9.4% x 201,168 = 18,909.79; health 5% x 250,000 = 12,500.00; base 218,590.21; tax-free part 0 (51.6 x 284.13 = 14,661.11 is less than a third of the base); tax 19% x 43,983.32 + 25% x 16,365.89 + 30% x 14,661.11 + 35% x 143,579.89 = 67,099.60; A = 67,099.60 + 18,909.79."}
+ ]
+}

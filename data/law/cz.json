@@ -1,0 +1,26 @@
+{
+ "country": "Czechia",
+ "currency": "CZK",
+ "year": "2026",
+ "note": "Calendar tax year 2026. Employee, single, age 27, no children, whole year, pay spread evenly over twelve months. A is income tax (15% up to 36 times the 2026 average wage CZK 48,967, 23% above, on the gross rounded down to CZK 100, less the CZK 30,840 basic taxpayer credit, rounded up to whole crowns; the super-gross wage is abolished and employee insurance is not deductible) plus employee social insurance (7.1%: 6.5% pension and 0.6% sickness) on pay up to 48 times the average wage CZK 2,350,416 a year, charged monthly, each month rounded up to whole crowns, the yearly cap applied as a running total. health is the employee's one third of the 13.5% health insurance, charged monthly on the whole pay with no cap: the 13.5% is rounded up to whole crowns each month and the employee's third is rounded up. There is no municipal income tax. B is zero: Czechia has no mandatory employee contribution to a personal pension account (supplementary pension savings are voluntary), so the module has no B lines.",
+ "years": {
+  "2026": {
+   "average_wage": 48967,
+   "income_tax": {
+    "base_rounding": 100,
+    "bands_in_average_wages": [[36, 0.15], [null, 0.23]],
+    "basic_credit": 30840
+   },
+   "social": {"employee_rate": 0.071, "max_base_in_average_wages": 48},
+   "health": {"total_rate": 0.135, "employee_share": 3},
+   "sources": {
+    "income_tax": "https://www.zakonyprolidi.cz/cs/1992-586#p16",
+    "credit": "https://www.zakonyprolidi.cz/cs/1992-586#p35ba",
+    "social": "https://www.zakonyprolidi.cz/cs/1992-589#p7",
+    "social_cap": "https://www.cssz.gov.cz/-/prehled-nejdulezitejsich-udaju-pro-socialni-zabezpeceni-v-roce-2026",
+    "health": "https://www.vzp.cz/platci/informace/zamestnavatel/splatnost-a-dalsi-zasady-pro-platbu-pojistneho/jakym-zpusobem-se-plati-pojistne-na-zdravotni-pojisteni"
+   }
+  }
+ },
+ "places": {}
+}

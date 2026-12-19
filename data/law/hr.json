@@ -1,0 +1,24 @@
+{
+ "country": "Croatia",
+ "currency": "EUR",
+ "year": "2026",
+ "note": "Calendar year 2026, in euro. Resident employee aged 27 (born 1999), employed all year. Income tax is the annual tax of Zakon o porezu na dohodak: salary minus the employee's pension contributions (pillars I and II) minus the basic personal allowance (EUR 600 a month), taxed at the city's lower rate up to EUR 60,000 and its higher rate above (art. 19, 19.a); a person aged 26 to 30 gets 50% off the tax on the part of the base taxed at the lower rate (art. 46(2)). Pension contributions are charged on the monthly pay held between the minimum base (EUR 757.34, 0.38 x the average wage, Zakon o doprinosima art. 200(3) and Naredba NN 150/2025 art. 3, for full-time work) and the maximum base (EUR 11,958); year treated as twelve equal months: pillar I (generational solidarity) 15% goes to A, pillar II (individual capitalised savings, compulsory for those first insured after 2001 and under 40) 5% is B. Health insurance (16.5%) is paid by the employer only: no health layer. No local surtax (abolished 2024).",
+ "years": {
+  "2026": {
+   "personal_allowance_monthly": 600,
+   "lower_rate_limit": 60000,
+   "youth_reduction": {"age": 27, "bands": [[25, 1.0], [30, 0.5]]},
+   "pension": {"min_monthly_base": 757.34, "max_monthly_base": 11958, "pillar_1_rate": 0.15, "pillar_2_rate": 0.05},
+   "sources": {
+    "income_tax": "https://www.zakon.hr/z/85/Zakon-o-porezu-na-dohodak",
+    "city_rates": "https://porezna-uprava.gov.hr/hr/stope-godisnjeg-poreza-na-dohodak-za-2026-godinu/8166",
+    "pension": "https://www.zakon.hr/z/365/Zakon-o-doprinosima",
+    "min_max_base": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2025_12_150_2237.html",
+    "pillar_2": "https://regos.hr/app/uploads/2026/06/Clanstvo-u-obveznom-mirovinskom-fondu.pdf"
+   }
+  }
+ },
+ "places": {
+  "hr-zagreb": {"lower_rate": 0.23, "higher_rate": 0.33}
+ }
+}

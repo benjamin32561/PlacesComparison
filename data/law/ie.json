@@ -1,0 +1,32 @@
+{
+ "country": "Ireland",
+ "currency": "EUR",
+ "year": "2026",
+ "note": "Calendar tax year 2026. Single PAYE employee, age 27, no children, employed all year. A = income tax after the single-person, employee (PAYE) and Rent Tax Credits + Universal Social Charge + employee PRSI (Class A). The Rent Tax Credit is claimed at its single-person maximum of EUR 1,000, which assumes the person pays at least EUR 5,000 a year in rent (the credit is 20% of rent up to EUR 5,000; it has no income test and offsets income tax only), as the project's stored figures do (the owner's decision 3, 2026-12-10). The employee credit is EUR 2,000, or 20% of pay when pay is below EUR 10,000. USC is not charged when income is EUR 13,000 or less, and on the whole income above that. Employee PRSI is charged on weekly pay: nothing at EUR 352 a week or less; 4.20% to 30 September 2026 and 4.35% from 1 October 2026 (applied to nine and three months of equal pay) above that, less a weekly credit of up to EUR 12 that starts at EUR 352.01 and falls by one sixth of the pay above that, to nothing at EUR 424 a week. B = the employee's MyFutureFund (auto-enrolment) contribution: 1.5% of gross pay in scheme years 1 to 3 (started 1 January 2026), none on pay above EUR 80,000, and only for pay of EUR 20,000 or more a year (age 23 to 60); the employer's 1.5% and the State's 0.5% are not the employee's payment. Ireland has no local income tax, so every place has the same figures and none needs parameters. Budget 2027 (announced 6 October 2026) changes the rates for 2027, not 2026. The employer's PRSI is excluded. Not modelled: the USC reduced rates (over 70, medical card), which do not apply to this person.",
+ "years": {
+  "2026": {
+   "age": 27,
+   "income_tax_bands": [[44000, 0.20], [null, 0.40]],
+   "credits": {"personal": 2000, "employee": 2000, "employee_share_of_pay": 0.20, "rent": 1000},
+   "usc_exemption": 13000,
+   "usc_bands": [[12012, 0.005], [28700, 0.02], [70044, 0.03], [null, 0.08]],
+   "prsi": {
+    "weekly_floor": 352,
+    "rates": [[9, 0.042], [3, 0.0435]],
+    "credit": {"max": 12, "taper_from": 352.01, "taper_divisor": 6, "weekly_limit": 424}
+   },
+   "auto_enrolment": {"employee_rate": 0.015, "max_pay": 80000, "min_pay": 20000, "min_age": 23, "max_age": 60},
+   "sources": {
+    "income_tax": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx",
+    "employee_credit": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/income-and-employment/employee-tax-credit/index.aspx",
+    "rent_credit": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/land-and-property/rent-credit/how-much-claim.aspx",
+    "usc": "https://www.revenue.ie/en/jobs-and-pensions/usc/standard-rates-thresholds.aspx",
+    "usc_exemption": "https://www.revenue.ie/en/jobs-and-pensions/usc/calculating-usc.aspx",
+    "prsi": "https://www.gov.ie/en/department-of-social-protection/publications/prsi-class-a-rates/",
+    "prsi_credit": "https://www.citizensinformation.ie/en/social-welfare/irish-social-welfare-system/social-insurance-prsi/paying-social-insurance/",
+    "auto_enrolment": "https://www.gov.ie/en/department-of-social-protection/publications/auto-enrolment-retirement-savings-system-for-employees/"
+   }
+  }
+ },
+ "places": {}
+}

@@ -1,0 +1,28 @@
+{
+ "country": "United Kingdom",
+ "currency": "GBP",
+ "year": "2026",
+ "note": "Tax year 6 April 2026 to 5 April 2027. Income tax: England, Wales and Northern Ireland bands, or Scottish bands for a Scottish taxpayer; the personal allowance is withdrawn £1 per £2 of income above £100,000. Class 1 employee National Insurance (category A) is UK-wide. B is the employee's statutory minimum into an automatic-enrolment pension: 5% of qualifying earnings. The NHS is free at the point of use: no income-based health payment.",
+ "years": {
+  "2026": {
+   "personal_allowance": 12570,
+   "allowance_taper_from": 100000,
+   "bands": {
+    "rest_of_uk": [[37700, 0.20], [125140, 0.40], [null, 0.45]],
+    "scotland": [[3967, 0.19], [16956, 0.20], [31092, 0.21], [62430, 0.42], [125140, 0.45], [null, 0.48]]
+   },
+   "national_insurance": {"primary_threshold": 12570, "upper_earnings_limit": 50270, "main_rate": 0.08, "upper_rate": 0.02},
+   "auto_enrolment": {"lower": 6240, "upper": 50270, "employee_rate": 0.05},
+   "sources": {
+    "income_tax": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
+    "allowance": "https://www.gov.uk/income-tax-rates",
+    "national_insurance": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
+    "auto_enrolment": "https://www.gov.uk/workplace-pensions/what-you-your-employer-and-the-government-pay"
+   }
+  }
+ },
+ "places": {
+  "uk-glasgow": {"income_tax": "scotland"},
+  "uk-edinburgh": {"income_tax": "scotland"}
+ }
+}

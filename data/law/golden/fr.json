@@ -1,0 +1,11 @@
+{
+ "note": "Cases the French income-law module must reproduce, in EUR, each with where the expected amounts come from.",
+ "cases": [
+  {"place": "fr-paris", "gross": 165669.66, "A": 54132.75, "B": 13590.8, "health": 0,
+   "source": "The stored, sourced $180,000 figures (service-public F1419 scale, URSSAF/CLEISS employee rates, AGIRC-ARRCO 2026 table), read 2026-12-09; shared by the 19 places outside Alsace-Moselle."},
+  {"place": "fr-strasbourg", "gross": 165669.66, "A": 53338.03, "B": 13590.8, "health": 2153.71,
+   "source": "The stored A is EUR 55,491.74 and includes the Alsace-Moselle 1.30% (EUR 2,153.71, the stored healthcare cell: already inside A, shown here, never added); golden A = stored A - stored health = EUR 53,338.03, health = EUR 2,153.71. Stored cells read 2026-12-09/10."},
+  {"place": "fr-metz", "gross": 165669.66, "A": 53338.03, "B": 13590.8, "health": 2153.71,
+   "source": "Same as Strasbourg: Metz is in Moselle; stored A EUR 55,491.74 minus the stored health EUR 2,153.71."}
+ ]
+}

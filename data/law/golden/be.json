@@ -1,0 +1,13 @@
+{
+ "note": "Cases the Belgian income-law module must reproduce, in EUR, each with where the expected amounts come from. B is 0 everywhere (the stored B is a sourced 0) and is not computed.",
+ "cases": [
+  {"place": "be-antwerp", "gross": 165669.66, "A": 80220.30, "B": 0, "health": 5881.27,
+   "source": "The stored, sourced $180,000 figures: stored A EUR 86,101.57 includes the whole 13.07% ONSS, i.e. the 3.55% health-care share (EUR 5,881.27, the stored healthcare cell: already inside A, shown here, never added); golden A = stored A - stored health. Rates: ONSS 2026 table (socialsecurity.be), SPF Finances scale and 25%/33.257% steps as printed by SPF Tax-Calc, Antwerp 7%; stored cells read 2026-12-09."},
+  {"place": "be-brussels", "gross": 165669.66, "A": 80198.10, "B": 0, "health": 5881.27,
+   "source": "Stored A EUR 86,079.37 minus the stored healthcare cell EUR 5,881.27 (health share already inside A). Brussels-Capital surcharge 32.591% (Brupartners A-2026-025), Ixelles 7.5%; stored cells read 2026-12-09."},
+  {"place": "be-lasne", "gross": 165669.66, "A": 79505.71, "B": 0, "health": 5881.27,
+   "source": "Stored A EUR 85,386.98 minus the stored healthcare cell EUR 5,881.27 (health share already inside A). Walloon surcharge 33.257%, Lasne 5.8% (council decision for exercice 2027, deliberations.be); stored cells read 2026-12-09."},
+  {"place": "be-rhode-saint-genese", "gross": 165669.66, "A": 79624.81, "B": 0, "health": 5881.27,
+   "source": "Stored A EUR 85,506.08 minus the stored healthcare cell EUR 5,881.27 (health share already inside A). Flemish surcharge 33.257%, Sint-Genesius-Rode 6.0% (SPF commune list); stored cells read 2026-12-09."}
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "country": "Lithuania",
+ "currency": "EUR",
+ "year": "2026",
+ "note": "Calendar tax year 2026. Resident employee, age 27, no children, no disability, employed all year, with the non-taxable amount (NPD) claimed from the one employer. A = personal income tax (GPM) + the employee's 12.52% state social insurance (VSD) on pay up to 60 average wages (EUR 138,729). health = the employee's 6.98% compulsory health insurance (PSD) on all pay; the project's stored A includes it, so the golden A is the stored A minus it. Income tax: 20% up to 36 average wages (EUR 83,237.40), 25% up to 60 (EUR 138,729), 32% above; the average wage (VDU) for 2026 is EUR 2,312.15. The NPD is EUR 747 a month (EUR 8,964 a year) up to the minimum monthly wage of EUR 1,153 (EUR 13,836 a year) and falls by EUR 0.49 for each euro above that, to nothing from EUR 32,129.88 a year (EUR 2,677.49 a month): the project's stored figure is right that the NPD is zero at $180,000. The employee's contributions are not deducted from the income-tax base. B has no lines: since 1 January 2026 employees are not auto-enrolled into second-pillar saving (joining is voluntary and costs 3% more). The employer's contributions (1.77%) are excluded. Vilnius has no municipal income tax; no place needs parameters. The 2026 rates are those of the Sodra budget law and the Personal Income Tax Law as amended for 2026; 2027 changes are not used.",
+ "years": {
+  "2026": {
+   "average_wage": 2312.15,
+   "income_tax_bands": [[36, 0.20], [60, 0.25], [null, 0.32]],
+   "npd": {"monthly_max": 747, "minimum_wage_monthly": 1153, "slope": 0.49},
+   "social_ceiling_multiple": 60,
+   "vsd_rate": 0.1252,
+   "psd_rate": 0.0698,
+   "sources": {
+    "income_tax": "https://www.vmi.lt/evmi/tarifai-6-str.-1",
+    "npd": "https://www.vmi.lt/evmi/npd-pnpd-taikymas-20-str.-1",
+    "social_insurance": "https://sodra.lt/imoku-tarifai/imoku-tarifai-taikomi-uz-samdomus-darbuotojus",
+    "health_insurance": "https://sodra.lt/imoku-tarifai/imoku-tarifai-taikomi-uz-samdomus-darbuotojus",
+    "average_wage_and_ceiling": "https://sodra.lt/wp-content/uploads/2025/12/Aktuali-informacija-draudejams-2026-metais.pdf"
+   }
+  }
+ },
+ "places": {}
+}

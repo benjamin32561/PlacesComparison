@@ -1,0 +1,33 @@
+{
+ "country": "Poland",
+ "currency": "PLN",
+ "year": "2026",
+ "note": "Calendar tax year 2026. Employee on an employment contract, single, age 27, no children. A is PIT (the art. 27 scale: 12% to PLN 120,000 less the PLN 3,600 tax-reducing amount, 32% above) plus the employee's pension, disability and sickness contributions to ZUS; there is no municipal income tax. The employer's 1.5% PPK payment is the employee's taxable pay (PIT art. 12.1) but not part of the social or health base. PIT base is pay plus that payment, less the social contributions and the PLN 3,000 yearly work costs (250 a month), rounded to whole zloty. health is the 9% health contribution on pay less the employee's pension, disability and sickness contributions (not deductible from PIT). B is the employee's basic 2% PPK contribution into the own PPK account (stored as B because enrolment is the default, though the employee may opt out). Pension and disability are charged up to 30 times the forecast average wage (PLN 282,600 in 2026); sickness has no cap. Contributions are applied to the year as a whole, not month by month; PIT is left unrounded to the zloty, as in the stored cell.",
+ "years": {
+  "2026": {
+   "pit": {
+    "bands": [[120000, 0.12], [null, 0.32]],
+    "tax_reducing_amount": 3600,
+    "work_costs": 3000,
+    "base_rounding": 1
+   },
+   "social": {
+    "pension_rate": 0.0976,
+    "disability_rate": 0.015,
+    "sickness_rate": 0.0245,
+    "cap": 282600
+   },
+   "health": {"rate": 0.09},
+   "ppk": {"employee_rate": 0.02, "employer_rate": 0.015},
+   "sources": {
+    "pit": "https://www.podatki.gov.pl/podatki-osobiste/pit/stawki-i-limity/",
+    "work_costs": "https://api.sejm.gov.pl/eli/acts/DU/2026/592/text.pdf",
+    "social": "https://www.zus.pl/baza-wiedzy/skladki-wskazniki-odsetki/skladki/wysokosc-skladek-na-ubezpieczenia-spoleczne",
+    "social_cap": "https://api.sejm.gov.pl/eli/acts/MP/2025/1206/text.pdf",
+    "health": "https://api.sejm.gov.pl/eli/acts/DU/2025/1461/text.pdf",
+    "ppk": "https://api.sejm.gov.pl/eli/acts/DU/2026/192/text.pdf"
+   }
+  }
+ },
+ "places": {}
+}
